@@ -1,0 +1,1390 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DrumL",
+    "expression": "600.0 mm",
+    "comment": "Drum length = print width (600 standard)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Drum",
+    "diameter": 190.9859317102744,
+    "height": 600.0,
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Drum"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Drum Bore",
+    "diameter": 184.9859317102744,
+    "height": 590.0,
+    "base": [
+     5,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "targets": [
+     "Drum"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Fiducial Stripe",
+    "length": 600.0,
+    "width": 10,
+    "height": 1.5,
+    "center": [
+     300.0,
+     0.0,
+     95.9429658551372
+    ],
+    "operation": "join",
+    "targets": [
+     "Drum"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "name": "Fiducial Stripes",
+    "features": [
+     "Fiducial Stripe"
+    ],
+    "axis": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "count": 3
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Angle Mark Ring",
+    "diameter": 150,
+    "height": 3,
+    "base": [
+     -3,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "join",
+    "targets": [
+     "Drum"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pin Bar L",
+    "length": 16,
+    "width": 250,
+    "height": 80,
+    "center": [
+     -22.0,
+     0.0,
+     110.0
+    ],
+    "operation": "new",
+    "body_name": "Pin Bar L (16 x 80 aluminium bar, carries the pins)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pin Bar R",
+    "length": 16.0,
+    "width": 250,
+    "height": 80,
+    "center": [
+     853.0,
+     0.0,
+     110.0
+    ],
+    "operation": "new",
+    "body_name": "Pin Bar R (16 x 80 aluminium bar, carries the pins)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Tube Front",
+    "length": 891,
+    "width": 20,
+    "height": 15,
+    "center": [
+     415.5,
+     -115.0,
+     157.5
+    ],
+    "operation": "new",
+    "body_name": "Top Tube Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pod Bottom Tube Front",
+    "length": 249,
+    "width": 20,
+    "height": 15,
+    "center": [
+     736.5,
+     -115.0,
+     -77.5
+    ],
+    "operation": "new",
+    "body_name": "Pod Bottom Tube Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pod Inner Post Front",
+    "length": 12,
+    "width": 20,
+    "height": 220,
+    "center": [
+     618.0,
+     -115.0,
+     40.0
+    ],
+    "operation": "new",
+    "body_name": "Pod Inner Post Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pod Outer Post Front",
+    "length": 16,
+    "width": 20,
+    "height": 140,
+    "center": [
+     853.0,
+     -115.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "Pod Outer Post Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Tube Back",
+    "length": 891,
+    "width": 20,
+    "height": 15,
+    "center": [
+     415.5,
+     115.0,
+     157.5
+    ],
+    "operation": "new",
+    "body_name": "Top Tube Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pod Bottom Tube Back",
+    "length": 249,
+    "width": 20,
+    "height": 15,
+    "center": [
+     736.5,
+     115.0,
+     -77.5
+    ],
+    "operation": "new",
+    "body_name": "Pod Bottom Tube Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pod Inner Post Back",
+    "length": 12,
+    "width": 20,
+    "height": 220,
+    "center": [
+     618.0,
+     115.0,
+     40.0
+    ],
+    "operation": "new",
+    "body_name": "Pod Inner Post Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pod Outer Post Back",
+    "length": 16,
+    "width": 20,
+    "height": 140,
+    "center": [
+     853.0,
+     115.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "Pod Outer Post Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bearing Hanger L",
+    "length": 16,
+    "width": 40,
+    "height": 100,
+    "center": [
+     -22.0,
+     0.0,
+     20.0
+    ],
+    "operation": "new",
+    "body_name": "Bearing Hanger L (drum lift guide)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hanger Bar R",
+    "length": 10,
+    "width": 210,
+    "height": 15,
+    "center": [
+     609.0,
+     0.0,
+     157.5
+    ],
+    "operation": "new",
+    "body_name": "Hanger Bar R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bearing Hanger R",
+    "length": 10,
+    "width": 40,
+    "height": 180,
+    "center": [
+     609.0,
+     0.0,
+     60.0
+    ],
+    "operation": "new",
+    "body_name": "Bearing Hanger R (drum lift guide)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Pin L Front",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     -80.0,
+     -95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Pin L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Roller L Front",
+    "diameter": 40,
+    "height": 18,
+    "base": [
+     -80.0,
+     -95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Roller L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Pin L Back",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     -80.0,
+     95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Pin L Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Roller L Back",
+    "diameter": 40,
+    "height": 18,
+    "base": [
+     -80.0,
+     95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Roller L Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Carry Pin L Front",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     -80.0,
+     -45.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Carry Pin L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Carry Pin L Back",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     -80.0,
+     45.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Carry Pin L Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Pin R Front",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     861.0,
+     -95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Pin R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Roller R Front",
+    "diameter": 40,
+    "height": 18,
+    "base": [
+     893.0,
+     -95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Roller R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Pin R Back",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     861.0,
+     95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Pin R Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Roller R Back",
+    "diameter": 40,
+    "height": 18,
+    "base": [
+     893.0,
+     95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Roller R Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Carry Pin R Front",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     861.0,
+     -45.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Carry Pin R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Carry Pin R Back",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     861.0,
+     45.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Carry Pin R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drone ID Tag",
+    "length": 2,
+    "width": 60,
+    "height": 60,
+    "center": [
+     -31.0,
+     0.0,
+     110.0
+    ],
+    "operation": "new",
+    "body_name": "Drone ID Tag (ArUco)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pod Floor",
+    "length": 221,
+    "width": 210,
+    "height": 4,
+    "center": [
+     734.5,
+     0.0,
+     -83.0
+    ],
+    "operation": "new",
+    "body_name": "Pod Floor (thin tray)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Spool Build",
+    "diameter": 226,
+    "height": 51,
+    "base": [
+     625,
+     0,
+     35
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Spool Build (230 x 55 on an 80 hub, ~1.6 kg, rewound at the dock)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Rim Gear Build",
+    "diameter": 230,
+    "height": 4,
+    "base": [
+     676,
+     0,
+     35
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Rim Gear Build (dock pinion drives it from below)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Spool Support",
+    "diameter": 226,
+    "height": 51,
+    "base": [
+     690,
+     0,
+     35
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Spool Support (230 x 55 on an 80 hub, ~1.6 kg, rewound at the dock)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Rim Gear Support",
+    "diameter": 230,
+    "height": 4,
+    "base": [
+     741,
+     0,
+     35
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Rim Gear Support (dock pinion drives it from below)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Spool Axle",
+    "diameter": 20,
+    "height": 143,
+    "base": [
+     612,
+     0,
+     35
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Spool Axle"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fill Arm Build",
+    "diameter": 6,
+    "height": 85.09406559801923,
+    "base": [
+     650.0,
+     -115,
+     158
+    ],
+    "axis": [
+     0.0,
+     0.9988945692351381,
+     -0.04700680325812415
+    ],
+    "operation": "new",
+    "body_name": "Fill Arm Build (rests on the filament; pivot angle = spool fill)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fill Roller Build",
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     640.0,
+     -30,
+     154
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fill Roller Build"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fill Arm Support",
+    "diameter": 6,
+    "height": 85.09406559801923,
+    "base": [
+     715.0,
+     -115,
+     158
+    ],
+    "axis": [
+     0.0,
+     0.9988945692351381,
+     -0.04700680325812415
+    ],
+    "operation": "new",
+    "body_name": "Fill Arm Support (rests on the filament; pivot angle = spool fill)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fill Roller Support",
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     705.0,
+     -30,
+     154
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fill Roller Support"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Extruder Build",
+    "length": 80,
+    "width": 50,
+    "height": 70,
+    "center": [
+     795.0,
+     35.0,
+     95.0
+    ],
+    "operation": "new",
+    "body_name": "Extruder Build (feeds the build head)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Extruder Support",
+    "length": 80,
+    "width": 50,
+    "height": 70,
+    "center": [
+     795.0,
+     -35.0,
+     95.0
+    ],
+    "operation": "new",
+    "body_name": "Extruder Support"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Battery",
+    "length": 80,
+    "width": 90,
+    "height": 100,
+    "center": [
+     795.0,
+     -55.0,
+     -10.0
+    ],
+    "operation": "new",
+    "body_name": "Battery (LFP)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drone Controller",
+    "length": 80,
+    "width": 90,
+    "height": 100,
+    "center": [
+     795.0,
+     55.0,
+     -10.0
+    ],
+    "operation": "new",
+    "body_name": "Drone Controller + motor drives"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Charge Contact",
+    "length": 4,
+    "width": 60,
+    "height": 20,
+    "center": [
+     863.0,
+     0.0,
+     85.0
+    ],
+    "operation": "new",
+    "body_name": "Charge Contact (lift carriages + dock)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stage Carriage L",
+    "length": 10,
+    "width": 50,
+    "height": 50,
+    "center": [
+     -9.0,
+     0.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "Stage Carriage L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Heater Arm L",
+    "diameter": 10,
+    "height": 99.64436762808022,
+    "base": [
+     -9.0,
+     -10,
+     -20
+    ],
+    "axis": [
+     0.0,
+     -0.8530336638520312,
+     -0.5218558884741837
+    ],
+    "operation": "new",
+    "body_name": "Heater Arm L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Wiper Arm L",
+    "diameter": 10,
+    "height": 98.48857801796105,
+    "base": [
+     -9.0,
+     10,
+     -20
+    ],
+    "axis": [
+     0.0,
+     0.9138115486202572,
+     -0.4061384660534476
+    ],
+    "operation": "new",
+    "body_name": "Wiper Arm L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stage Carriage R",
+    "length": 4,
+    "width": 50,
+    "height": 50,
+    "center": [
+     602.0,
+     0.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "Stage Carriage R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Heater Arm R",
+    "diameter": 10,
+    "height": 99.64436762808022,
+    "base": [
+     602.0,
+     -10,
+     -20
+    ],
+    "axis": [
+     0.0,
+     -0.8530336638520312,
+     -0.5218558884741837
+    ],
+    "operation": "new",
+    "body_name": "Heater Arm R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Wiper Arm R",
+    "diameter": 10,
+    "height": 98.48857801796105,
+    "base": [
+     602.0,
+     10,
+     -20
+    ],
+    "axis": [
+     0.0,
+     0.9138115486202572,
+     -0.4061384660534476
+    ],
+    "operation": "new",
+    "body_name": "Wiper Arm R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Drum Axle",
+    "diameter": 25,
+    "height": 618,
+    "base": [
+     -14,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Drum Axle"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Drum Hub Motor",
+    "diameter": 80,
+    "height": 100,
+    "base": [
+     450,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Drum Hub Motor (inside drum)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Nip IR Heater",
+    "length": 590,
+    "width": 30,
+    "height": 23,
+    "center": [
+     300.0,
+     -95.0,
+     -81.5
+    ],
+    "operation": "new",
+    "body_name": "Nip IR Heater (line emitter + reflector)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drum Wiper Blade",
+    "length": 590,
+    "width": 6,
+    "height": 23,
+    "center": [
+     300.0,
+     81.0,
+     -63.5
+    ],
+    "operation": "new",
+    "body_name": "Drum Wiper Blade (after the nip)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Waste Bin",
+    "length": 590,
+    "width": 38,
+    "height": 34,
+    "center": [
+     300.0,
+     103.0,
+     -75.0
+    ],
+    "operation": "new",
+    "body_name": "Waste Bin (wiper scrapings)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "X Beam",
+    "length": 618,
+    "width": 20,
+    "height": 35,
+    "center": [
+     295.0,
+     35.0,
+     147.5
+    ],
+    "operation": "new",
+    "body_name": "X Beam (build head gantry)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Support X Beam",
+    "length": 618,
+    "width": 16,
+    "height": 35,
+    "center": [
+     295.0,
+     116.0,
+     67.5
+    ],
+    "operation": "new",
+    "body_name": "Support X Beam (support head gantry)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Printhead Carriage",
+    "length": 30.0,
+    "width": 45,
+    "height": 57,
+    "center": [
+     300.0,
+     2.5,
+     136.5
+    ],
+    "operation": "new",
+    "body_name": "Printhead Carriage"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Heater Block",
+    "length": 20.0,
+    "width": 20,
+    "height": 8,
+    "center": [
+     300.0,
+     0.0,
+     104.0
+    ],
+    "operation": "new",
+    "body_name": "Heater Block"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Nozzle",
+    "diameter": 6,
+    "height": 4,
+    "base": [
+     300.0,
+     0,
+     96.4929658551372
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Nozzle"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "Support Head Copy",
+    "bodies": [
+     "Printhead Carriage",
+     "Heater Block",
+     "Nozzle"
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "angle": "-40 deg",
+    "copy": true
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Printhead Carriage (2)",
+    "name": "Support Printhead Carriage"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Heater Block (2)",
+    "name": "Support Heater Block"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Nozzle (2)",
+    "name": "Support Nozzle"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Frame",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Pin Bar L (16 x 80 aluminium bar, carries the pins)",
+     "Pin Bar R (16 x 80 aluminium bar, carries the pins)",
+     "Top Tube Front",
+     "Pod Bottom Tube Front",
+     "Pod Inner Post Front",
+     "Pod Outer Post Front",
+     "Top Tube Back",
+     "Pod Bottom Tube Back",
+     "Pod Inner Post Back",
+     "Pod Outer Post Back",
+     "Bearing Hanger L (drum lift guide)",
+     "Hanger Bar R",
+     "Bearing Hanger R (drum lift guide)",
+     "Track Pin L Front",
+     "Track Roller L Front",
+     "Track Pin L Back",
+     "Track Roller L Back",
+     "Carry Pin L Front",
+     "Carry Pin L Back",
+     "Track Pin R Front",
+     "Track Roller R Front",
+     "Track Pin R Back",
+     "Track Roller R Back",
+     "Carry Pin R Front",
+     "Carry Pin R Back",
+     "Drone ID Tag (ArUco)",
+     "Pod Floor (thin tray)",
+     "Spool Build (230 x 55 on an 80 hub, ~1.6 kg, rewound at the dock)",
+     "Rim Gear Build (dock pinion drives it from below)",
+     "Spool Support (230 x 55 on an 80 hub, ~1.6 kg, rewound at the dock)",
+     "Rim Gear Support (dock pinion drives it from below)",
+     "Spool Axle",
+     "Fill Arm Build (rests on the filament; pivot angle = spool fill)",
+     "Fill Roller Build",
+     "Fill Arm Support (rests on the filament; pivot angle = spool fill)",
+     "Fill Roller Support",
+     "Extruder Build (feeds the build head)",
+     "Extruder Support",
+     "Battery (LFP)",
+     "Drone Controller + motor drives",
+     "Charge Contact (lift carriages + dock)"
+    ],
+    "component": "Frame"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Drum Module",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Stage Carriage L",
+     "Heater Arm L",
+     "Wiper Arm L",
+     "Stage Carriage R",
+     "Heater Arm R",
+     "Wiper Arm R",
+     "Drum Axle",
+     "Drum Hub Motor (inside drum)",
+     "Nip IR Heater (line emitter + reflector)",
+     "Drum Wiper Blade (after the nip)",
+     "Waste Bin (wiper scrapings)",
+     "X Beam (build head gantry)",
+     "Support X Beam (support head gantry)"
+    ],
+    "component": "Drum Module"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Drum",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Drum"
+    ],
+    "component": "Drum"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Build Head",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Printhead Carriage",
+     "Heater Block",
+     "Nozzle"
+    ],
+    "component": "Build Head"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Support Head",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Support Printhead Carriage",
+     "Support Heater Block",
+     "Support Nozzle"
+    ],
+    "component": "Support Head"
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Frame:1",
+    "grounded": true
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "slider",
+    "name": "Drum Lift",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      -22,
+      0,
+      0
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ]
+    },
+    "b": {
+     "occurrence": "Drum Module",
+     "point": [
+      -22,
+      0,
+      0
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ]
+    },
+    "limits": [
+     [
+      -20,
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "revolute",
+    "name": "Drum Spin",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Drum Module",
+     "point": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Drum",
+     "point": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "slider",
+    "name": "Build Head X",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Drum Module",
+     "point": [
+      300.0,
+      0,
+      125.4929658551372
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Build Head",
+     "point": [
+      300.0,
+      0,
+      125.4929658551372
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "limits": [
+     [
+      -270,
+      270
+     ]
+    ]
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "slider",
+    "name": "Support Head X",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Drum Module",
+     "point": [
+      300.0,
+      80.66532355449813,
+      96.1331891438475
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Support Head",
+     "point": [
+      300.0,
+      80.66532355449813,
+      96.1331891438475
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "limits": [
+     [
+      -270,
+      270
+     ]
+    ]
+   }
+  }
+ ]
+}

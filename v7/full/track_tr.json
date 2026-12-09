@@ -1,0 +1,907 @@
+{
+ "commands": [
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner6 0",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     408.496,
+     266.487
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     -0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner6.0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner6 0",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     408.496,
+     266.487
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     -0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner6.0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner6 1",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     405.525,
+     240.944
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     -0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner6.1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner6 1",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     405.525,
+     240.944
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     -0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner6.1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner6 2",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     396.043,
+     217.04
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     -0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner6.2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner6 2",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     396.043,
+     217.04
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     -0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner6.2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner6 3",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     380.699,
+     196.405
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     -0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner6.3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner6 3",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     380.699,
+     196.405
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     -0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner6.3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner6 4",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     360.536,
+     180.444
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     -0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner6.4"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner6 4",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     360.536,
+     180.444
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     -0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner6.4"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner6 5",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     336.929,
+     170.245
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     -0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner6.5"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner6 5",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     336.929,
+     170.245
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     -0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner6.5"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner7 6",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     -498.513,
+     166.504
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner7.6"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner7 6",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     -498.513,
+     166.504
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner7.6"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner7 7",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     -524.056,
+     169.475
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner7.7"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner7 7",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     -524.056,
+     169.475
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner7.7"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner7 8",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     -547.96,
+     178.957
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner7.8"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner7 8",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     -547.96,
+     178.957
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner7.8"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner7 9",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     -568.595,
+     194.301
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner7.9"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner7 9",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     -568.595,
+     194.301
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner7.9"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner7 10",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     -584.556,
+     214.464
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner7.10"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner7 10",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     -584.556,
+     214.464
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner7.10"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner L corner7 11",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     -50.0,
+     -594.755,
+     238.071
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner L corner7.11"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Corner R corner7 11",
+    "diameter": 23.4,
+    "height": 28.661,
+    "base": [
+     1281.0,
+     -594.755,
+     238.071
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Pass Corner R corner7.11"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Stub Down 2 L",
+    "diameter": 20.0,
+    "height": 586.0,
+    "base": [
+     -50.0,
+     408.3,
+     264.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Telescoping Stub Down 2 L (slides inside the fixed tube)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Stub Down 2 R",
+    "diameter": 20.0,
+    "height": 586.0,
+    "base": [
+     1281.0,
+     408.3,
+     264.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Telescoping Stub Down 2 R (slides inside the fixed tube)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Stub Lift L",
+    "diameter": 20.0,
+    "height": 586.0,
+    "base": [
+     -50.0,
+     -598.3,
+     264.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Telescoping Stub Lift L (slides inside the fixed tube)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Stub Lift R",
+    "diameter": 20.0,
+    "height": 586.0,
+    "base": [
+     1281.0,
+     -598.3,
+     264.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Telescoping Stub Lift R (slides inside the fixed tube)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Print Screw L",
+    "diameter": 30,
+    "height": 1130.0,
+    "base": [
+     -98.0,
+     -660.0,
+     -120
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Print Screw L (follower rollers ride it across the bed)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Screw Beam L",
+    "length": 30,
+    "width": 1130.0,
+    "height": 15,
+    "center": [
+     -98.0,
+     -95.0,
+     -142.5
+    ],
+    "operation": "new",
+    "body_name": "Screw Beam L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Tilt Pivot L",
+    "diameter": 20,
+    "height": 40,
+    "base": [
+     -118.0,
+     470,
+     -165
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Tilt Pivot L (rail hinges here)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Tilt Worm Motor L",
+    "length": 40,
+    "width": 50,
+    "height": 50,
+    "center": [
+     -98.0,
+     -650.0,
+     -185
+    ],
+    "operation": "new",
+    "body_name": "Tilt Worm Gear Motor L (raises/lowers the front end, self-locking)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Tilt Worm L",
+    "diameter": 12,
+    "height": 18,
+    "base": [
+     -98.0,
+     -650.0,
+     -160
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Tilt Worm L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Screw Motor L",
+    "length": 40,
+    "width": 50,
+    "height": 50,
+    "center": [
+     -98.0,
+     495,
+     -120
+    ],
+    "operation": "new",
+    "body_name": "Screw Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Nut L y-200",
+    "length": 27,
+    "width": 40,
+    "height": 40,
+    "center": [
+     -126.5,
+     -200.0,
+     -135
+    ],
+    "operation": "new",
+    "body_name": "Lift Nut L y-200"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Nut L y200",
+    "length": 27,
+    "width": 40,
+    "height": 40,
+    "center": [
+     -126.5,
+     200.0,
+     -135
+    ],
+    "operation": "new",
+    "body_name": "Lift Nut L y200"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stub Arm L y-660",
+    "length": 30,
+    "width": 20,
+    "height": 165,
+    "center": [
+     -98.0,
+     -660.0,
+     -60
+    ],
+    "operation": "new",
+    "body_name": "Stub Arm L y-660"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stub Arm L y470",
+    "length": 30,
+    "width": 20,
+    "height": 165,
+    "center": [
+     -98.0,
+     470.0,
+     -60
+    ],
+    "operation": "new",
+    "body_name": "Stub Arm L y470"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Print Screw R",
+    "diameter": 30,
+    "height": 1130.0,
+    "base": [
+     1329.0,
+     -660.0,
+     -120
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Print Screw R (follower rollers ride it across the bed)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Screw Beam R",
+    "length": 30,
+    "width": 1130.0,
+    "height": 15,
+    "center": [
+     1329.0,
+     -95.0,
+     -142.5
+    ],
+    "operation": "new",
+    "body_name": "Screw Beam R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Tilt Pivot R",
+    "diameter": 20,
+    "height": 40,
+    "base": [
+     1309.0,
+     470,
+     -165
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Tilt Pivot R (rail hinges here)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Tilt Worm Motor R",
+    "length": 40,
+    "width": 50,
+    "height": 50,
+    "center": [
+     1329.0,
+     -650.0,
+     -185
+    ],
+    "operation": "new",
+    "body_name": "Tilt Worm Gear Motor R (raises/lowers the front end, self-locking)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Tilt Worm R",
+    "diameter": 12,
+    "height": 18,
+    "base": [
+     1329.0,
+     -650.0,
+     -160
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Tilt Worm R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Screw Motor R",
+    "length": 40,
+    "width": 50,
+    "height": 50,
+    "center": [
+     1329.0,
+     495,
+     -120
+    ],
+    "operation": "new",
+    "body_name": "Screw Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Nut R y-200",
+    "length": 27,
+    "width": 40,
+    "height": 40,
+    "center": [
+     1357.5,
+     -200.0,
+     -135
+    ],
+    "operation": "new",
+    "body_name": "Lift Nut R y-200"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Nut R y200",
+    "length": 27,
+    "width": 40,
+    "height": 40,
+    "center": [
+     1357.5,
+     200.0,
+     -135
+    ],
+    "operation": "new",
+    "body_name": "Lift Nut R y200"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stub Arm R y-660",
+    "length": 30,
+    "width": 20,
+    "height": 165,
+    "center": [
+     1329.0,
+     -660.0,
+     -60
+    ],
+    "operation": "new",
+    "body_name": "Stub Arm R y-660"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stub Arm R y470",
+    "length": 30,
+    "width": 20,
+    "height": 165,
+    "center": [
+     1329.0,
+     470.0,
+     -60
+    ],
+    "operation": "new",
+    "body_name": "Stub Arm R y470"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Cross Tie Front",
+    "length": 1442,
+    "width": 20,
+    "height": 15,
+    "center": [
+     615.5,
+     -660.0,
+     -142.5
+    ],
+    "operation": "new",
+    "body_name": "Cross Tie Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Cross Tie Back",
+    "length": 1442,
+    "width": 20,
+    "height": 15,
+    "center": [
+     615.5,
+     470,
+     -142.5
+    ],
+    "operation": "new",
+    "body_name": "Cross Tie Back"
+   }
+  },
+  {
+   "command": "file.save_as",
+   "params": {
+    "path": "C:/Users/USER/Documents/SolidCraft Projects/3D Print Fleet/v7/full/Print Track Train v7.sc",
+    "overwrite": true
+   }
+  }
+ ]
+}

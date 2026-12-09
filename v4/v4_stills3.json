@@ -1,0 +1,154 @@
+[
+ {
+  "command": "motion.export_animation",
+  "params": {
+   "joint": 459,
+   "from": 0,
+   "to": 0,
+   "samples": 2,
+   "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/v4_top",
+   "width": 1400,
+   "height": 1000,
+   "grid": false,
+   "axes": false,
+   "camera": {
+    "target": [
+     500,
+     0,
+     1000
+    ],
+    "yaw": -1.5707963267948966,
+    "pitch": 1.55,
+    "distance": 8000,
+    "fov": 0,
+    "up": "z"
+   }
+  }
+ },
+ {
+  "command": "motion.export_animation",
+  "params": {
+   "joint": 459,
+   "from": 0,
+   "to": 0,
+   "samples": 2,
+   "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/v4_overview",
+   "width": 1400,
+   "height": 1000,
+   "grid": false,
+   "axes": false,
+   "camera": {
+    "target": [
+     500,
+     -200,
+     1350
+    ],
+    "yaw": -0.7,
+    "pitch": 0.35,
+    "distance": 7600,
+    "up": "z"
+   }
+  }
+ },
+ {
+  "command": "motion.export_animation",
+  "params": {
+   "joint": 459,
+   "from": 0,
+   "to": 0,
+   "samples": 2,
+   "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/v4_side",
+   "width": 1400,
+   "height": 1000,
+   "grid": false,
+   "axes": false,
+   "camera": {
+    "target": [
+     500,
+     0,
+     1385
+    ],
+    "yaw": -1.5707963267948966,
+    "pitch": 0.0,
+    "distance": 8600,
+    "up": "z",
+    "fov": 0
+   }
+  }
+ },
+ {
+  "command": "motion.export_animation",
+  "params": {
+   "joint": 459,
+   "from": 0,
+   "to": 0,
+   "samples": 2,
+   "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/v4_storage",
+   "width": 1400,
+   "height": 1000,
+   "grid": false,
+   "axes": false,
+   "camera": {
+    "target": [
+     500,
+     -2650,
+     900
+    ],
+    "yaw": -0.55,
+    "pitch": 0.28,
+    "distance": 2900,
+    "up": "z"
+   }
+  }
+ },
+ {
+  "command": "motion.export_animation",
+  "params": {
+   "joint": 459,
+   "from": 0,
+   "to": 0,
+   "samples": 2,
+   "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/v4_pit",
+   "width": 1400,
+   "height": 1000,
+   "grid": false,
+   "axes": false,
+   "camera": {
+    "target": [
+     500,
+     2500,
+     1000
+    ],
+    "yaw": -2.4,
+    "pitch": 0.3,
+    "distance": 3000,
+    "up": "z"
+   }
+  }
+ },
+ {
+  "command": "motion.export_animation",
+  "params": {
+   "joint": 459,
+   "from": 0,
+   "to": 0,
+   "samples": 2,
+   "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/v4_utility",
+   "width": 1400,
+   "height": 1000,
+   "grid": false,
+   "axes": false,
+   "camera": {
+    "target": [
+     500,
+     -2650,
+     1100
+    ],
+    "yaw": -0.75,
+    "pitch": 0.25,
+    "distance": 2200,
+    "up": "z"
+   }
+  }
+ }
+]

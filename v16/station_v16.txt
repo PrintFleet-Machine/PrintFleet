@@ -1,0 +1,41 @@
+# v16 rig service station (all inside the enclosure). Carrier A brings the used rig straight back at the fixture height
+# (rig origin Z_RIG); its two outer rails (+-55 deg, y +-106.5) land on the fixture rails, which run in Y at x 190..204
+# and 1028..1042 where the rig has nothing below z 68.5 (so it slides over them). The service roller then rises into
+# the rig (brush band, silicone wiper band, PEI test band: purge, wipe, test line, camera check); the refill comb under
+# the rig spools rewinds all 8 rig spools from the 8 master spools to equal lengths for the next job. Carrier A then
+# lifts the rig onto ready rack 1; carrier B takes a serviced rig from ready rack 2. Racks use the same Y rails,
+# cantilevered from the back wall, so nothing stands in a carrier lane. ~4 min per rig, one rig every ~10 min (8 drones).
+Z_RIG = Z_BOX0 + 120.0                     # rig origin height on the fixture (= carrier A's lane)
+Y_FX = Y_BK - 130.0                        # fixture / rack column (y)
+RZ55 = 130.0 * math.cos(math.radians(55)) - 6.0   # outer rail underside, rig coordinates (68.6)
+for tag, zr in (("Station Fixture", Z_RIG), ("Ready Rack 1", Z_BOX0 + 460.0), ("Ready Rack 2", Z_BOX0 + 780.0)):
+    for s_, x0, x1 in (("L", 190.0, 204.0), ("R", 1028.0, 1042.0)):
+        boxr(f"{tag} Rail {s_} (Y, under the outer rig rails)", x0, x1, Y_FX - 118, EY1 - 3, zr + RZ55 - 12, zr + RZ55, "station")
+        if tag == "Station Fixture":
+            for y in (Y_FX - 60, Y_FX + 60):
+                boxr(f"Station Fixture Post {s_} {round(y - Y_FX):+d}", x0 + 2, x1 - 2, y - 6, y + 6, Z_BOX0 + 3, zr + RZ55 - 12, "frame")
+        else:
+            boxr(f"{tag} Wall Bracket {s_}", x0 - 6, x1 + 6, EY1 - 23, EY1 - 3, zr + RZ55 - 40, zr + RZ55, "frame")
+# service roller (lowered: rises 1.8" into the docked rig) over the purge chute and remnant bin
+cyl("Service Roller (brush / wiper / PEI test bands; lowered)", [210.0, Y_FX, Z_RIG - 10], "X", 120, 810.0, "silicone")
+for s_, x in (("L", 205.0), ("R", 1022.0)):
+    boxr(f"Service Roller Lift {s_}", x - 3 if s_ == "L" else x - 2, x + 2 if s_ == "L" else x + 3, Y_FX - 8, Y_FX + 8, Z_BOX0 + 3, Z_RIG - 10, "motor")
+boxr("Purge Chute (to the remnant bin)", 215.0, 820.0, Y_FX - 50, Y_FX + 50, Z_BOX0 + 5, Z_BOX0 + 45, "stationbox")
+boxr("Remnant Bin (purge + cut-offs)", 830.0, 1015.0, Y_FX - 50, Y_FX + 50, Z_BOX0 + 5, Z_BOX0 + 45, "stationbox")
+# refill comb under the 8 rig spools (x 1057..1240): 8 guides + 8 drive rollers that spin the rig spools
+boxr("Refill Comb (8 level-wind guides + spool drive rollers)", 1057.0, 1240.0, Y_FX - 40, Y_FX - 25, Z_RIG - 10, Z_RIG + 5, "arm")
+boxr("Refill Comb Post", 1140.0, 1152.0, Y_FX - 38, Y_FX - 27, Z_BOX0 + 3, Z_RIG - 10, "frame")
+# filament: everything right of the rig and the carrier pods (x > MX + 50) except the encoders/cutters under the pod lane
+for k in range(8):
+    yk = Y_FX - 140 + 26 * k
+    box(f"Filament Encoder {k + 1}", [MX + 32, yk, Z_RIG - 48], [24, 22, 24], "motor")
+    box(f"Filament Cutter {k + 1} (servo blade)", [MX + 32, yk, Z_RIG - 78], [24, 22, 20], "station")
+box("Check Camera (looks across the test band)", [MX + 42, Y_FX + 100, Z_BOX0 + 40], [24, 40, 40], "motor")
+for k in range(8):
+    yc = Y_FX - 215.0 if k < 4 else Y_FX + 0.0
+    zc = Z_BOX0 + 130.0 + 240.0 * (k % 4)
+    cyl(f"Master Spool {k + 1} (1 kg, on driven rollers)", [MX + 60, yc, zc], "X", 200, 70, "spool")
+    boxr(f"Master Spool Roller Cradle {k + 1}", MX + 60, MX + 150, yc - 70, yc + 70, zc - 112, zc - 101, "frame")
+for yc in (Y_FX - 215.0, Y_FX + 0.0):
+    boxr(f"Master Spool Rack Post {round(yc - Y_FX):+d}", MX + 150, MX + 172, yc - 10, yc + 10, Z_BOX0 + 3, Z_BOX0 + 960, "frame")
+boxr("Rig Station Panel Floor Right Strip (under the master spools)", MX + 50, EX1, EY0, Y_END + 128.0, Z_BOX0, Z_BOX0 + 3, "blackbox")

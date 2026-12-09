@@ -1,0 +1,118 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wall Panel R",
+    "length": 18,
+    "width": 4000,
+    "height": 2400,
+    "center": [
+     1119.0,
+     300.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Wall Panel R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wall Panel L",
+    "length": 18,
+    "width": 4000,
+    "height": 2400,
+    "center": [
+     -399.0,
+     300.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Wall Panel L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Build Shelf",
+    "length": 1482,
+    "width": 1100,
+    "height": 20,
+    "center": [
+     360.0,
+     500.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Build Shelf (1 m x 1 m build square)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Support Material Block",
+    "length": 700,
+    "width": 700,
+    "height": 400,
+    "center": [
+     500.0,
+     500.0,
+     300.0
+    ],
+    "operation": "new",
+    "body_name": "Support Material (printed around part)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Part Pocket",
+    "diameter": 500,
+    "height": 402,
+    "axis": "Z",
+    "base": [
+     500,
+     500,
+     99
+    ],
+    "operation": "cut",
+    "targets": [
+     "Support Material (printed around part)"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Printed Part",
+    "diameter": 500,
+    "height": 400,
+    "axis": "Z",
+    "base": [
+     500,
+     500,
+     100
+    ],
+    "operation": "new",
+    "body_name": "Printed Part"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Desk",
+    "length": 1482,
+    "width": 450,
+    "height": 40,
+    "center": [
+     360.0,
+     -1325.0,
+     480.0
+    ],
+    "operation": "new",
+    "body_name": "Service / Refill Desk"
+   }
+  }
+ ]
+}

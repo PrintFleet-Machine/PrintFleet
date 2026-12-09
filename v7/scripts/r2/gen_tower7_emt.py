@@ -1,0 +1,637 @@
+"""EMT v7: 8 self-driving drones on EMT tubes (one tube per side, a drive shaft with a wheel + 2 idlers per side).
+Main loop + refill branch (on top, straight on from the top run) + service branch (off Down 1, below it), each
+with its own switch and merge, so refill and service run at the same time without holding each other up.
+Switches are assumed to just work. Shelf in/out (A -> B -> A) with the moving print track as in anim7.
+
+Run: python gen_tower7_emt.py <dir> [N=8] [N_ARM=4] [GSTEP=3]
+  -> emt_inserts.json, emt_setup.json, emt_studies.json, emt_meta.json
+"""
+import json, math, sys
+import _emt_path as EP
+from _emt_path import (Z_SRET, R, ZT, Y_FRONT, Y_UP, Y_END, Y_ST, Z_FIX, PZ_A, PZ_B, REF, SVC, S_RSW, S_SSW, S_RMG,
+                       S_SMG, S_RSTOP, S_SSTOP, Path, MAIN_V)
+
+d = sys.argv[1].rstrip("/") if len(sys.argv) > 1 else "."
+N = int(sys.argv[2]) if len(sys.argv) > 2 else 8
+N_ARM = int(sys.argv[3]) if len(sys.argv) > 3 else 4
+GSTEP = float(sys.argv[4]) if len(sys.argv) > 4 else 3.0
+DRONE = "EMT Drone v7"
+TRACK = "Print Track EMT v7"
+OPER = "Operator v7"
+Y_S = 1500.0
+MARGIN = 10.0
+VMAX, ACC, VARC = 50.0, 8.0, 20.0
+PRINT_FR = 33
+PASS = Y_UP - Y_FRONT - 280.0          # straight pass between the r140 corners (610)
+V_PRINT = PASS / PRINT_FR
+DISK = 30.0
+SW1, SW2 = 164, 173
+DWELL_R = 50
+REACH_FR, OP_HOLD = 18, 30
+DWELL_S = 2 * REACH_FR + OP_HOLD
+SHOULDER_Z, ARM_L, HAND_DY, HAND_DZ = 1450.0, 650.0, 175.0, 140.0
+YP_IDLE = 2700.0
+LOOK = 1400.0
+
+
+def main_path(pz):
+    V = list(MAIN_V)
+    V[6] = ((Y_UP, pz), 140.0)
+    V[7] = ((Y_FRONT, pz), 140.0)
+    return Path(V, True)
+
+
+M = main_path(PZ_A)
+L = M.L
+PZ = PZ_A
+S_PASS0 = M.s_of("seg6")[0]
+S_HOLD = M.s_of("seg5")[0] + (M.at(M.s_of("seg5")[0])[1] - (Z_FIX + 20.0))
+assert abs(S_PASS0 - main_path(PZ_B).s_of("seg6")[0]) > 1   # depends on pz
+BR = {"R": dict(P=REF, sw=S_RSW, mg=S_RMG, stop=S_RSTOP, hold=REF.project((1340.0, 1440.0)), dwell=DWELL_R),
+      "S": dict(P=SVC, sw=S_SSW, mg=S_SMG, stop=S_SSTOP, hold=SVC.project((1340.0, Z_SRET)), dwell=DWELL_S)}
+
+
+def arcs(P):
+    return [(P.pc[i], P.pc[i + 1]) for i, p in enumerate(P.P) if p[0] == "A"]
+
+
+ARCS = {"M": arcs(M), "R": arcs(REF), "S": arcs(SVC)}
+
+
+def set_pz(pz, D):
+    global M, L, PZ, S_PASS0, ARCS
+    if abs(pz - PZ) < 1e-9: return
+    L_old = L
+    M = main_path(pz)
+    L, PZ = M.L, pz
+    S_PASS0 = M.s_of("seg6")[0]
+    ARCS["M"] = arcs(M)
+    for q in D:
+        if q["rt"] != "M": raise RuntimeError("drone off the main loop while the print height changes")
+        lap, r = divmod(q["s"], L_old)
+        if r > S_HOLD + 0.5: raise RuntimeError("drone past the hold mark while the print height changes")
+        q["s"] = lap * L + r
+
+
+def route_P(rt): return M if rt == "M" else BR[rt]["P"]
+
+
+def at(rt, s): return route_P(rt).at(s)
+
+
+def adv(q, ds):
+    """(route, s) of drone q after ds more along its way (switching to its branch / merging back)"""
+    rt, s = q["rt"], q["s"]
+    if rt == "M":
+        r = s % L
+        if q["dest"] and not q["done"]:
+            sw = BR[q["dest"]]["sw"]
+            if r <= sw + 1e-9 < r + ds:
+                return q["dest"], r + ds - sw
+        return "M", s + ds
+    b = BR[rt]
+    if s + ds > b["P"].L:
+        return "M", q["lap"] + b["mg"] + (s + ds - b["P"].L)
+    return rt, s + ds
+
+
+def boxes(y, z, dy, dz):
+    """three X layers: body (-30..1261), shaft hanger (-103..-93), grip (-66..-42)"""
+    sy, sz = y, z + 125.0
+    ny, nz = dz, -dy
+    xs, zs = [sy - 30, sy + 30], [sz - 30, sz + 30]
+    for sg in (-1, 1):
+        cy, cz = sy + sg * 45 * dy + 68.4 * ny, sz + sg * 45 * dz + 68.4 * nz
+        xs += [cy - 15, cy + 15]; zs += [cz - 15, cz + 15]
+        for b in (-10.0, 79.0):
+            xs.append(sy + sg * 60 * dy + b * ny); zs.append(sz + sg * 60 * dz + b * nz)
+    return ((y - 125, y + 125, z - 102, z + 166), (y - 11, y + 11, z - 105, z + 136),
+            (min(xs), max(xs), min(zs), max(zs)))
+
+
+def gap(A, B):
+    g = 1e9
+    for a, b in zip(A, B):
+        g = min(g, max(a[0] - b[1], b[0] - a[1], a[2] - b[3], b[2] - a[3]))
+    return g
+
+
+FUT, FUT_STEP, LEAD_LOOK = 600.0, 5.0, 900.0
+
+
+def sweep(q):
+    """boxes swept by drone q over its next FUT mm (union of consecutive samples per layer)"""
+    bs = [boxes(*at(*adv(q, FUT_STEP * k))) for k in range(int(FUT / FUT_STEP) + 1)]
+    return [tuple((min(a[0], b[0]), max(a[1], b[1]), min(a[2], b[2]), max(a[3], b[3])) for a, b in zip(x, y))
+            for x, y in zip(bs, bs[1:])]
+
+
+def key(rt, s): return (rt, s % L if rt == "M" else s)
+
+
+def free_ahead(q, others, horizon):
+    """others: list of box lists (a drone's current boxes, plus its next FUT mm if it leads q)"""
+    b0 = boxes(*at(q["rt"], q["s"]))
+    flat = [o for ob in others for o in ob]
+    g0 = [gap(b0, o) for o in flat]
+    near = [k for k, g in enumerate(g0) if g < MARGIN + horizon + 60]
+    flat = [flat[k] for k in near]
+    g0 = [g0[k] for k in near]
+
+    def bad(ds):
+        rt, s = adv(q, ds)
+        b = boxes(*at(rt, s))
+        for o, g0k in zip(flat, g0):
+            g = gap(b, o)
+            if g < MARGIN and g < g0k - 1e-6: return True
+        return False
+    step_, ds = 4.0, 0.0
+    while ds < horizon:
+        if bad(ds + step_):
+            lo, hi = ds, ds + step_
+            for _ in range(10):
+                mid = (lo + hi) / 2
+                if bad(mid): hi = mid
+                else: lo = mid
+            return lo
+        ds += step_
+    return horizon
+
+
+def leaders(D, i):
+    """drones on drone i's own way ahead (within LEAD_LOOK)"""
+    q = D[i]
+    ahead = [key(*adv(q, ds)) for ds in range(0, int(LEAD_LOOK) + 1, 10)]
+    out = set()
+    for j, o in enumerate(D):
+        if j == i: continue
+        kj = key(o["rt"], o["s"])
+        if any(a[0] == kj[0] and abs(a[1] - kj[1]) < 6 for a in ahead): out.add(j)
+    return out
+
+
+def mark_dist(s, mark):
+    t = s - (s % L) + mark
+    return t - s if t >= s - 1e-6 else t + L - s
+
+
+def arc_limit(q):
+    rt, s = q["rt"], q["s"]
+    v = VMAX
+    if rt == "M":
+        r = s % L
+        for a0, a1 in ARCS["M"]:
+            if a0 - 1e-6 <= r < a1: return VARC
+            v = min(v, math.sqrt(VARC ** 2 + 2 * ACC * ((a0 - r) % L)))
+        if q["dest"] == "S" and not q["done"] and r <= S_SSW:
+            v = min(v, math.sqrt(VARC ** 2 + 2 * ACC * (S_SSW - r)))
+    else:
+        for a0, a1 in ARCS[rt]:
+            if a0 - 1e-6 <= s < a1: return VARC
+            if a0 > s: v = min(v, math.sqrt(VARC ** 2 + 2 * ACC * (a0 - s)))
+    return v
+
+
+def ease(u): return u * u * (3 - 2 * u)
+
+
+def lerp(a, b, t, t0, t1):
+    if t <= t0: return a
+    if t >= t1: return b
+    return a + (b - a) * ease((t - t0) / (t1 - t0))
+
+
+SCENE_A = dict(pz=PZ_A, lift=90.0, a=90.0, latch=0.0, by=Y_S, bb=80.0, c=140.0, keep=0.0)
+SCENE_B = dict(pz=PZ_B, lift=130.0, a=1300.0, latch=35.0, by=0.0, bb=130.0, c=80.0, keep=1.0)
+
+
+def scene(phase, t):
+    if phase in ("A", "holdA"): return dict(SCENE_A)
+    if phase in ("B", "holdB"): return dict(SCENE_B)
+    if phase == "swap1":
+        if t <= 68: lift = lerp(90, 1305, t, 0, 60)
+        elif t < 152: lift = lerp(1305, 75, t, 68, 127)
+        else: lift = lerp(75, 130, t, 152, 164)
+        a = lift if t <= 68 else max(lift, 1300.0)
+        c = lerp(140, 160, t, 0, 12) if t < 132 else lerp(160, 80, t, 132, 152)
+        return dict(pz=lerp(PZ_A, PZ_B, t, 0, 30), lift=lift, a=a, latch=lerp(0, 35, t, 60, 68),
+                    by=lerp(Y_S, 0, t, 102, 152), bb=max(80.0, lift) if t >= 152 else 80.0, c=c, keep=1.0)
+    if phase == "swap2":
+        if t <= 12: lift = lerp(130, 75, t, 0, 12)
+        elif t <= 113: lift = lerp(75, 1305, t, 45, 105)
+        else: lift = lerp(1305, 90, t, 113, 173)
+        a = max(lift, 1300.0) if t <= 113 else lift
+        c = lerp(80, 160, t, 0, 20) if t < 72 else lerp(160, 140, t, 72, 80)
+        return dict(pz=lerp(PZ_B, PZ_A, t, 0, 30), lift=lift, a=a, latch=lerp(35, 0, t, 105, 113),
+                    by=lerp(0, Y_S, t, 20, 70), bb=max(80.0, lift) if t <= 12 else 80.0, c=c,
+                    keep=lerp(1, 0, t, 20, 70))
+    raise ValueError(phase)
+
+
+def new_drone(s):
+    return dict(rt="M", s=s, v=0.0, dest=None, done=False, lap=0.0, stop_t=None, served=False, lock=False,
+                ps=None, pb=0.0)
+
+
+def step(D, f, ctx):
+    """one frame of motion for every drone (printers move on the pass, the rest drive with the gap rule)"""
+    pos = [at(q["rt"], q["s"]) for q in D]
+    bx = [boxes(*p) for p in pos]
+    fut = [sweep(q) for q in D]
+    req = ctx["req"]
+    new = []
+    for i, q in enumerate(D):
+        ld = leaders(D, i)
+        others = [[bx[j]] + (fut[j] if j in ld else []) for j in range(len(D))
+                  if j != i and math.dist(pos[i][:2], pos[j][:2]) < LOOK]
+        if q["ps"] is not None:
+            p = f + 1 - q["ps"]
+            ns = q["pb"] + min(p * V_PRINT, PASS)
+            if free_ahead(q, others, V_PRINT + 4) < ns - q["s"] - 1e-6:
+                raise RuntimeError(f"print blocked: drone {i + 1} frame {f}")
+            q["v"] = ns - q["s"]
+            if p >= PRINT_FR: q["ps"] = None
+            new.append(ns)
+            continue
+        holds = []
+        if q["rt"] == "M":
+            r = q["s"] % L
+            holds.append(mark_dist(q["s"], S_PASS0))
+            if ctx["hold_on"] and i not in ctx["exempt"]: holds.append(mark_dist(q["s"], S_HOLD))
+            for bk, b in BR.items():
+                if req[bk] is not None and req[bk] != i and r < b["mg"] - 600:
+                    holds.append(b["mg"] - 600 - r)
+        else:
+            b = BR[q["rt"]]
+            if not q["served"]: holds.append(b["stop"] - q["s"])
+            elif not q["lock"]: holds.append(b["hold"] - q["s"])
+        vcap = min(q["v"] + ACC, VMAX, arc_limit(q))
+        for h in holds:
+            vcap = min(vcap, math.sqrt(2 * ACC * max(0.0, h)), max(0.0, h))
+        if vcap <= 1e-9:
+            q["v"] = 0.0
+            new.append(q["s"])
+            continue
+        fr = free_ahead(q, others, vcap + vcap * vcap / (2 * ACC) + 4)
+        v = max(0.0, min(vcap, math.sqrt(2 * ACC * fr), fr))
+        q["v"] = v
+        new.append(q["s"] + v)
+    # apply (switch / merge) after everyone decided
+    for q, ns in zip(D, new):
+        ds = ns - q["s"]
+        if ds <= 0: continue
+        rt0 = q["rt"]
+        if rt0 == "M" and q["dest"] and not q["done"]:
+            q["lap"] = q["s"] - (q["s"] % L)
+        q["rt"], q["s"] = adv(q, ds)
+        if rt0 != "M" and q["rt"] == "M":
+            q["done"] = True
+
+
+def packed():
+    D = [new_drone(S_HOLD)]
+    for k in range(1, N):
+        s = D[-1]["s"] - 260.0
+        while True:
+            q = new_drone(s)
+            b = boxes(*at("M", s))
+            ok = True
+            for o in D:
+                ob = sweep(o)
+                if min(gap(b, x) for x in ob) < MARGIN + 2: ok = False; break
+            if ok: break
+            s -= 5.0
+        D.append(q)
+    ctx = dict(req={"R": None, "S": None}, hold_on=True, exempt=set())
+    for f in range(3000):
+        step(D, f, ctx)
+        if f > 5 and max(q["v"] for q in D) < 1e-9: return D
+    raise RuntimeError("packing did not settle")
+
+
+def snapshot(D):
+    out = []
+    for q in D:
+        y, z, dy, dz = at(q["rt"], q["s"])
+        still = q["ps"] is not None or (q["rt"] != "M" and q["stop_t"] is not None and not q["served"])
+        out.append(dict(y=y, z=z, dy=dy, dz=dz, rt=q["rt"], s=q["s"], ps=q["ps"], still=still,
+                        stop_t=q["stop_t"]))
+    return out
+
+
+def canon(D): return sorted(round(q["s"] % L, 1) for q in D)
+
+
+def simulate(fmax=6000):
+    D = packed()
+    for q in D: q["s"] = q["s"] % L
+    state0 = canon(D)
+    phase, t0, prints, last_start = "A", 0, 0, -10 ** 9
+    ctx = dict(req={"R": None, "S": None}, hold_on=False, exempt=set())
+    hist, prints_log, marks, events = [], [], {"A": 0}, []
+    trips_assigned, trips_done = [], 0
+    for f in range(fmax):
+        sc = scene(phase, f - t0)
+        set_pz(sc["pz"], D)
+        hist.append(dict(d=snapshot(D), sc=sc, ph=phase, L=L))
+        # ---- phases ----
+        if phase in ("holdA", "holdB") and not ctx["exempt"] and \
+                all(q["rt"] == "M" and q["s"] % L <= S_HOLD + 0.5 for q in D):
+            phase, t0 = ("swap1" if phase == "holdA" else "swap2"), f
+            marks[phase] = f
+        if phase in ("swap1", "swap2"):
+            ln = SW1 if phase == "swap1" else SW2
+            if f - t0 >= ln and max(q["v"] for q in D) < 1e-9:
+                if phase == "swap2":
+                    c = canon(D)
+                    err = max(abs(a - b) for a, b in zip(c, state0))
+                    print("loop end state error (mm):", round(err, 2))
+                    if err > 2.0: raise RuntimeError("state at release differs from frame 0")
+                    return hist, prints_log, marks, f, events
+                phase, t0, prints, last_start = "B", f, 0, -10 ** 9
+                ctx.update(hold_on=False, exempt=set())
+                marks["B"] = f
+        # ---- branch stops, merge locks ----
+        for i, q in enumerate(D):
+            if q["rt"] == "M": continue
+            b = BR[q["rt"]]
+            if not q["served"]:
+                if q["stop_t"] is None and abs(q["s"] - b["stop"]) < 0.5 and q["v"] < 0.5:
+                    q["stop_t"] = f
+                    events.append((("refill" if q["rt"] == "R" else "service") + f" stop d{i + 1}", f))
+                if q["stop_t"] is not None and f - q["stop_t"] >= b["dwell"]:
+                    q["served"] = True
+            elif not q["lock"] and q["s"] >= b["hold"] - 300:
+                ctx["req"][q["rt"]] = i
+                mg = b["mg"]
+                busy = any(o["rt"] == "M" and mg - 590 <= o["s"] % L <= mg + 100 for o in D)
+                if not busy:
+                    q["lock"] = True
+                    events.append((("refill" if q["rt"] == "R" else "service") + f" merge granted d{i + 1}", f))
+        for bk, b in BR.items():
+            i = ctx["req"][bk]
+            if i is not None and D[i]["rt"] == "M" and D[i]["s"] % L > b["mg"] + 50:
+                ctx["req"][bk] = None
+                q = D[i]
+                q.update(dest=None, done=False, stop_t=None, served=False, lock=False)
+                trips_done += 1
+                events.append((("refill" if bk == "R" else "service") + f" back on main d{i + 1}", f))
+        # ---- print starts ----
+        if phase in ("A", "B", "holdA", "holdB"):
+            for i, q in enumerate(D):
+                if q["rt"] != "M" or q["ps"] is not None: continue
+                if abs(q["s"] % L - S_PASS0) < 0.5 and q["v"] < 0.5 and f >= last_start + PRINT_FR:
+                    q["ps"] = f
+                    q["s"] = q["pb"] = q["s"] - (q["s"] % L) + S_PASS0
+                    last_start = f
+                    prints_log.append((i, f, "A" if phase in ("A", "holdA") else "B"))
+                    if phase in ("A", "B"):
+                        prints += 1
+                        if phase == "A" and len(trips_assigned) < 2:
+                            q["dest"] = "R" if not trips_assigned else "S"
+                            trips_assigned.append(i)
+                            events.append((("refill" if q["dest"] == "R" else "service") + f" -> d{i + 1}", f))
+                        if prints >= N_ARM and (phase == "B" or trips_done == 2):
+                            ctx["hold_on"] = True
+                            phase = "hold" + phase
+                            marks[phase] = f
+                            for j, o in enumerate(D):
+                                r = o["s"] % L
+                                if j == i or not (o["rt"] == "M" and r < S_HOLD and
+                                                  o["v"] ** 2 / (2 * ACC) < S_HOLD - r - 0.5):
+                                    ctx["exempt"].add(j)
+                    break
+        # ---- motion ----
+        laps = [q["s"] // L for q in D]
+        step(D, f, ctx)
+        for j, q in enumerate(D):
+            if j in ctx["exempt"] and q["rt"] == "M" and q["s"] // L > laps[j]:
+                ctx["exempt"].discard(j)
+        if phase in ("A",) and prints >= N_ARM and trips_done == 2 and not ctx["hold_on"]:
+            pass
+    raise RuntimeError("no loop end")
+
+
+def obj_hits(P, sc):
+    n = 0
+    for a in range(N):
+        for b in range(a + 1, N):
+            if gap(boxes(*P[a]), boxes(*P[b])) < -0.5: n += 1
+    objs = [(-300, 300, sc["a"] - 60, sc["a"] + 300), (sc["by"] - 300, sc["by"] + 300, sc["bb"] - 60, sc["bb"]),
+            (Y_S - 300, Y_S + 300, 0, sc["c"] + 60), (Y_S - 300, Y_S + 300, 0, 720)]
+    for y, z, _, _ in P:
+        for y0, y1, z0, z1 in objs:
+            if y - 125 < y1 and y0 < y + 125 and z - R < z1 - 0.5 and z0 < z + 166: n += 1
+        if y - 125 < 1590 and 1210 < y + 125 and z - 102 < 1900 and 1650 < z + 166: n += 1   # refill magazine
+    return n
+
+
+def pose_for(y, z):
+    hy, hz = y + HAND_DY, z + HAND_DZ
+    th = math.acos(max(-1.0, min(1.0, (SHOULDER_Z - hz) / ARM_L)))
+    return hy + ARM_L * math.sin(th), math.degrees(th)
+
+
+def operator(H):
+    out = []
+    for h in H:
+        p = (YP_IDLE, 0.0)
+        for q in h["d"]:
+            if q["rt"] == "S" and q["stop_t"] is not None:
+                t = len(out) - q["stop_t"]
+                if 0 <= t <= DWELL_S:
+                    g = pose_for(q["y"], q["z"])
+                    if t < REACH_FR: u = ease(t / REACH_FR)
+                    elif t <= REACH_FR + OP_HOLD: u = 1.0
+                    else: u = 1 - ease((t - REACH_FR - OP_HOLD) / REACH_FR)
+                    p = (YP_IDLE + (g[0] - YP_IDLE) * u, g[1] * u)
+        out.append(p)
+    return out
+
+
+if __name__ == "__main__":
+    H, PL, marks, T, EV = simulate()
+    print("marks:", marks, "T =", T)
+    for e in EV: print("  ", e)
+    pa = [p for p in PL if p[2] == "A"]
+    pb = [p for p in PL if p[2] == "B"]
+    print("prints A:", len(pa), "B:", len(pb))
+    clash = 0
+    for f in range(T):
+        P = [(q["y"], q["z"], q["dy"], q["dz"]) for q in H[f]["d"]]
+        c = obj_hits(P, H[f]["sc"])
+        if c and clash < 5: print("clash at", f, H[f]["ph"], c)
+        clash += c
+    print("clashes:", clash)
+    if clash: sys.exit(1)
+    disk = []
+    for f in range(T):
+        ph = H[f]["ph"]
+        if ph in ("B", "holdB"):
+            disk.append(DISK * sum(min(1.0, max(0.0, (f - ps) / PRINT_FR)) for _, ps, _ in pb) / max(1, len(pb)))
+        elif ph == "swap2":
+            disk.append(DISK * H[f]["sc"]["keep"])
+        else:
+            disk.append(0.0)
+    OP = operator(H[:T])
+    G = round(T / GSTEP)
+    FR = [round(g * T / G) for g in range(G)]
+    print("GIF frames:", G)
+
+    H0 = H[0]
+    sc0 = H0["sc"]
+    op0 = OP[0]
+    ins = []
+    for i in range(N):
+        q = H0["d"][i]
+        p = {"path": f"{d}/{DRONE}.sc", "translate": [0, round(q["y"], 3), round(q["z"], 3)], "structure": True,
+             "flexible": True}
+        if i: p["reuse"] = True
+        ins.append({"command": "component.insert_design", "params": p})
+    parts = [("Shelf A v7", [0, 0, sc0["a"] - 130], False),
+             ("Shelf B v7", [0, sc0["by"], sc0["bb"] - 130], True),
+             ("Shelf Lift v7", [0, 0, sc0["lift"]], False),
+             ("Park Latch v7", [0, 0, 0], True),
+             ("Storage Stack v7", [0, Y_S, sc0["c"]], False),
+             ("Stack Lift v7", [0, Y_S, sc0["c"]], False),
+             (TRACK, [0, 0, sc0["pz"]], False),
+             (OPER, [0, op0[0], 0], True)]
+    for name, tr, flex in parts:
+        p = {"path": f"{d}/{name}.sc", "translate": [round(x, 3) for x in tr], "structure": True}
+        if flex: p["flexible"] = True
+        ins.append({"command": "component.insert_design", "params": p})
+    json.dump({"commands": ins}, open(f"{d}/emt_inserts.json", "w"), indent=1)
+
+    def jn(k, j): return j if k == 1 else f"{DRONE}:{k}: {j}"
+
+    def planar(name, occ, origin):
+        fr = {"origin": origin, "z": [1, 0, 0], "x": [0, 1, 0]}
+        return {"command": "joint.create", "params": {
+            "type": "planar", "name": name, "flip": True, "limits": [[-6000, 6000], [-3000, 3000], [0, 0]],
+            "quiet": True, "a": {"occurrence": 0, "frame": fr}, "b": {"occurrence": occ, "frame": fr}}}
+
+    setup = [{"command": "occurrence.ground", "params": {"occurrence": f"{DRONE}:{k}", "grounded": False}}
+             for k in range(1, N + 1)]
+    movers = {"Shelf A v7": ("Shelf A Travel", [500, 0, sc0["a"]]),
+              "Shelf B v7": ("Shelf B Travel", [500, sc0["by"], sc0["bb"]]),
+              "Shelf Lift v7": ("Shelf Lift Travel", [500, 0, sc0["lift"]]),
+              "Storage Stack v7": ("Stack Travel", [500, Y_S, sc0["c"]]),
+              "Stack Lift v7": ("Stack Lift Travel", [500, Y_S, sc0["c"]]),
+              TRACK: ("Print Track Travel", [500, 0, sc0["pz"]]),
+              OPER: ("Operator Travel", [500, op0[0], 0])}
+    for name in movers:
+        setup.append({"command": "occurrence.ground", "params": {"occurrence": f"{name}:1", "grounded": False}})
+    setup.append({"command": "occurrence.ground", "params": {"occurrence": "Park Latch v7:1", "grounded": True}})
+    for i in range(N):
+        q = H0["d"][i]
+        setup.append(planar(f"Travel {i + 1}", f"{DRONE}:{i + 1}", [500, q["y"], q["z"]]))
+    for name, (jname, org) in movers.items():
+        setup.append(planar(jname, f"{name}:1", org))
+    json.dump({"commands": setup}, open(f"{d}/emt_setup.json", "w"), indent=1)
+
+    # ---- heads + drum: still on the pass and at the refill / service stops, moving everywhere else ----
+    key0 = {round(H[0]["d"][j]["s"] % H[0]["L"], 1): j for j in range(N)}
+    PERM = []
+    for i in range(N):
+        r = H[T]["d"][i]["s"] % H[T]["L"]
+        PERM.append(min(key0, key=lambda k: abs(k - r)))
+    PERM = [key0[k] for k in PERM]
+    INV = [PERM.index(j) for j in range(N)]
+    RAMP = 6.0
+    still = [[f for f in range(T) if H[f]["d"][i]["still"]] for i in range(N)]
+    env = []
+    for i in range(N):
+        ev = sorted(still[i] + [f + T for f in still[PERM[i]]] + [f - T for f in still[INV[i]]])
+        e, q = [], 0
+        for f in range(T + 1):
+            while q + 1 < len(ev) and abs(ev[q + 1] - f) <= abs(ev[q] - f): q += 1
+            e.append(min(1.0, abs(ev[q] - f) / RAMP) if ev else 1.0)
+        env.append(e)
+    P_HEAD = T / max(1, round(T / 24.0))
+    W0 = 2.0
+    ang = []
+    for i in range(N):
+        roll, act = [0.0], [0.0]
+        for f in range(T):
+            r_, a_ = 0.0, 0.0
+            if H[f]["d"][i]["ps"] is not None:
+                r_ = (H[f + 1]["d"][i]["s"] - H[f]["d"][i]["s"]) / R * 180 / math.pi
+            else:
+                a_ = env[i][f]
+            roll.append(roll[-1] + r_)
+            act.append(act[-1] + a_)
+        kk = round((W0 * act[-1] + roll[-1]) / 120.0)
+        w = (120.0 * kk - roll[-1]) / act[-1]
+        ang.append([roll[f] + w * act[f] for f in range(T + 1)])
+    # grips turn with the heading (unwrapped)
+    grip = []
+    for i in range(N):
+        a, prev = [], None
+        for f in range(T + 1):
+            q = H[f]["d"][i]
+            g = math.degrees(math.atan2(q["dz"], q["dy"]))
+            if prev is not None:
+                while g - prev > 180: g -= 360
+                while g - prev < -180: g += 360
+            a.append(g)
+            prev = g
+        grip.append(a)
+    print("head period", round(P_HEAD, 2), "perm", PERM)
+
+    def vals_at(f):
+        h, sc = H[f], H[f]["sc"]
+        out = {}
+        for i in range(N):
+            q = h["d"][i]
+            k = i + 1
+            out[(f"Travel {k}", 0)] = q["y"] - H0["d"][i]["y"]
+            out[(f"Travel {k}", 1)] = q["z"] - H0["d"][i]["z"]
+            out[(jn(k, "Drum Spin"), None)] = ang[i][f]
+            hx = 260.0 * env[i][f] * math.sin(2 * math.pi * f / P_HEAD)
+            out[(jn(k, "Build Head X"), None)] = hx
+            out[(jn(k, "Support Head X"), None)] = -hx
+            out[(jn(k, "Grip Turn L"), None)] = grip[i][f]
+            out[(jn(k, "Grip Turn R"), None)] = grip[i][f]
+        out[("Shelf A Travel", 0)] = 0.0
+        out[("Shelf A Travel", 1)] = sc["a"] - sc0["a"]
+        out[("Shelf B Travel", 0)] = sc["by"] - sc0["by"]
+        out[("Shelf B Travel", 1)] = sc["bb"] - sc0["bb"]
+        out[("Shelf Lift Travel", 0)] = 0.0
+        out[("Shelf Lift Travel", 1)] = sc["lift"] - sc0["lift"]
+        out[("Stack Travel", 0)] = 0.0
+        out[("Stack Travel", 1)] = sc["c"] - sc0["c"]
+        out[("Stack Lift Travel", 0)] = 0.0
+        out[("Stack Lift Travel", 1)] = sc["c"] - sc0["c"]
+        out[("Print Track Travel", 0)] = 0.0
+        out[("Print Track Travel", 1)] = sc["pz"] - sc0["pz"]
+        out[("Latch L", None)] = sc["latch"]
+        out[("Latch R", None)] = sc["latch"]
+        out[("Part B Rise", None)] = disk[f]
+        out[("Operator Travel", 0)] = OP[f][0] - op0[0]
+        out[("Operator Travel", 1)] = 0.0
+        out[("Shoulder", None)] = OP[f][1]
+        return out
+
+    V = [vals_at(f) for f in FR]
+    CH = 128
+    chunks = [(a, min(a + CH, G)) for a in range(0, G, CH)]
+    if chunks[-1][1] - chunks[-1][0] < 2:
+        a, b = chunks.pop()
+        pa_, _ = chunks.pop()
+        chunks += [(pa_, pa_ + CH - 2), (pa_ + CH - 2, b)]
+    studies = []
+    for ci, (a, b) in enumerate(chunks):
+        keys = []
+        for (j, idx) in V[0]:
+            pts = [[g - a, round(V[g][(j, idx)], 3)] for g in range(a, b)]
+            keep = [pts[0]] + [pts[q] for q in range(1, len(pts) - 1)
+                               if abs(pts[q][1] - (pts[q - 1][1] + pts[q + 1][1]) / 2) > 0.005] + [pts[-1]]
+            t = {"joint": j, "points": keep}
+            if idx is not None: t["index"] = idx
+            keys.append(t)
+        studies.append({"command": "motion.study", "params": {"name": f"V7 EMT {ci + 1}", "steps": b - a - 1,
+                                                              "keys": keys}})
+    json.dump({"commands": studies}, open(f"{d}/emt_studies.json", "w"), indent=1)
+    json.dump({"T": T, "G": G, "chunks": chunks, "marks": marks, "events": EV,
+               "prints_A": len(pa), "prints_B": len(pb)}, open(f"{d}/emt_meta.json", "w"), indent=1)
+    print("chunks:", chunks)

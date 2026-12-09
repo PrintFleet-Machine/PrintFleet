@@ -1,0 +1,32 @@
+1. THROUGHPUT (one 24x24" layer, 25% filled, 0.2 mm)
+   layer volume 18 cm3 -> 12.5 min per drone with 2 hotends at 12 mm3/s
+   lap >= 12.5 min; print-run speed 10.3 mm/s (24 in/min)
+   fleet of 19: 18 mm of Z per hour (0.72 in/h), ~2.0 kg/h PLA at full flow
+   prototype of 5: 5 mm/h (0.19 in/h)
+
+2. NIP HEATER (24 zones, only zones over material switch on)
+   energy 140 kJ/m2 (sim 70 kJ/m2 x 2.0 for slow-speed losses)
+   all 24 zones on: 865 W; typical part (~40% zones on): 346 W
+   heating time 66 s per lap of 750 s -> duty 9%
+
+3. 48 V ON THE EMT (L tube +, R tube -)
+   per drone: peak 20.5 A (heater on), average 4.1 A; fleet ~111 A (5.3 kW)
+   EMT steel section 113 mm2 -> 1.51 mOhm/m per tube
+   worst segment 53 A over 2 m: drop 0.32 V (0.7%) - fine IF every joint is bonded
+   brushes: 2.1 cm2 per pole -> 25 A continuous vs 20.5 A peak (TIGHT)
+   battery buffer: carries the heater peak and the 3" bends; average from the rail 4.1 A
+
+4. NIP + PRINT RUN STIFFNESS
+   nip pressure 0.17 MPa (full line) to 0.67 MPa (on the roads only) - fusion bonding wants ~0.1-1 MPa: OK
+   backing beam I = 138 x10^3 mm4; 388 N per side at mid-span -> 0.077 mm sag (38% of a layer)
+   drum runout must stay under ~0.05 mm: a rolled-and-riveted sheet drum will NOT hold that -> turned tube
+
+5. LEAD SCREWS (self-locking = holds with the power off)
+   store T8x2 (10 shelves, 4 screws): lead angle 5.2 deg vs friction 10.2 deg -> self-locking; 98 N, 0.095 N m to raise
+   lift T8x2 (shelf + 30 kg part, 4 screws): lead angle 5.2 deg vs friction 10.2 deg -> self-locking; 83 N, 0.080 N m to raise
+   tilt T8x8 donor screw: lead angle 20.0 deg vs friction 10.2 deg -> BACK-DRIVES; 148 N, 0.302 N m to raise
+
+6. LAYER REGISTRATION
+   GT2 belt lock: 32 um per microstep along the run; belt is shared by all drones -> same reference
+   drum surface must match travel: slip < 0.1 mm over 680 mm = 0.015% (drum motor synced to belt teeth)
+   layer strain from drum curvature: 0.10% - negligible

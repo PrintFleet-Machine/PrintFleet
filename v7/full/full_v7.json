@@ -1,0 +1,5036 @@
+{
+ "commands": [
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Up Column L",
+    "diameter": 23.4,
+    "height": 1835.0,
+    "base": [
+     -50.0,
+     0.02,
+     299.0
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Up Column L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Up Column R",
+    "diameter": 23.4,
+    "height": 1835.0,
+    "base": [
+     1281.0,
+     0.02,
+     299.0
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Up Column R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return L",
+    "diameter": 23.4,
+    "height": 1396.48,
+    "base": [
+     -50.0,
+     139.0,
+     2273.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Return L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return R",
+    "diameter": 23.4,
+    "height": 1396.48,
+    "base": [
+     1281.0,
+     139.0,
+     2273.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Return R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 0 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1532.993,
+     2273.196
+    ],
+    "axis": [
+     0.0,
+     0.991445,
+     -0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 0 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 0 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1532.993,
+     2273.196
+    ],
+    "axis": [
+     0.0,
+     0.991445,
+     -0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 0 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 1 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1569.329,
+     2268.804
+    ],
+    "axis": [
+     0.0,
+     0.92388,
+     -0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 1 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 1 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1569.329,
+     2268.804
+    ],
+    "axis": [
+     0.0,
+     0.92388,
+     -0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 1 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 2 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1603.29,
+     2255.157
+    ],
+    "axis": [
+     0.0,
+     0.793353,
+     -0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 2 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 2 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1603.29,
+     2255.157
+    ],
+    "axis": [
+     0.0,
+     0.793353,
+     -0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 2 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 3 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1632.562,
+     2233.185
+    ],
+    "axis": [
+     0.0,
+     0.608761,
+     -0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 3 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 3 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1632.562,
+     2233.185
+    ],
+    "axis": [
+     0.0,
+     0.608761,
+     -0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 3 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 4 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1655.15,
+     2204.386
+    ],
+    "axis": [
+     0.0,
+     0.382683,
+     -0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 4 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 4 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1655.15,
+     2204.386
+    ],
+    "axis": [
+     0.0,
+     0.382683,
+     -0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 4 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 5 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1669.514,
+     2170.722
+    ],
+    "axis": [
+     0.0,
+     0.130526,
+     -0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 5 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Return Bend 5 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1669.514,
+     2170.722
+    ],
+    "axis": [
+     0.0,
+     0.130526,
+     -0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Return Bend 5 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3 Down L",
+    "diameter": 23.4,
+    "height": 1283.3,
+    "base": [
+     -50.0,
+     1674.48,
+     2134.0
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3 Down L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3 Down R",
+    "diameter": 23.4,
+    "height": 1283.3,
+    "base": [
+     1281.0,
+     1674.48,
+     2134.0
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3 Down R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 0 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1674.676,
+     853.187
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     -0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 0 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 0 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1674.676,
+     853.187
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     -0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 0 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 1 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1670.284,
+     816.851
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     -0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 1 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 1 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1670.284,
+     816.851
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     -0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 1 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 2 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1656.637,
+     782.89
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     -0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 2 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 2 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1656.637,
+     782.89
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     -0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 2 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 3 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1634.665,
+     753.618
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     -0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 3 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 3 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1634.665,
+     753.618
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     -0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 3 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 4 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1605.866,
+     731.03
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     -0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 4 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 4 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1605.866,
+     731.03
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     -0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 4 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 5 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1572.202,
+     716.666
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     -0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 5 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 5 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1572.202,
+     716.666
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     -0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 5 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 6 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1535.967,
+     711.504
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 6 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 6 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1535.967,
+     711.504
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 6 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 7 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1499.631,
+     715.896
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 7 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 7 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1499.631,
+     715.896
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 7 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 8 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1465.67,
+     729.543
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 8 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 8 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1465.67,
+     729.543
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 8 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 9 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1436.398,
+     751.515
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 9 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 9 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1436.398,
+     751.515
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 9 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 10 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1413.81,
+     780.314
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 10 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 10 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1413.81,
+     780.314
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 10 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 11 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     1399.446,
+     813.978
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 11 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q3-Q2 Bottom U 11 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     1399.446,
+     813.978
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Q3-Q2 Bottom U 11 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2 Up L",
+    "diameter": 23.4,
+    "height": 1026.6,
+    "base": [
+     -50.0,
+     1394.48,
+     850.7
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2 Up L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2 Up R",
+    "diameter": 23.4,
+    "height": 1026.6,
+    "base": [
+     1281.0,
+     1394.48,
+     850.7
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2 Up R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 0 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1394.676,
+     1874.813
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 0 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 0 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1394.676,
+     1874.813
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 0 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 1 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1388.873,
+     1921.864
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 1 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 1 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1388.873,
+     1921.864
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 1 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 2 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1371.09,
+     1965.81
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 2 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 2 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1371.09,
+     1965.81
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 2 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 3 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1342.539,
+     2003.656
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 3 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 3 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1342.539,
+     2003.656
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 3 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 4 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1305.166,
+     2032.823
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 4 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 4 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1305.166,
+     2032.823
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 4 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 5 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1261.517,
+     2051.323
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 5 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 5 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1261.517,
+     2051.323
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 5 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 6 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1214.567,
+     2057.896
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     -0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 6 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 6 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1214.567,
+     2057.896
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     -0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 6 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 7 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1167.516,
+     2052.093
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     -0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 7 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 7 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1167.516,
+     2052.093
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     -0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 7 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 8 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1123.57,
+     2034.31
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     -0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 8 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 8 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1123.57,
+     2034.31
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     -0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 8 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 9 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1085.724,
+     2005.759
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     -0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 9 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 9 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1085.724,
+     2005.759
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     -0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 9 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 10 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1056.557,
+     1968.386
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     -0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 10 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 10 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1056.557,
+     1968.386
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     -0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 10 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 11 L",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     -50.0,
+     1038.057,
+     1924.737
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     -0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 11 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q2-Q1 Top U 11 R",
+    "diameter": 23.4,
+    "height": 50.355,
+    "base": [
+     1281.0,
+     1038.057,
+     1924.737
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     -0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Q2-Q1 Top U 11 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q1 Down L",
+    "diameter": 23.4,
+    "height": 1578.3,
+    "base": [
+     -50.0,
+     1031.68,
+     1877.3
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Q1 Down L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Q1 Down R",
+    "diameter": 23.4,
+    "height": 1578.3,
+    "base": [
+     1281.0,
+     1031.68,
+     1877.3
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Q1 Down R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Stub L",
+    "diameter": 23.4,
+    "height": 75.38,
+    "base": [
+     -50.0,
+     -139.0,
+     2273.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Stub L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Stub R",
+    "diameter": 23.4,
+    "height": 75.38,
+    "base": [
+     1281.0,
+     -139.0,
+     2273.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Stub R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 0 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     -211.893,
+     2273.196
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     -0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 0 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 0 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     -211.893,
+     2273.196
+    ],
+    "axis": [
+     0.0,
+     -0.991445,
+     -0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 0 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 1 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     -248.229,
+     2268.804
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     -0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 1 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 1 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     -248.229,
+     2268.804
+    ],
+    "axis": [
+     0.0,
+     -0.92388,
+     -0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 1 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 2 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     -282.19,
+     2255.157
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     -0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 2 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 2 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     -282.19,
+     2255.157
+    ],
+    "axis": [
+     0.0,
+     -0.793353,
+     -0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 2 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 3 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     -311.462,
+     2233.185
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     -0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 3 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 3 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     -311.462,
+     2233.185
+    ],
+    "axis": [
+     0.0,
+     -0.608761,
+     -0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 3 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 4 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     -334.05,
+     2204.386
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     -0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 4 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 4 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     -334.05,
+     2204.386
+    ],
+    "axis": [
+     0.0,
+     -0.382683,
+     -0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 4 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 5 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     -348.414,
+     2170.722
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     -0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 5 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Front Bend 5 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     -348.414,
+     2170.722
+    ],
+    "axis": [
+     0.0,
+     -0.130526,
+     -0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Front Bend 5 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Bay Drop L",
+    "diameter": 23.4,
+    "height": 445.0,
+    "base": [
+     -50.0,
+     -353.38,
+     2134.0
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Bay Drop L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Bay Drop R",
+    "diameter": 23.4,
+    "height": 445.0,
+    "base": [
+     1281.0,
+     -353.38,
+     2134.0
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Bay Drop R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bay End Stop L",
+    "diameter": 34,
+    "height": 30,
+    "base": [
+     -50.0,
+     -353.38,
+     1660.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Bay End Stop L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bay End Stop R",
+    "diameter": 34,
+    "height": 30,
+    "base": [
+     1281.0,
+     -353.38,
+     1660.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Bay End Stop R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 0 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     -0.196,
+     2131.513
+    ],
+    "axis": [
+     0.0,
+     0.130526,
+     0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 0 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 0 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     -0.196,
+     2131.513
+    ],
+    "axis": [
+     0.0,
+     0.130526,
+     0.991445
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 0 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 1 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     4.196,
+     2167.849
+    ],
+    "axis": [
+     0.0,
+     0.382683,
+     0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 1 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 1 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     4.196,
+     2167.849
+    ],
+    "axis": [
+     0.0,
+     0.382683,
+     0.92388
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 1 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 2 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     17.843,
+     2201.81
+    ],
+    "axis": [
+     0.0,
+     0.608761,
+     0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 2 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 2 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     17.843,
+     2201.81
+    ],
+    "axis": [
+     0.0,
+     0.608761,
+     0.793353
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 2 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 3 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     39.815,
+     2231.082
+    ],
+    "axis": [
+     0.0,
+     0.793353,
+     0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 3 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 3 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     39.815,
+     2231.082
+    ],
+    "axis": [
+     0.0,
+     0.793353,
+     0.608761
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 3 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 4 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     68.614,
+     2253.67
+    ],
+    "axis": [
+     0.0,
+     0.92388,
+     0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 4 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 4 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     68.614,
+     2253.67
+    ],
+    "axis": [
+     0.0,
+     0.92388,
+     0.382683
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 4 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 5 L",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     -50.0,
+     102.278,
+     2268.034
+    ],
+    "axis": [
+     0.0,
+     0.991445,
+     0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 5 L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Back Arm (down) 5 R",
+    "diameter": 23.4,
+    "height": 39.547,
+    "base": [
+     1281.0,
+     102.278,
+     2268.034
+    ],
+    "axis": [
+     0.0,
+     0.991445,
+     0.130526
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Back Arm (down) 5 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Front Arm (flat) L",
+    "diameter": 23.4,
+    "height": 136.0,
+    "base": [
+     -50.0,
+     -141.0,
+     2273.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Front Arm (flat) L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "EMT Switch Front Arm (flat) R",
+    "diameter": 23.4,
+    "height": 136.0,
+    "base": [
+     1281.0,
+     -141.0,
+     2273.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "EMT Switch Front Arm (flat) R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Switch Hub Plate L",
+    "length": 8.0,
+    "width": 400,
+    "height": 270.0,
+    "center": [
+     -90.0,
+     0.0,
+     2198.0
+    ],
+    "operation": "new",
+    "body_name": "Switch Hub Plate L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Switch Back Arm Pivot L",
+    "diameter": 16,
+    "height": 10,
+    "base": [
+     -80.0,
+     140.0,
+     2273.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Switch Back Arm Pivot L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Switch Front Arm Pivot L",
+    "diameter": 16,
+    "height": 10,
+    "base": [
+     -80.0,
+     -140.0,
+     2273.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Switch Front Arm Pivot L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Back Arm Actuator L",
+    "diameter": 22,
+    "height": 162.788,
+    "base": [
+     -90.0,
+     190,
+     2323.0
+    ],
+    "axis": [
+     0.0,
+     -0.737154,
+     -0.675725
+    ],
+    "operation": "new",
+    "body_name": "Back Arm Actuator L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Front Arm Actuator L",
+    "diameter": 22,
+    "height": 122.577,
+    "base": [
+     -90.0,
+     -190,
+     2323.0
+    ],
+    "axis": [
+     0.0,
+     0.97898,
+     -0.203954
+    ],
+    "operation": "new",
+    "body_name": "Front Arm Actuator L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Switch Lockout Rocker L",
+    "length": 6.0,
+    "width": 220,
+    "height": 12.0,
+    "center": [
+     -90.0,
+     0.0,
+     2319.0
+    ],
+    "operation": "new",
+    "body_name": "Switch Lockout Rocker L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Switch Lockout Pivot L",
+    "diameter": 14,
+    "height": 8,
+    "base": [
+     -94.0,
+     0,
+     2319.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Switch Lockout Pivot L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Switch Hub Plate R",
+    "length": 8.0,
+    "width": 400,
+    "height": 270.0,
+    "center": [
+     1321.0,
+     0.0,
+     2198.0
+    ],
+    "operation": "new",
+    "body_name": "Switch Hub Plate R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Switch Back Arm Pivot R",
+    "diameter": 16,
+    "height": 10,
+    "base": [
+     1311.0,
+     140.0,
+     2273.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Switch Back Arm Pivot R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Switch Front Arm Pivot R",
+    "diameter": 16,
+    "height": 10,
+    "base": [
+     1311.0,
+     -140.0,
+     2273.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Switch Front Arm Pivot R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Back Arm Actuator R",
+    "diameter": 22,
+    "height": 162.788,
+    "base": [
+     1321.0,
+     190,
+     2323.0
+    ],
+    "axis": [
+     0.0,
+     -0.737154,
+     -0.675725
+    ],
+    "operation": "new",
+    "body_name": "Back Arm Actuator R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Front Arm Actuator R",
+    "diameter": 22,
+    "height": 122.577,
+    "base": [
+     1321.0,
+     -190,
+     2323.0
+    ],
+    "axis": [
+     0.0,
+     0.97898,
+     -0.203954
+    ],
+    "operation": "new",
+    "body_name": "Front Arm Actuator R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Switch Lockout Rocker R",
+    "length": 6.0,
+    "width": 220,
+    "height": 12.0,
+    "center": [
+     1321.0,
+     0.0,
+     2319.0
+    ],
+    "operation": "new",
+    "body_name": "Switch Lockout Rocker R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Switch Lockout Pivot R",
+    "diameter": 14,
+    "height": 8,
+    "base": [
+     1317.0,
+     0,
+     2319.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Switch Lockout Pivot R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Switch Hub Tie",
+    "length": 1631.0,
+    "width": 30,
+    "height": 40.0,
+    "center": [
+     615.5,
+     0.0,
+     2353.0
+    ],
+    "operation": "new",
+    "body_name": "Switch Hub Tie"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Post Front L",
+    "length": 40.0,
+    "width": 40.0,
+    "height": 2413.0,
+    "center": [
+     -200.0,
+     -631.68,
+     1206.5
+    ],
+    "operation": "new",
+    "body_name": "Post Front L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Post Front R",
+    "length": 40.0,
+    "width": 40.0,
+    "height": 2413.0,
+    "center": [
+     1431.0,
+     -631.68,
+     1206.5
+    ],
+    "operation": "new",
+    "body_name": "Post Front R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Post Rack Front L",
+    "length": 40.0,
+    "width": 40.0,
+    "height": 2413.0,
+    "center": [
+     -200.0,
+     -110.0,
+     1206.5
+    ],
+    "operation": "new",
+    "body_name": "Post Rack Front L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Post Rack Front R",
+    "length": 40.0,
+    "width": 40.0,
+    "height": 2413.0,
+    "center": [
+     1431.0,
+     -110.0,
+     1206.5
+    ],
+    "operation": "new",
+    "body_name": "Post Rack Front R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Post Back L",
+    "length": 40.0,
+    "width": 40.0,
+    "height": 2413.0,
+    "center": [
+     -200.0,
+     1881.18,
+     1206.5
+    ],
+    "operation": "new",
+    "body_name": "Post Back L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Post Back R",
+    "length": 40.0,
+    "width": 40.0,
+    "height": 2413.0,
+    "center": [
+     1431.0,
+     1881.18,
+     1206.5
+    ],
+    "operation": "new",
+    "body_name": "Post Back R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Side Beam L",
+    "length": 40.0,
+    "width": 2552.86,
+    "height": 40.0,
+    "center": [
+     -200.0,
+     624.75,
+     2393.0
+    ],
+    "operation": "new",
+    "body_name": "Top Side Beam L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base Side Beam L",
+    "length": 40.0,
+    "width": 2552.86,
+    "height": 40,
+    "center": [
+     -200.0,
+     624.75,
+     20.0
+    ],
+    "operation": "new",
+    "body_name": "Base Side Beam L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Mid Side Rail L",
+    "length": 20.0,
+    "width": 2552.86,
+    "height": 40,
+    "center": [
+     -200.0,
+     624.75,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Mid Side Rail L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Side Beam R",
+    "length": 40.0,
+    "width": 2552.86,
+    "height": 40.0,
+    "center": [
+     1431.0,
+     624.75,
+     2393.0
+    ],
+    "operation": "new",
+    "body_name": "Top Side Beam R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base Side Beam R",
+    "length": 40.0,
+    "width": 2552.86,
+    "height": 40,
+    "center": [
+     1431.0,
+     624.75,
+     20.0
+    ],
+    "operation": "new",
+    "body_name": "Base Side Beam R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Mid Side Rail R",
+    "length": 20.0,
+    "width": 2552.86,
+    "height": 40,
+    "center": [
+     1431.0,
+     624.75,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Mid Side Rail R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Beam Front",
+    "length": 1671.0,
+    "width": 40.0,
+    "height": 40.0,
+    "center": [
+     615.5,
+     -631.68,
+     2393.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Beam Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base Cross Beam Front",
+    "length": 1671.0,
+    "width": 40.0,
+    "height": 40,
+    "center": [
+     615.5,
+     -631.68,
+     20.0
+    ],
+    "operation": "new",
+    "body_name": "Base Cross Beam Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Beam Back",
+    "length": 1671.0,
+    "width": 40.0,
+    "height": 40.0,
+    "center": [
+     615.5,
+     1881.18,
+     2393.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Beam Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base Cross Beam Back",
+    "length": 1671.0,
+    "width": 40.0,
+    "height": 40,
+    "center": [
+     615.5,
+     1881.18,
+     20.0
+    ],
+    "operation": "new",
+    "body_name": "Base Cross Beam Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Beam Mid",
+    "length": 1671.0,
+    "width": 40,
+    "height": 40.0,
+    "center": [
+     615.5,
+     620.0,
+     2393.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Beam Mid"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Standoff Up Mid L",
+    "length": 138.0,
+    "width": 20.0,
+    "height": 20,
+    "center": [
+     -131.0,
+     0.02,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Standoff Up Mid L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Standoff Up Mid R",
+    "length": 138.0,
+    "width": 20.0,
+    "height": 20,
+    "center": [
+     1362.0,
+     0.02,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Standoff Up Mid R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Standoff Q1 Mid L",
+    "length": 138.0,
+    "width": 20.0,
+    "height": 20,
+    "center": [
+     -131.0,
+     1031.68,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Standoff Q1 Mid L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Standoff Q1 Mid R",
+    "length": 138.0,
+    "width": 20.0,
+    "height": 20,
+    "center": [
+     1362.0,
+     1031.68,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Standoff Q1 Mid R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Standoff Q2 Mid L",
+    "length": 138.0,
+    "width": 20.0,
+    "height": 20,
+    "center": [
+     -131.0,
+     1394.48,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Standoff Q2 Mid L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Standoff Q2 Mid R",
+    "length": 138.0,
+    "width": 20.0,
+    "height": 20,
+    "center": [
+     1362.0,
+     1394.48,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Standoff Q2 Mid R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Standoff Q3 Mid L",
+    "length": 138.0,
+    "width": 20.0,
+    "height": 20,
+    "center": [
+     -131.0,
+     1674.48,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Standoff Q3 Mid L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Standoff Q3 Mid R",
+    "length": 138.0,
+    "width": 20.0,
+    "height": 20,
+    "center": [
+     1362.0,
+     1674.48,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Standoff Q3 Mid R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Standoff Bay Mid L",
+    "length": 138.0,
+    "width": 20.0,
+    "height": 20,
+    "center": [
+     -131.0,
+     -353.38,
+     1900.0
+    ],
+    "operation": "new",
+    "body_name": "Standoff Bay Mid L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Standoff Bay Mid R",
+    "length": 138.0,
+    "width": 20.0,
+    "height": 20,
+    "center": [
+     1362.0,
+     -353.38,
+     1900.0
+    ],
+    "operation": "new",
+    "body_name": "Standoff Bay Mid R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger 330 L",
+    "length": 10.0,
+    "width": 20,
+    "height": 112.0,
+    "center": [
+     -98.0,
+     330.0,
+     2317.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger 330 L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger Foot 330 L",
+    "length": 58.0,
+    "width": 20,
+    "height": 10.0,
+    "center": [
+     -74.0,
+     330.0,
+     2256.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger Foot 330 L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger 330 R",
+    "length": 10.0,
+    "width": 20,
+    "height": 112.0,
+    "center": [
+     1329.0,
+     330.0,
+     2317.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger 330 R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger Foot 330 R",
+    "length": 58.0,
+    "width": 20,
+    "height": 10.0,
+    "center": [
+     1305.0,
+     330.0,
+     2256.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger Foot 330 R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger 760 L",
+    "length": 10.0,
+    "width": 20,
+    "height": 112.0,
+    "center": [
+     -98.0,
+     760.0,
+     2317.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger 760 L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger Foot 760 L",
+    "length": 58.0,
+    "width": 20,
+    "height": 10.0,
+    "center": [
+     -74.0,
+     760.0,
+     2256.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger Foot 760 L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger 760 R",
+    "length": 10.0,
+    "width": 20,
+    "height": 112.0,
+    "center": [
+     1329.0,
+     760.0,
+     2317.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger 760 R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger Foot 760 R",
+    "length": 58.0,
+    "width": 20,
+    "height": 10.0,
+    "center": [
+     1305.0,
+     760.0,
+     2256.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger Foot 760 R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger 1190 L",
+    "length": 10.0,
+    "width": 20,
+    "height": 112.0,
+    "center": [
+     -98.0,
+     1190.0,
+     2317.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger 1190 L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger Foot 1190 L",
+    "length": 58.0,
+    "width": 20,
+    "height": 10.0,
+    "center": [
+     -74.0,
+     1190.0,
+     2256.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger Foot 1190 L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger 1190 R",
+    "length": 10.0,
+    "width": 20,
+    "height": 112.0,
+    "center": [
+     1329.0,
+     1190.0,
+     2317.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger 1190 R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger Foot 1190 R",
+    "length": 58.0,
+    "width": 20,
+    "height": 10.0,
+    "center": [
+     1305.0,
+     1190.0,
+     2256.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger Foot 1190 R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger 1520 L",
+    "length": 10.0,
+    "width": 20,
+    "height": 112.0,
+    "center": [
+     -98.0,
+     1520.0,
+     2317.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger 1520 L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger Foot 1520 L",
+    "length": 58.0,
+    "width": 20,
+    "height": 10.0,
+    "center": [
+     -74.0,
+     1520.0,
+     2256.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger Foot 1520 L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger 1520 R",
+    "length": 10.0,
+    "width": 20,
+    "height": 112.0,
+    "center": [
+     1329.0,
+     1520.0,
+     2317.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger 1520 R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Return Hanger Foot 1520 R",
+    "length": 58.0,
+    "width": 20,
+    "height": 10.0,
+    "center": [
+     1305.0,
+     1520.0,
+     2256.0
+    ],
+    "operation": "new",
+    "body_name": "Return Hanger Foot 1520 R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Wind Pinion Build",
+    "diameter": 24,
+    "height": 6,
+    "base": [
+     1017.0,
+     -311.68,
+     1680.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Wind Pinion Build"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wind Motor Build",
+    "length": 40,
+    "width": 42,
+    "height": 42,
+    "center": [
+     997.0,
+     -311.68,
+     1680.0
+    ],
+    "operation": "new",
+    "body_name": "Wind Motor Build"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Level-wind Screw Build",
+    "diameter": 12,
+    "height": 70,
+    "base": [
+     1015.5,
+     -421.68,
+     1620.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Level-wind Screw Build"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Level-wind Eye Build",
+    "length": 12,
+    "width": 12,
+    "height": 16,
+    "center": [
+     1050.5,
+     -421.68,
+     1634.0
+    ],
+    "operation": "new",
+    "body_name": "Level-wind Eye Build"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dancer Arm Build",
+    "length": 6,
+    "width": 70,
+    "height": 8,
+    "center": [
+     1050.5,
+     -431.68,
+     1550.0
+    ],
+    "operation": "new",
+    "body_name": "Dancer Arm Build"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dancer Roller Build",
+    "diameter": 20,
+    "height": 12,
+    "base": [
+     1044.5,
+     -396.68,
+     1550.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Dancer Roller Build"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Feed Drive Roller Build",
+    "diameter": 25,
+    "height": 12,
+    "base": [
+     1044.5,
+     -431.68,
+     1470.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Feed Drive Roller Build"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Feed Pinch Roller Build",
+    "diameter": 25,
+    "height": 12,
+    "base": [
+     1044.5,
+     -405.68,
+     1470.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Feed Pinch Roller Build"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Feed Motor Build",
+    "length": 36,
+    "width": 42,
+    "height": 42,
+    "center": [
+     1080.5,
+     -431.68,
+     1470.0
+    ],
+    "operation": "new",
+    "body_name": "Feed Motor Build"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bulk Cutter Build",
+    "length": 20,
+    "width": 30,
+    "height": 20,
+    "center": [
+     1050.5,
+     -431.68,
+     1410.0
+    ],
+    "operation": "new",
+    "body_name": "Bulk Cutter Build"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bulk Spool Build (1 kg)",
+    "diameter": 200,
+    "height": 70,
+    "base": [
+     975.5,
+     -371.68,
+     1250.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Bulk Spool Build (1 kg)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Cradle Roller Build 1",
+    "diameter": 22,
+    "height": 80,
+    "base": [
+     970.5,
+     -491.68,
+     1138.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Cradle Roller Build 1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Cradle Roller Build 2",
+    "diameter": 22,
+    "height": 80,
+    "base": [
+     970.5,
+     -371.68,
+     1138.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Cradle Roller Build 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Butt Splicer Build",
+    "length": 26,
+    "width": 30,
+    "height": 26,
+    "center": [
+     1050.5,
+     -461.68,
+     1750.0
+    ],
+    "operation": "new",
+    "body_name": "Butt Splicer Build"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Wind Pinion Support",
+    "diameter": 24,
+    "height": 6,
+    "base": [
+     1143.0,
+     -311.68,
+     1680.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Wind Pinion Support"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wind Motor Support",
+    "length": 40,
+    "width": 42,
+    "height": 42,
+    "center": [
+     1169.0,
+     -311.68,
+     1680.0
+    ],
+    "operation": "new",
+    "body_name": "Wind Motor Support"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Level-wind Screw Support",
+    "diameter": 12,
+    "height": 70,
+    "base": [
+     1080.5,
+     -421.68,
+     1620.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Level-wind Screw Support"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Level-wind Eye Support",
+    "length": 12,
+    "width": 12,
+    "height": 16,
+    "center": [
+     1115.5,
+     -421.68,
+     1634.0
+    ],
+    "operation": "new",
+    "body_name": "Level-wind Eye Support"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dancer Arm Support",
+    "length": 6,
+    "width": 70,
+    "height": 8,
+    "center": [
+     1115.5,
+     -431.68,
+     1550.0
+    ],
+    "operation": "new",
+    "body_name": "Dancer Arm Support"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dancer Roller Support",
+    "diameter": 20,
+    "height": 12,
+    "base": [
+     1109.5,
+     -396.68,
+     1550.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Dancer Roller Support"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Feed Drive Roller Support",
+    "diameter": 25,
+    "height": 12,
+    "base": [
+     1109.5,
+     -431.68,
+     1470.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Feed Drive Roller Support"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Feed Pinch Roller Support",
+    "diameter": 25,
+    "height": 12,
+    "base": [
+     1109.5,
+     -405.68,
+     1470.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Feed Pinch Roller Support"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Feed Motor Support",
+    "length": 36,
+    "width": 42,
+    "height": 42,
+    "center": [
+     1085.5,
+     -431.68,
+     1470.0
+    ],
+    "operation": "new",
+    "body_name": "Feed Motor Support"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bulk Cutter Support",
+    "length": 20,
+    "width": 30,
+    "height": 20,
+    "center": [
+     1115.5,
+     -431.68,
+     1410.0
+    ],
+    "operation": "new",
+    "body_name": "Bulk Cutter Support"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bulk Spool Support (1 kg)",
+    "diameter": 200,
+    "height": 70,
+    "base": [
+     1120.5,
+     -371.68,
+     1250.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Bulk Spool Support (1 kg)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Cradle Roller Support 1",
+    "diameter": 22,
+    "height": 80,
+    "base": [
+     1115.5,
+     -491.68,
+     1138.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Cradle Roller Support 1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Cradle Roller Support 2",
+    "diameter": 22,
+    "height": 80,
+    "base": [
+     1115.5,
+     -371.68,
+     1138.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Cradle Roller Support 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Butt Splicer Support",
+    "length": 26,
+    "width": 30,
+    "height": 26,
+    "center": [
+     1115.5,
+     -461.68,
+     1750.0
+    ],
+    "operation": "new",
+    "body_name": "Butt Splicer Support"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Waste Bin (old filament)",
+    "length": 200,
+    "width": 90,
+    "height": 140,
+    "center": [
+     1083.0,
+     -541.68,
+     1390.0
+    ],
+    "operation": "new",
+    "body_name": "Waste Bin (old filament)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Purge Cup",
+    "diameter": 60,
+    "height": 50,
+    "base": [
+     1083.0,
+     -511.68,
+     1570.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Purge Cup"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Station Upright L",
+    "length": 20.0,
+    "width": 20.0,
+    "height": 620.0,
+    "center": [
+     940.0,
+     -591.68,
+     1400.0
+    ],
+    "operation": "new",
+    "body_name": "Station Upright L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Station Arm L",
+    "length": 20.0,
+    "width": 330.0,
+    "height": 20.0,
+    "center": [
+     940.0,
+     -436.68,
+     1100.0
+    ],
+    "operation": "new",
+    "body_name": "Station Arm L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Station Top Arm L",
+    "length": 20.0,
+    "width": 70.0,
+    "height": 20.0,
+    "center": [
+     940.0,
+     -616.68,
+     1700.0
+    ],
+    "operation": "new",
+    "body_name": "Station Top Arm L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Station Upright R",
+    "length": 20.0,
+    "width": 20.0,
+    "height": 620.0,
+    "center": [
+     1225.0,
+     -591.68,
+     1400.0
+    ],
+    "operation": "new",
+    "body_name": "Station Upright R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Station Arm R",
+    "length": 20.0,
+    "width": 330.0,
+    "height": 20.0,
+    "center": [
+     1225.0,
+     -436.68,
+     1100.0
+    ],
+    "operation": "new",
+    "body_name": "Station Arm R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Station Top Arm R",
+    "length": 20.0,
+    "width": 70.0,
+    "height": 20.0,
+    "center": [
+     1225.0,
+     -616.68,
+     1700.0
+    ],
+    "operation": "new",
+    "body_name": "Station Top Arm R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Station Cross Bar Top",
+    "length": 305,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     1082.5,
+     -591.68,
+     1700.0
+    ],
+    "operation": "new",
+    "body_name": "Station Cross Bar Top"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Station Cross Bar Low",
+    "length": 305,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     1082.5,
+     -281.68,
+     1100.0
+    ],
+    "operation": "new",
+    "body_name": "Station Cross Bar Low"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Rack Worm L (nonstop)",
+    "diameter": 20,
+    "height": 1175.06,
+    "base": [
+     -98.0,
+     -71.68,
+     885.0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Rack Worm L (nonstop)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rack Rail L",
+    "length": 30.0,
+    "width": 1175.06,
+    "height": 40.0,
+    "center": [
+     -98.0,
+     515.85,
+     855.0
+    ],
+    "operation": "new",
+    "body_name": "Rack Rail L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Worm Motor L",
+    "length": 42,
+    "width": 42,
+    "height": 42,
+    "center": [
+     -98.0,
+     1133.38,
+     885.0
+    ],
+    "operation": "new",
+    "body_name": "Worm Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rack U Drop Front L",
+    "length": 30.0,
+    "width": 30.0,
+    "height": 265.0,
+    "center": [
+     -98.0,
+     -71.68,
+     702.5
+    ],
+    "operation": "new",
+    "body_name": "Rack U Drop Front L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rack U Drop Back L",
+    "length": 30.0,
+    "width": 30.0,
+    "height": 265.0,
+    "center": [
+     -98.0,
+     1103.38,
+     702.5
+    ],
+    "operation": "new",
+    "body_name": "Rack U Drop Back L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Rack Worm R (nonstop)",
+    "diameter": 20,
+    "height": 1175.06,
+    "base": [
+     1329.0,
+     -71.68,
+     885.0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Rack Worm R (nonstop)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rack Rail R",
+    "length": 30.0,
+    "width": 1175.06,
+    "height": 40.0,
+    "center": [
+     1329.0,
+     515.85,
+     855.0
+    ],
+    "operation": "new",
+    "body_name": "Rack Rail R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Worm Motor R",
+    "length": 42,
+    "width": 42,
+    "height": 42,
+    "center": [
+     1329.0,
+     1133.38,
+     885.0
+    ],
+    "operation": "new",
+    "body_name": "Worm Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rack U Drop Front R",
+    "length": 30.0,
+    "width": 30.0,
+    "height": 265.0,
+    "center": [
+     1329.0,
+     -71.68,
+     702.5
+    ],
+    "operation": "new",
+    "body_name": "Rack U Drop Front R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rack U Drop Back R",
+    "length": 30.0,
+    "width": 30.0,
+    "height": 265.0,
+    "center": [
+     1329.0,
+     1103.38,
+     702.5
+    ],
+    "operation": "new",
+    "body_name": "Rack U Drop Back R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rack U Cross Beam Front",
+    "length": 1457.0,
+    "width": 30.0,
+    "height": 40.0,
+    "center": [
+     615.5,
+     -71.68,
+     550.0
+    ],
+    "operation": "new",
+    "body_name": "Rack U Cross Beam Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rack U Cross Beam Back",
+    "length": 1457.0,
+    "width": 30.0,
+    "height": 40.0,
+    "center": [
+     615.5,
+     1103.38,
+     550.0
+    ],
+    "operation": "new",
+    "body_name": "Rack U Cross Beam Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rack Tilt Motor (queue end)",
+    "length": 50,
+    "width": 50,
+    "height": 50,
+    "center": [
+     1374.0,
+     1103.38,
+     855.0
+    ],
+    "operation": "new",
+    "body_name": "Rack Tilt Motor (queue end)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Rack Tilt Pivot (front end)",
+    "diameter": 20,
+    "height": 40,
+    "base": [
+     -158.0,
+     -71.68,
+     855.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Rack Tilt Pivot (front end)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Screw L",
+    "diameter": 16,
+    "height": 2253.0,
+    "base": [
+     -160.0,
+     -71.68,
+     60
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Lift Screw L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Screw L Carriage",
+    "length": 102.0,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     -129.0,
+     -71.68,
+     850.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Screw L Carriage"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Screw R",
+    "diameter": 16,
+    "height": 2253.0,
+    "base": [
+     1391.0,
+     1103.38,
+     60
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Lift Screw R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Screw R Carriage",
+    "length": 102.0,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     1360.0,
+     1103.38,
+     850.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Screw R Carriage"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Rod L",
+    "diameter": 20,
+    "height": 2253.0,
+    "base": [
+     -160.0,
+     1103.38,
+     60
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Lift Rod L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Rod L Carriage",
+    "length": 102.0,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     -129.0,
+     1103.38,
+     850.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Rod L Carriage"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Rod R",
+    "diameter": 20,
+    "height": 2253.0,
+    "base": [
+     1391.0,
+     -71.68,
+     60
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Lift Rod R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Rod R Carriage",
+    "length": 102.0,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     1360.0,
+     -71.68,
+     850.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Rod R Carriage"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Motor (top, middle)",
+    "length": 60,
+    "width": 60,
+    "height": 50,
+    "center": [
+     615.5,
+     515.85,
+     2438.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Motor (top, middle)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Belt Screw L",
+    "diameter": 6,
+    "height": 972.929,
+    "base": [
+     615.5,
+     515.85,
+     2423.0
+    ],
+    "axis": [
+     -0.797077,
+     -0.603877,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Belt Screw L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pulley Screw L",
+    "diameter": 40,
+    "height": 16,
+    "base": [
+     -160.0,
+     -71.68,
+     2415.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Lift Pulley Screw L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Belt Screw R",
+    "diameter": 6,
+    "height": 972.929,
+    "base": [
+     615.5,
+     515.85,
+     2423.0
+    ],
+    "axis": [
+     0.797077,
+     0.603877,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Belt Screw R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pulley Screw R",
+    "diameter": 40,
+    "height": 16,
+    "base": [
+     1391.0,
+     1103.38,
+     2415.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Lift Pulley Screw R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Print Shelf (floor)",
+    "length": 980.0,
+    "width": 609.6,
+    "height": 12.0,
+    "center": [
+     550.0,
+     522.2,
+     104.0
+    ],
+    "operation": "new",
+    "body_name": "Print Shelf (floor)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Print Shelf Half-nut Ear L",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     40.0,
+     522.2,
+     104.0
+    ],
+    "operation": "new",
+    "body_name": "Print Shelf Half-nut Ear L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Print Shelf Half-nut Ear R",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     1060.0,
+     522.2,
+     104.0
+    ],
+    "operation": "new",
+    "body_name": "Print Shelf Half-nut Ear R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Part Being Printed",
+    "length": 760,
+    "width": 449.6,
+    "height": 786.0,
+    "center": [
+     520.0,
+     522.2,
+     503.0
+    ],
+    "operation": "new",
+    "body_name": "Part Being Printed"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dolly Rail EMT 0",
+    "diameter": 23.4,
+    "height": 1643.78,
+    "base": [
+     560.0,
+     197.4,
+     30
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Dolly Rail EMT 0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dolly Rail EMT 1",
+    "diameter": 23.4,
+    "height": 1643.78,
+    "base": [
+     670.0,
+     197.4,
+     30
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Dolly Rail EMT 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dolly (V-groove wheels between the rails)",
+    "length": 80,
+    "width": 300.0,
+    "height": 68.0,
+    "center": [
+     615.0,
+     522.2,
+     64.0
+    ],
+    "operation": "new",
+    "body_name": "Dolly (V-groove wheels between the rails)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dolly Dyneema Spool Drive",
+    "length": 80,
+    "width": 40,
+    "height": 60,
+    "center": [
+     615,
+     1851.18,
+     60
+    ],
+    "operation": "new",
+    "body_name": "Dolly Dyneema Spool Drive"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 1",
+    "length": 980.0,
+    "width": 609.6,
+    "height": 12.0,
+    "center": [
+     550.0,
+     1536.38,
+     136.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 1 Ear L",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     40.0,
+     1536.38,
+     136.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 1 Ear L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 1 Ear R",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     1060.0,
+     1536.38,
+     136.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 1 Ear R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 2",
+    "length": 980.0,
+    "width": 609.6,
+    "height": 12.0,
+    "center": [
+     550.0,
+     1536.38,
+     169.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 2 Ear L",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     40.0,
+     1536.38,
+     169.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 2 Ear L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 2 Ear R",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     1060.0,
+     1536.38,
+     169.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 2 Ear R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 3",
+    "length": 980.0,
+    "width": 609.6,
+    "height": 12.0,
+    "center": [
+     550.0,
+     1536.38,
+     202.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 3 Ear L",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     40.0,
+     1536.38,
+     202.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 3 Ear L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 3 Ear R",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     1060.0,
+     1536.38,
+     202.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 3 Ear R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 4",
+    "length": 980.0,
+    "width": 609.6,
+    "height": 12.0,
+    "center": [
+     550.0,
+     1536.38,
+     235.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 4 Ear L",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     40.0,
+     1536.38,
+     235.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 4 Ear L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 4 Ear R",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     1060.0,
+     1536.38,
+     235.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 4 Ear R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 5",
+    "length": 980.0,
+    "width": 609.6,
+    "height": 12.0,
+    "center": [
+     550.0,
+     1536.38,
+     268.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 5 Ear L",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     40.0,
+     1536.38,
+     268.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 5 Ear L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 5 Ear R",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     1060.0,
+     1536.38,
+     268.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 5 Ear R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 6",
+    "length": 980.0,
+    "width": 609.6,
+    "height": 12.0,
+    "center": [
+     550.0,
+     1536.38,
+     301.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 6 Ear L",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     40.0,
+     1536.38,
+     301.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 6 Ear L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 6 Ear R",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     1060.0,
+     1536.38,
+     301.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 6 Ear R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 7",
+    "length": 980.0,
+    "width": 609.6,
+    "height": 12.0,
+    "center": [
+     550.0,
+     1536.38,
+     334.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 7"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 7 Ear L",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     40.0,
+     1536.38,
+     334.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 7 Ear L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 7 Ear R",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     1060.0,
+     1536.38,
+     334.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 7 Ear R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 8",
+    "length": 980.0,
+    "width": 609.6,
+    "height": 12.0,
+    "center": [
+     550.0,
+     1536.38,
+     367.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 8"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 8 Ear L",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     40.0,
+     1536.38,
+     367.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 8 Ear L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stored Shelf 8 Ear R",
+    "length": 40.0,
+    "width": 50.0,
+    "height": 12.0,
+    "center": [
+     1060.0,
+     1536.38,
+     367.0
+    ],
+    "operation": "new",
+    "body_name": "Stored Shelf 8 Ear R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Storage Lead Screw L (Tr12x3)",
+    "diameter": 12,
+    "height": 350.0,
+    "base": [
+     40.0,
+     1536.38,
+     40
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Storage Lead Screw L (Tr12x3)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Storage Screw Motor L",
+    "length": 42,
+    "width": 42,
+    "height": 40,
+    "center": [
+     40.0,
+     1536.38,
+     20
+    ],
+    "operation": "new",
+    "body_name": "Storage Screw Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Storage Screw Top Bearing L",
+    "length": 40.0,
+    "width": 40.0,
+    "height": 20.0,
+    "center": [
+     40.0,
+     1536.38,
+     400.0
+    ],
+    "operation": "new",
+    "body_name": "Storage Screw Top Bearing L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Storage Screw Top Arm L",
+    "length": 260.0,
+    "width": 20.0,
+    "height": 15.0,
+    "center": [
+     -80.0,
+     1536.38,
+     417.5
+    ],
+    "operation": "new",
+    "body_name": "Storage Screw Top Arm L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Storage Lead Screw R (Tr12x3)",
+    "diameter": 12,
+    "height": 350.0,
+    "base": [
+     1060.0,
+     1536.38,
+     40
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Storage Lead Screw R (Tr12x3)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Storage Screw Motor R",
+    "length": 42,
+    "width": 42,
+    "height": 40,
+    "center": [
+     1060.0,
+     1536.38,
+     20
+    ],
+    "operation": "new",
+    "body_name": "Storage Screw Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Storage Screw Top Bearing R",
+    "length": 40.0,
+    "width": 40.0,
+    "height": 20.0,
+    "center": [
+     1060.0,
+     1536.38,
+     400.0
+    ],
+    "operation": "new",
+    "body_name": "Storage Screw Top Bearing R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Storage Screw Top Arm R",
+    "length": 391.0,
+    "width": 20.0,
+    "height": 15.0,
+    "center": [
+     1245.5,
+     1536.38,
+     417.5
+    ],
+    "operation": "new",
+    "body_name": "Storage Screw Top Arm R"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "EMT Up Column L",
+     "EMT Up Column R",
+     "EMT Return L",
+     "EMT Return R",
+     "EMT Return Bend 0 L",
+     "EMT Return Bend 0 R",
+     "EMT Return Bend 1 L",
+     "EMT Return Bend 1 R",
+     "EMT Return Bend 2 L",
+     "EMT Return Bend 2 R",
+     "EMT Return Bend 3 L",
+     "EMT Return Bend 3 R",
+     "EMT Return Bend 4 L",
+     "EMT Return Bend 4 R",
+     "EMT Return Bend 5 L",
+     "EMT Return Bend 5 R",
+     "EMT Q3 Down L",
+     "EMT Q3 Down R",
+     "EMT Q3-Q2 Bottom U 0 L",
+     "EMT Q3-Q2 Bottom U 0 R",
+     "EMT Q3-Q2 Bottom U 1 L",
+     "EMT Q3-Q2 Bottom U 1 R",
+     "EMT Q3-Q2 Bottom U 2 L",
+     "EMT Q3-Q2 Bottom U 2 R",
+     "EMT Q3-Q2 Bottom U 3 L",
+     "EMT Q3-Q2 Bottom U 3 R",
+     "EMT Q3-Q2 Bottom U 4 L",
+     "EMT Q3-Q2 Bottom U 4 R",
+     "EMT Q3-Q2 Bottom U 5 L",
+     "EMT Q3-Q2 Bottom U 5 R",
+     "EMT Q3-Q2 Bottom U 6 L",
+     "EMT Q3-Q2 Bottom U 6 R",
+     "EMT Q3-Q2 Bottom U 7 L",
+     "EMT Q3-Q2 Bottom U 7 R",
+     "EMT Q3-Q2 Bottom U 8 L",
+     "EMT Q3-Q2 Bottom U 8 R",
+     "EMT Q3-Q2 Bottom U 9 L",
+     "EMT Q3-Q2 Bottom U 9 R",
+     "EMT Q3-Q2 Bottom U 10 L",
+     "EMT Q3-Q2 Bottom U 10 R",
+     "EMT Q3-Q2 Bottom U 11 L",
+     "EMT Q3-Q2 Bottom U 11 R",
+     "EMT Q2 Up L",
+     "EMT Q2 Up R",
+     "EMT Q2-Q1 Top U 0 L",
+     "EMT Q2-Q1 Top U 0 R",
+     "EMT Q2-Q1 Top U 1 L",
+     "EMT Q2-Q1 Top U 1 R",
+     "EMT Q2-Q1 Top U 2 L",
+     "EMT Q2-Q1 Top U 2 R",
+     "EMT Q2-Q1 Top U 3 L",
+     "EMT Q2-Q1 Top U 3 R",
+     "EMT Q2-Q1 Top U 4 L",
+     "EMT Q2-Q1 Top U 4 R",
+     "EMT Q2-Q1 Top U 5 L",
+     "EMT Q2-Q1 Top U 5 R",
+     "EMT Q2-Q1 Top U 6 L",
+     "EMT Q2-Q1 Top U 6 R",
+     "EMT Q2-Q1 Top U 7 L",
+     "EMT Q2-Q1 Top U 7 R",
+     "EMT Q2-Q1 Top U 8 L",
+     "EMT Q2-Q1 Top U 8 R",
+     "EMT Q2-Q1 Top U 9 L",
+     "EMT Q2-Q1 Top U 9 R",
+     "EMT Q2-Q1 Top U 10 L",
+     "EMT Q2-Q1 Top U 10 R",
+     "EMT Q2-Q1 Top U 11 L",
+     "EMT Q2-Q1 Top U 11 R",
+     "EMT Q1 Down L",
+     "EMT Q1 Down R",
+     "EMT Front Stub L",
+     "EMT Front Stub R",
+     "EMT Front Bend 0 L",
+     "EMT Front Bend 0 R",
+     "EMT Front Bend 1 L",
+     "EMT Front Bend 1 R",
+     "EMT Front Bend 2 L",
+     "EMT Front Bend 2 R",
+     "EMT Front Bend 3 L",
+     "EMT Front Bend 3 R",
+     "EMT Front Bend 4 L",
+     "EMT Front Bend 4 R",
+     "EMT Front Bend 5 L",
+     "EMT Front Bend 5 R",
+     "EMT Bay Drop L",
+     "EMT Bay Drop R"
+    ],
+    "color": "#d3d9df"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Bay End Stop L",
+     "Bay End Stop R",
+     "Wind Pinion Build",
+     "Level-wind Screw Build",
+     "Level-wind Eye Build",
+     "Dancer Arm Build",
+     "Dancer Roller Build",
+     "Feed Drive Roller Build",
+     "Feed Pinch Roller Build",
+     "Cradle Roller Build 1",
+     "Cradle Roller Build 2",
+     "Butt Splicer Build",
+     "Wind Pinion Support",
+     "Level-wind Screw Support",
+     "Level-wind Eye Support",
+     "Dancer Arm Support",
+     "Dancer Roller Support",
+     "Feed Drive Roller Support",
+     "Feed Pinch Roller Support",
+     "Cradle Roller Support 1",
+     "Cradle Roller Support 2",
+     "Butt Splicer Support",
+     "Waste Bin (old filament)",
+     "Purge Cup",
+     "Station Upright L",
+     "Station Arm L",
+     "Station Top Arm L",
+     "Station Upright R",
+     "Station Arm R",
+     "Station Top Arm R",
+     "Station Cross Bar Top",
+     "Station Cross Bar Low"
+    ],
+    "color": "#c0392b"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "EMT Switch Back Arm (down) 0 L",
+     "EMT Switch Back Arm (down) 0 R",
+     "EMT Switch Back Arm (down) 1 L",
+     "EMT Switch Back Arm (down) 1 R",
+     "EMT Switch Back Arm (down) 2 L",
+     "EMT Switch Back Arm (down) 2 R",
+     "EMT Switch Back Arm (down) 3 L",
+     "EMT Switch Back Arm (down) 3 R",
+     "EMT Switch Back Arm (down) 4 L",
+     "EMT Switch Back Arm (down) 4 R",
+     "EMT Switch Back Arm (down) 5 L",
+     "EMT Switch Back Arm (down) 5 R",
+     "Switch Hub Plate L",
+     "Switch Back Arm Pivot L",
+     "Switch Front Arm Pivot L",
+     "Switch Lockout Rocker L",
+     "Switch Lockout Pivot L",
+     "Switch Hub Plate R",
+     "Switch Back Arm Pivot R",
+     "Switch Front Arm Pivot R",
+     "Switch Lockout Rocker R",
+     "Switch Lockout Pivot R"
+    ],
+    "color": "#21a35a"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "EMT Switch Front Arm (flat) L",
+     "EMT Switch Front Arm (flat) R"
+    ],
+    "color": "#8fd9ad"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Back Arm Actuator L",
+     "Front Arm Actuator L",
+     "Back Arm Actuator R",
+     "Front Arm Actuator R",
+     "Wind Motor Build",
+     "Feed Motor Build",
+     "Bulk Cutter Build",
+     "Wind Motor Support",
+     "Feed Motor Support",
+     "Bulk Cutter Support",
+     "Worm Motor L",
+     "Worm Motor R",
+     "Rack Tilt Motor (queue end)",
+     "Lift Motor (top, middle)",
+     "Lift Belt Screw L",
+     "Lift Belt Screw R",
+     "Dolly Dyneema Spool Drive",
+     "Storage Screw Motor L",
+     "Storage Screw Motor R"
+    ],
+    "color": "#151515"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Switch Hub Tie",
+     "Post Front L",
+     "Post Front R",
+     "Post Rack Front L",
+     "Post Rack Front R",
+     "Post Back L",
+     "Post Back R",
+     "Top Side Beam L",
+     "Base Side Beam L",
+     "Mid Side Rail L",
+     "Top Side Beam R",
+     "Base Side Beam R",
+     "Mid Side Rail R",
+     "Top Cross Beam Front",
+     "Base Cross Beam Front",
+     "Top Cross Beam Back",
+     "Base Cross Beam Back",
+     "Top Cross Beam Mid",
+     "Standoff Up Mid L",
+     "Standoff Up Mid R",
+     "Standoff Q1 Mid L",
+     "Standoff Q1 Mid R",
+     "Standoff Q2 Mid L",
+     "Standoff Q2 Mid R",
+     "Standoff Q3 Mid L",
+     "Standoff Q3 Mid R",
+     "Standoff Bay Mid L",
+     "Standoff Bay Mid R",
+     "Return Hanger 330 L",
+     "Return Hanger Foot 330 L",
+     "Return Hanger 330 R",
+     "Return Hanger Foot 330 R",
+     "Return Hanger 760 L",
+     "Return Hanger Foot 760 L",
+     "Return Hanger 760 R",
+     "Return Hanger Foot 760 R",
+     "Return Hanger 1190 L",
+     "Return Hanger Foot 1190 L",
+     "Return Hanger 1190 R",
+     "Return Hanger Foot 1190 R",
+     "Return Hanger 1520 L",
+     "Return Hanger Foot 1520 L",
+     "Return Hanger 1520 R",
+     "Return Hanger Foot 1520 R"
+    ],
+    "color": "#3d4a57"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Bulk Spool Build (1 kg)",
+     "Bulk Spool Support (1 kg)"
+    ],
+    "color": "#e8877c"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Rack Worm L (nonstop)",
+     "Rack Worm R (nonstop)",
+     "Lift Screw L",
+     "Lift Screw R",
+     "Lift Rod L",
+     "Lift Rod R"
+    ],
+    "color": "#b497de"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Rack Rail L",
+     "Rack U Drop Front L",
+     "Rack U Drop Back L",
+     "Rack Rail R",
+     "Rack U Drop Front R",
+     "Rack U Drop Back R",
+     "Rack U Cross Beam Front",
+     "Rack U Cross Beam Back",
+     "Rack Tilt Pivot (front end)",
+     "Lift Screw L Carriage",
+     "Lift Screw R Carriage",
+     "Lift Rod L Carriage",
+     "Lift Rod R Carriage",
+     "Lift Pulley Screw L",
+     "Lift Pulley Screw R"
+    ],
+    "color": "#7d4fb0"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Print Shelf (floor)",
+     "Stored Shelf 1",
+     "Stored Shelf 2",
+     "Stored Shelf 3",
+     "Stored Shelf 4",
+     "Stored Shelf 5",
+     "Stored Shelf 6",
+     "Stored Shelf 7",
+     "Stored Shelf 8"
+    ],
+    "color": "#8b5a2b"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Print Shelf Half-nut Ear L",
+     "Print Shelf Half-nut Ear R",
+     "Dolly Rail EMT 0",
+     "Dolly Rail EMT 1",
+     "Dolly (V-groove wheels between the rails)",
+     "Stored Shelf 1 Ear L",
+     "Stored Shelf 1 Ear R",
+     "Stored Shelf 2 Ear L",
+     "Stored Shelf 2 Ear R",
+     "Stored Shelf 3 Ear L",
+     "Stored Shelf 3 Ear R",
+     "Stored Shelf 4 Ear L",
+     "Stored Shelf 4 Ear R",
+     "Stored Shelf 5 Ear L",
+     "Stored Shelf 5 Ear R",
+     "Stored Shelf 6 Ear L",
+     "Stored Shelf 6 Ear R",
+     "Stored Shelf 7 Ear L",
+     "Stored Shelf 7 Ear R",
+     "Stored Shelf 8 Ear L",
+     "Stored Shelf 8 Ear R",
+     "Storage Lead Screw L (Tr12x3)",
+     "Storage Screw Top Bearing L",
+     "Storage Screw Top Arm L",
+     "Storage Lead Screw R (Tr12x3)",
+     "Storage Screw Top Bearing R",
+     "Storage Screw Top Arm R"
+    ],
+    "color": "#5e3d1e"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Part Being Printed"
+    ],
+    "color": "#f08a24"
+   }
+  },
+  {
+   "command": "file.save_as",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-22600-b0166b0/V7 Full Machine.sc",
+    "overwrite": true
+   }
+  }
+ ]
+}

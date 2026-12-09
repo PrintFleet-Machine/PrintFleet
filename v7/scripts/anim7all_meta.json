@@ -1,0 +1,54 @@
+{
+ "T": 1134,
+ "G": 378,
+ "chunks": [
+  [
+   0,
+   128
+  ],
+  [
+   128,
+   256
+  ],
+  [
+   256,
+   378
+  ]
+ ],
+ "marks": {
+  "A": 0,
+  "holdA": 409,
+  "swap1": 591,
+  "B": 755,
+  "holdB": 822,
+  "swap2": 961
+ },
+ "events": [
+  [
+   "refill armed",
+   111
+  ],
+  [
+   "refill hooked",
+   145
+  ],
+  [
+   "service armed",
+   158
+  ],
+  [
+   "service to spur",
+   208
+  ],
+  [
+   "refill back at OE",
+   314
+  ],
+  [
+   "service back at FT",
+   374
+  ]
+ ],
+ "prints_A": 11,
+ "prints_B": 3
+}

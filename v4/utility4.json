@@ -1,0 +1,1382 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pin Bar L",
+    "length": 16,
+    "width": 670,
+    "height": 80.0,
+    "center": [
+     -55.0,
+     0.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Pin Bar L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin L Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     -150.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Roller L Front",
+    "diameter": 40,
+    "height": 22.0,
+    "base": [
+     -128.0,
+     -150.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Roller L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin L Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     250.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin L Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Roller L Back",
+    "diameter": 40,
+    "height": 22.0,
+    "base": [
+     -128.0,
+     250.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Roller L Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin L Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     -90.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin L Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     310.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rail Hanger L",
+    "length": 16,
+    "width": 144,
+    "height": 140,
+    "center": [
+     -55.0,
+     0.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Rail Hanger L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Spool Rack Post L",
+    "length": 16,
+    "width": 20,
+    "height": 60,
+    "center": [
+     -55.0,
+     100.0,
+     270.0
+    ],
+    "operation": "new",
+    "body_name": "Spool Rack Post L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pusher Lug L",
+    "length": 32.0,
+    "width": 20.0,
+    "height": 40.0,
+    "center": [
+     -79.0,
+     30.0,
+     260.0
+    ],
+    "operation": "new",
+    "body_name": "Pusher Lug L (chain dog face)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fiducial Dot L Upper",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     -65,
+     40,
+     222
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fiducial Dot L Upper"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fiducial Dot L Lower",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     -65,
+     150,
+     178
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fiducial Dot L Lower"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pin Bar R",
+    "length": 16.0,
+    "width": 670,
+    "height": 80.0,
+    "center": [
+     1055.0,
+     0.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Pin Bar R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin R Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     -150.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Roller R Front",
+    "diameter": 40,
+    "height": 22.0,
+    "base": [
+     1106.0,
+     -150.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Roller R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin R Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     250.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin R Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Roller R Back",
+    "diameter": 40,
+    "height": 22.0,
+    "base": [
+     1106.0,
+     250.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Roller R Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin R Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     -90.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin R Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     310.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rail Hanger R",
+    "length": 16.0,
+    "width": 144,
+    "height": 140,
+    "center": [
+     1055.0,
+     0.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Rail Hanger R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Spool Rack Post R",
+    "length": 16.0,
+    "width": 20,
+    "height": 60,
+    "center": [
+     1055.0,
+     100.0,
+     270.0
+    ],
+    "operation": "new",
+    "body_name": "Spool Rack Post R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pusher Lug R",
+    "length": 32.0,
+    "width": 20.0,
+    "height": 40.0,
+    "center": [
+     1079.0,
+     30.0,
+     260.0
+    ],
+    "operation": "new",
+    "body_name": "Pusher Lug R (chain dog face)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fiducial Dot R Upper",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     1063.0,
+     40,
+     222
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fiducial Dot R Upper"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fiducial Dot R Lower",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     1063.0,
+     150,
+     178
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fiducial Dot R Lower"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Coupler Drone Half",
+    "length": 32.0,
+    "width": 40.0,
+    "height": 26.0,
+    "center": [
+     -79.0,
+     120.0,
+     185.0
+    ],
+    "operation": "new",
+    "body_name": "Power Coupler, drone half (heater power + charging, mates only when latched)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drone ID Tag",
+    "length": 16,
+    "width": 2,
+    "height": 70,
+    "center": [
+     -55.0,
+     -336.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Drone ID Tag (ArUco)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Cross Tube Front",
+    "length": 1094.0,
+    "width": 15,
+    "height": 35,
+    "center": [
+     500.0,
+     -207.5,
+     222.5
+    ],
+    "operation": "new",
+    "body_name": "Cross Tube Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Cross Tube Back",
+    "length": 1094.0,
+    "width": 30,
+    "height": 35,
+    "center": [
+     500.0,
+     315.0,
+     222.5
+    ],
+    "operation": "new",
+    "body_name": "Cross Tube Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Battery",
+    "length": 300,
+    "width": 65,
+    "height": 50,
+    "center": [
+     500.0,
+     302.5,
+     265.0
+    ],
+    "operation": "new",
+    "body_name": "Battery (LFP, ~0.3 kWh)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drone Controller",
+    "length": 220,
+    "width": 65,
+    "height": 40,
+    "center": [
+     790.0,
+     302.5,
+     260.0
+    ],
+    "operation": "new",
+    "body_name": "Drone Controller + motor drives"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "X Rail Front",
+    "length": 1094.0,
+    "width": 24,
+    "height": 24,
+    "center": [
+     500.0,
+     -60.0,
+     32.0
+    ],
+    "operation": "new",
+    "body_name": "X Rail Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "X Rail Back",
+    "length": 1094.0,
+    "width": 24,
+    "height": 24,
+    "center": [
+     500.0,
+     60.0,
+     32.0
+    ],
+    "operation": "new",
+    "body_name": "X Rail Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Fixit Carriage",
+    "length": 140,
+    "width": 160,
+    "height": 50,
+    "center": [
+     500.0,
+     0.0,
+     -5.0
+    ],
+    "operation": "new",
+    "body_name": "Fixit Carriage"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Hotend 1",
+    "diameter": 22,
+    "height": 50,
+    "base": [
+     500,
+     -54,
+     -80
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Hotend 1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fixit Nozzle 1",
+    "diameter": 6,
+    "height": 27,
+    "base": [
+     500,
+     -54,
+     -107
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Fixit Nozzle 1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Hotend 2",
+    "diameter": 22,
+    "height": 50,
+    "base": [
+     500,
+     -18,
+     -80
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Hotend 2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fixit Nozzle 2",
+    "diameter": 6,
+    "height": 27,
+    "base": [
+     500,
+     -18,
+     -107
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Fixit Nozzle 2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Hotend 3",
+    "diameter": 22,
+    "height": 50,
+    "base": [
+     500,
+     18,
+     -80
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Hotend 3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fixit Nozzle 3",
+    "diameter": 6,
+    "height": 27,
+    "base": [
+     500,
+     18,
+     -107
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Fixit Nozzle 3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Hotend 4",
+    "diameter": 22,
+    "height": 50,
+    "base": [
+     500,
+     54,
+     -80
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Hotend 4"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fixit Nozzle 4",
+    "diameter": 6,
+    "height": 27,
+    "base": [
+     500,
+     54,
+     -107
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Fixit Nozzle 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Fixit Part Fan",
+    "length": 20,
+    "width": 100,
+    "height": 50,
+    "center": [
+     585.0,
+     0.0,
+     -45.0
+    ],
+    "operation": "new",
+    "body_name": "Fixit Part Fan"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Nozzle Camera",
+    "length": 20,
+    "width": 20,
+    "height": 30,
+    "center": [
+     415.0,
+     70.0,
+     -45.0
+    ],
+    "operation": "new",
+    "body_name": "Nozzle Camera"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Spool Rack Axle",
+    "diameter": 10,
+    "height": 1094.0,
+    "base": [
+     -47,
+     100,
+     290
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Spool Rack Axle"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fixit Spool 1",
+    "diameter": 140,
+    "height": 50,
+    "base": [
+     60,
+     100,
+     290
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fixit Spool 1 (material 1)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fixit Spool 2",
+    "diameter": 140,
+    "height": 50,
+    "base": [
+     225,
+     100,
+     290
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fixit Spool 2 (material 2)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fixit Spool 3",
+    "diameter": 140,
+    "height": 50,
+    "base": [
+     390,
+     100,
+     290
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fixit Spool 3 (material 3)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fixit Spool 4",
+    "diameter": 140,
+    "height": 50,
+    "base": [
+     560,
+     100,
+     290
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fixit Spool 4 (material 4)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fixit Spool 5",
+    "diameter": 140,
+    "height": 50,
+    "base": [
+     725,
+     100,
+     290
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fixit Spool 5 (material 5)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fixit Spool 6",
+    "diameter": 140,
+    "height": 50,
+    "base": [
+     890,
+     100,
+     290
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fixit Spool 6 (material 6)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Fixit Extruders",
+    "length": 400,
+    "width": 80,
+    "height": 70,
+    "center": [
+     500.0,
+     -150.0,
+     280.0
+    ],
+    "operation": "new",
+    "body_name": "Fixit 4 extruders"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Hook L Front",
+    "length": 16,
+    "width": 15,
+    "height": 380.0,
+    "center": [
+     -55.0,
+     -327.5,
+     -30.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Hook L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Finger L Front",
+    "length": 16,
+    "width": 50,
+    "height": 13.0,
+    "center": [
+     -55.0,
+     -310.0,
+     -213.5
+    ],
+    "operation": "new",
+    "body_name": "Hook Finger L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Hook L Back",
+    "length": 16,
+    "width": 15,
+    "height": 380.0,
+    "center": [
+     -55.0,
+     272.5,
+     -30.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Hook L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Finger L Back",
+    "length": 16,
+    "width": 50,
+    "height": 13.0,
+    "center": [
+     -55.0,
+     290.0,
+     -213.5
+    ],
+    "operation": "new",
+    "body_name": "Hook Finger L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Solenoid Arm L Front",
+    "length": 12,
+    "width": 12.0,
+    "height": 220,
+    "center": [
+     -55.0,
+     -300.0,
+     50.0
+    ],
+    "operation": "new",
+    "body_name": "Solenoid Arm L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Release Solenoid L Front",
+    "length": 16,
+    "width": 24.0,
+    "height": 35,
+    "center": [
+     -55.0,
+     -300.0,
+     -77.5
+    ],
+    "operation": "new",
+    "body_name": "Release Solenoid L Front (holds shelf calipers open)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Release Plunger L Front",
+    "diameter": 10,
+    "height": 15,
+    "base": [
+     -55,
+     -300.0,
+     -110.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Release Plunger L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Solenoid Arm L Back",
+    "length": 12,
+    "width": 12.0,
+    "height": 220,
+    "center": [
+     -55.0,
+     300.0,
+     50.0
+    ],
+    "operation": "new",
+    "body_name": "Solenoid Arm L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Release Solenoid L Back",
+    "length": 16,
+    "width": 24.0,
+    "height": 35,
+    "center": [
+     -55.0,
+     300.0,
+     -77.5
+    ],
+    "operation": "new",
+    "body_name": "Release Solenoid L Back (holds shelf calipers open)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Release Plunger L Back",
+    "diameter": 10,
+    "height": 15,
+    "base": [
+     -55,
+     300.0,
+     -110.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Release Plunger L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Camera L",
+    "length": 12,
+    "width": 40,
+    "height": 40,
+    "center": [
+     -69.0,
+     0.0,
+     -120.0
+    ],
+    "operation": "new",
+    "body_name": "Hook Camera L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Hook R Front",
+    "length": 16.0,
+    "width": 15,
+    "height": 380.0,
+    "center": [
+     1055.0,
+     -327.5,
+     -30.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Hook R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Finger R Front",
+    "length": 16.0,
+    "width": 50,
+    "height": 13.0,
+    "center": [
+     1055.0,
+     -310.0,
+     -213.5
+    ],
+    "operation": "new",
+    "body_name": "Hook Finger R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Hook R Back",
+    "length": 16.0,
+    "width": 15,
+    "height": 380.0,
+    "center": [
+     1055.0,
+     272.5,
+     -30.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Hook R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Finger R Back",
+    "length": 16.0,
+    "width": 50,
+    "height": 13.0,
+    "center": [
+     1055.0,
+     290.0,
+     -213.5
+    ],
+    "operation": "new",
+    "body_name": "Hook Finger R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Solenoid Arm R Front",
+    "length": 12.0,
+    "width": 12.0,
+    "height": 220,
+    "center": [
+     1055.0,
+     -300.0,
+     50.0
+    ],
+    "operation": "new",
+    "body_name": "Solenoid Arm R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Release Solenoid R Front",
+    "length": 16.0,
+    "width": 24.0,
+    "height": 35,
+    "center": [
+     1055.0,
+     -300.0,
+     -77.5
+    ],
+    "operation": "new",
+    "body_name": "Release Solenoid R Front (holds shelf calipers open)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Release Plunger R Front",
+    "diameter": 10,
+    "height": 15,
+    "base": [
+     1055.0,
+     -300.0,
+     -110.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Release Plunger R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Solenoid Arm R Back",
+    "length": 12.0,
+    "width": 12.0,
+    "height": 220,
+    "center": [
+     1055.0,
+     300.0,
+     50.0
+    ],
+    "operation": "new",
+    "body_name": "Solenoid Arm R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Release Solenoid R Back",
+    "length": 16.0,
+    "width": 24.0,
+    "height": 35,
+    "center": [
+     1055.0,
+     300.0,
+     -77.5
+    ],
+    "operation": "new",
+    "body_name": "Release Solenoid R Back (holds shelf calipers open)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Release Plunger R Back",
+    "diameter": 10,
+    "height": 15,
+    "base": [
+     1055.0,
+     300.0,
+     -110.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Release Plunger R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Camera R",
+    "length": 12.0,
+    "width": 40,
+    "height": 40,
+    "center": [
+     1069.0,
+     0.0,
+     -120.0
+    ],
+    "operation": "new",
+    "body_name": "Hook Camera R"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Frame",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "component": "Frame",
+    "bodies": [
+     "Pin Bar L",
+     "Lane Pin L Front",
+     "Track Roller L Front",
+     "Lane Pin L Back",
+     "Track Roller L Back",
+     "Lift Pin L Front",
+     "Lift Pin L Back",
+     "Rail Hanger L",
+     "Spool Rack Post L",
+     "Pusher Lug L (chain dog face)",
+     "Fiducial Dot L Upper",
+     "Fiducial Dot L Lower",
+     "Pin Bar R",
+     "Lane Pin R Front",
+     "Track Roller R Front",
+     "Lane Pin R Back",
+     "Track Roller R Back",
+     "Lift Pin R Front",
+     "Lift Pin R Back",
+     "Rail Hanger R",
+     "Spool Rack Post R",
+     "Pusher Lug R (chain dog face)",
+     "Fiducial Dot R Upper",
+     "Fiducial Dot R Lower",
+     "Power Coupler, drone half (heater power + charging, mates only when latched)",
+     "Drone ID Tag (ArUco)",
+     "Cross Tube Front",
+     "Cross Tube Back",
+     "Battery (LFP, ~0.3 kWh)",
+     "Drone Controller + motor drives",
+     "X Rail Front",
+     "X Rail Back",
+     "Spool Rack Axle",
+     "Fixit Spool 1 (material 1)",
+     "Fixit Spool 2 (material 2)",
+     "Fixit Spool 3 (material 3)",
+     "Fixit Spool 4 (material 4)",
+     "Fixit Spool 5 (material 5)",
+     "Fixit Spool 6 (material 6)",
+     "Fixit 4 extruders",
+     "Shelf Hook L Front",
+     "Hook Finger L Front",
+     "Shelf Hook L Back",
+     "Hook Finger L Back",
+     "Solenoid Arm L Front",
+     "Release Solenoid L Front (holds shelf calipers open)",
+     "Solenoid Arm L Back",
+     "Release Solenoid L Back (holds shelf calipers open)",
+     "Hook Camera L",
+     "Shelf Hook R Front",
+     "Hook Finger R Front",
+     "Shelf Hook R Back",
+     "Hook Finger R Back",
+     "Solenoid Arm R Front",
+     "Release Solenoid R Front (holds shelf calipers open)",
+     "Solenoid Arm R Back",
+     "Release Solenoid R Back (holds shelf calipers open)",
+     "Hook Camera R"
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Fixit Head",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Fixit Carriage",
+     "Hotend 1",
+     "Fixit Nozzle 1",
+     "Hotend 2",
+     "Fixit Nozzle 2",
+     "Hotend 3",
+     "Fixit Nozzle 3",
+     "Hotend 4",
+     "Fixit Nozzle 4",
+     "Fixit Part Fan",
+     "Nozzle Camera"
+    ],
+    "component": "Fixit Head"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Release Plungers",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Release Plunger L Front",
+     "Release Plunger L Back",
+     "Release Plunger R Front",
+     "Release Plunger R Back"
+    ],
+    "component": "Release Plungers"
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Frame:1",
+    "grounded": true
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "slider",
+    "name": "Fixit Head X",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      500,
+      0,
+      -5
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Fixit Head",
+     "point": [
+      500,
+      0,
+      -5
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "limits": [
+     [
+      -430,
+      430
+     ]
+    ]
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "slider",
+    "name": "Release Plungers",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      -55,
+      -300,
+      -100
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ]
+    },
+    "b": {
+     "occurrence": "Release Plungers",
+     "point": [
+      -55,
+      -300,
+      -100
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ]
+    },
+    "limits": [
+     [
+      -10,
+      20
+     ]
+    ]
+   }
+  }
+ ]
+}

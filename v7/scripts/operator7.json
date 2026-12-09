@@ -1,0 +1,432 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shoe L",
+    "length": 120.0,
+    "width": 220,
+    "height": 50,
+    "center": [
+     505.5,
+     60.0,
+     25.0
+    ],
+    "operation": "new",
+    "body_name": "Shoe L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Leg L",
+    "diameter": 130,
+    "height": 820,
+    "base": [
+     505.5,
+     0,
+     50
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Leg L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shoe R",
+    "length": 120.0,
+    "width": 220,
+    "height": 50,
+    "center": [
+     725.5,
+     60.0,
+     25.0
+    ],
+    "operation": "new",
+    "body_name": "Shoe R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Leg R",
+    "diameter": 130,
+    "height": 820,
+    "base": [
+     725.5,
+     0,
+     50
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Leg R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pelvis",
+    "length": 400.0,
+    "width": 190,
+    "height": 140,
+    "center": [
+     615.5,
+     0.0,
+     920.0
+    ],
+    "operation": "new",
+    "body_name": "Pelvis"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Torso",
+    "length": 420.0,
+    "width": 220,
+    "height": 500,
+    "center": [
+     615.5,
+     0.0,
+     1230.0
+    ],
+    "operation": "new",
+    "body_name": "Torso"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Neck",
+    "diameter": 90,
+    "height": 90,
+    "base": [
+     615.5,
+     0,
+     1470
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Neck"
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Head",
+    "diameter": 230,
+    "center": [
+     615.5,
+     0,
+     1670
+    ],
+    "operation": "new",
+    "body_name": "Head"
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Shoulder L",
+    "diameter": 115,
+    "center": [
+     360.5,
+     0,
+     1450.0
+    ],
+    "operation": "new",
+    "body_name": "Shoulder L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Arm L",
+    "diameter": 90,
+    "height": 650.0,
+    "base": [
+     360.5,
+     0,
+     800.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Arm L"
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Hand L",
+    "diameter": 105,
+    "center": [
+     360.5,
+     0,
+     800.0
+    ],
+    "operation": "new",
+    "body_name": "Hand L"
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Shoulder R",
+    "diameter": 115,
+    "center": [
+     870.5,
+     0,
+     1450.0
+    ],
+    "operation": "new",
+    "body_name": "Shoulder R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Arm R",
+    "diameter": 90,
+    "height": 650.0,
+    "base": [
+     870.5,
+     0,
+     800.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Arm R"
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Hand R",
+    "diameter": 105,
+    "center": [
+     870.5,
+     0,
+     800.0
+    ],
+    "operation": "new",
+    "body_name": "Hand R"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Shoe L"
+    ],
+    "color": "#2c3e57"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Leg L"
+    ],
+    "color": "#2c3e57"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Shoe R"
+    ],
+    "color": "#2c3e57"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Leg R"
+    ],
+    "color": "#2c3e57"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Pelvis"
+    ],
+    "color": "#2c3e57"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Torso"
+    ],
+    "color": "#3d7fc4"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Shoulder L"
+    ],
+    "color": "#3d7fc4"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Arm L"
+    ],
+    "color": "#3d7fc4"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Shoulder R"
+    ],
+    "color": "#3d7fc4"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Arm R"
+    ],
+    "color": "#3d7fc4"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Neck"
+    ],
+    "color": "#e5b48f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Head"
+    ],
+    "color": "#e5b48f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Hand L"
+    ],
+    "color": "#e5b48f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Hand R"
+    ],
+    "color": "#e5b48f"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Body",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Shoe L",
+     "Leg L",
+     "Shoe R",
+     "Leg R",
+     "Pelvis",
+     "Torso",
+     "Neck",
+     "Head"
+    ],
+    "component": "Body"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Arms",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Shoulder L",
+     "Arm L",
+     "Hand L",
+     "Shoulder R",
+     "Arm R",
+     "Hand R"
+    ],
+    "component": "Arms"
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Body:1",
+    "grounded": true
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "revolute",
+    "name": "Shoulder",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Body",
+     "point": [
+      615.5,
+      0,
+      1450.0
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Arms",
+     "point": [
+      615.5,
+      0,
+      1450.0
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}

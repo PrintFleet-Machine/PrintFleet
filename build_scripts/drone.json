@@ -1,0 +1,1659 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DrumL",
+    "expression": "1000.0 mm",
+    "comment": "Drum length = print width (1 m)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DrumCirc",
+    "expression": "1000 mm",
+    "comment": "Drum circumference (1 m)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Drum",
+    "diameter": 318.3098861837907,
+    "height": 1000.0,
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Drum"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Drum Bore",
+    "diameter": 312.3098861837907,
+    "height": 990.0,
+    "base": [
+     5,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "targets": [
+     "Drum"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Fiducial Stripe",
+    "length": 1000.0,
+    "width": 12,
+    "height": 1.5,
+    "center": [
+     500.0,
+     0,
+     159.60494309189534
+    ],
+    "operation": "join",
+    "targets": [
+     "Drum"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "name": "Fiducial Stripes",
+    "features": [
+     "Fiducial Stripe"
+    ],
+    "axis": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "count": 3
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Electronics",
+    "length": 600,
+    "width": 160,
+    "height": 120,
+    "center": [
+     500.0,
+     0,
+     -30
+    ],
+    "operation": "new",
+    "body_name": "Electronics (batteries, controller, heater driver)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Drum Axle",
+    "diameter": 25,
+    "height": 1080.0,
+    "base": [
+     -40,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Drum Axle"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "L Rail Back",
+    "length": 360,
+    "width": 20,
+    "height": 40,
+    "center": [
+     -190,
+     130,
+     0
+    ],
+    "operation": "new",
+    "body_name": "L Rail Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "R Rail Back",
+    "length": 80,
+    "width": 20,
+    "height": 40,
+    "center": [
+     1050.0,
+     130,
+     0
+    ],
+    "operation": "new",
+    "body_name": "R Rail Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "L Rail Front",
+    "length": 360,
+    "width": 20,
+    "height": 40,
+    "center": [
+     -190,
+     -130,
+     0
+    ],
+    "operation": "new",
+    "body_name": "L Rail Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "R Rail Front",
+    "length": 80,
+    "width": 20,
+    "height": 40,
+    "center": [
+     1050.0,
+     -130,
+     0
+    ],
+    "operation": "new",
+    "body_name": "R Rail Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "L End Cross",
+    "length": 20,
+    "width": 280,
+    "height": 40,
+    "center": [
+     -360,
+     0,
+     0
+    ],
+    "operation": "new",
+    "body_name": "L End Cross"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "L Drum Cross",
+    "length": 20,
+    "width": 280,
+    "height": 40,
+    "center": [
+     -20,
+     0,
+     0
+    ],
+    "operation": "new",
+    "body_name": "L Drum Cross"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "R Drum Cross",
+    "length": 20,
+    "width": 280,
+    "height": 40,
+    "center": [
+     1020.0,
+     0,
+     0
+    ],
+    "operation": "new",
+    "body_name": "R Drum Cross"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "R End Cross",
+    "length": 20,
+    "width": 280,
+    "height": 40,
+    "center": [
+     1080.0,
+     0,
+     0
+    ],
+    "operation": "new",
+    "body_name": "R End Cross"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Gantry Post L",
+    "length": 30,
+    "width": 30,
+    "height": 224.15494309189535,
+    "center": [
+     -25,
+     0,
+     132.07747154594767
+    ],
+    "operation": "new",
+    "body_name": "Gantry Post L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Gantry Post R",
+    "length": 30,
+    "width": 30,
+    "height": 224.15494309189535,
+    "center": [
+     1025.0,
+     0,
+     132.07747154594767
+    ],
+    "operation": "new",
+    "body_name": "Gantry Post R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "X Crossbeam",
+    "length": 1080.0,
+    "width": 30,
+    "height": 30,
+    "center": [
+     500.0,
+     0,
+     229.15494309189535
+    ],
+    "operation": "new",
+    "body_name": "X Crossbeam"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Filament Guide Pulley",
+    "diameter": 30,
+    "height": 12,
+    "base": [
+     -25,
+     -6,
+     259.15494309189535
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Filament Guide Pulley"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Printhead Carriage",
+    "length": 50,
+    "width": 60,
+    "height": 70,
+    "center": [
+     500.0,
+     0,
+     229.15494309189535
+    ],
+    "operation": "new",
+    "body_name": "Printhead Carriage"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Part Fan",
+    "diameter": 36,
+    "height": 8,
+    "base": [
+     500.0,
+     -30,
+     219.15494309189535
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "operation": "new",
+    "body_name": "Part Fan"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Heater Block",
+    "length": 24,
+    "width": 24,
+    "height": 12,
+    "center": [
+     500.0,
+     0,
+     188.15494309189535
+    ],
+    "operation": "new",
+    "body_name": "Heater Block"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Nozzle",
+    "diameter": 6,
+    "height": 19,
+    "base": [
+     500.0,
+     0,
+     163.15494309189535
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Nozzle"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Filament Inlet",
+    "diameter": 10,
+    "height": 15,
+    "base": [
+     500.0,
+     0,
+     264.15494309189535
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Filament Inlet"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "Support Head Gantry",
+    "bodies": [
+     "Gantry Post L",
+     "Gantry Post R",
+     "X Crossbeam",
+     "Filament Guide Pulley",
+     "Printhead Carriage",
+     "Part Fan",
+     "Heater Block",
+     "Nozzle",
+     "Filament Inlet"
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "angle": "40 deg",
+    "copy": true
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Gantry Post L (2)",
+    "name": "Support Gantry Post L"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Gantry Post R (2)",
+    "name": "Support Gantry Post R"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "X Crossbeam (2)",
+    "name": "Support X Crossbeam"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Filament Guide Pulley (2)",
+    "name": "Support Filament Guide Pulley"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Printhead Carriage (2)",
+    "name": "Support Printhead Carriage"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Part Fan (2)",
+    "name": "Support Part Fan"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Heater Block (2)",
+    "name": "Support Heater Block"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Nozzle (2)",
+    "name": "Support Nozzle"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Filament Inlet (2)",
+    "name": "Support Filament Inlet"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Build Spool Flange A",
+    "diameter": 240,
+    "height": 5,
+    "base": [
+     -190,
+     10,
+     0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Build Spool Flange A"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Build Filament",
+    "diameter": 200,
+    "height": 60,
+    "base": [
+     -190,
+     15,
+     0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Build Filament (mini spool)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Build Spool Flange B",
+    "diameter": 240,
+    "height": 5,
+    "base": [
+     -190,
+     75,
+     0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Build Spool Flange B"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Support Spool Flange A",
+    "diameter": 240,
+    "height": 5,
+    "base": [
+     -190,
+     -80,
+     0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Support Spool Flange A"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Support Filament",
+    "diameter": 200,
+    "height": 60,
+    "base": [
+     -190,
+     -75,
+     0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Support Filament (mini spool)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Support Spool Flange B",
+    "diameter": 240,
+    "height": 5,
+    "base": [
+     -190,
+     -15,
+     0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Support Spool Flange B"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Spool Axle",
+    "diameter": 10,
+    "height": 240,
+    "base": [
+     -190,
+     -120,
+     0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Spool Axle"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Heated Press Roller",
+    "diameter": 80,
+    "height": 1000.0,
+    "base": [
+     0,
+     166,
+     -119.15494309189535
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Heated Press Roller"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Press Roller Axle",
+    "diameter": 14,
+    "height": 1060.0,
+    "base": [
+     -30,
+     166,
+     -119.15494309189535
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Press Roller Axle"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Press Roller Hanger L",
+    "length": 20,
+    "width": 61,
+    "height": 105,
+    "center": [
+     -20,
+     150.5,
+     -72.5
+    ],
+    "operation": "new",
+    "body_name": "Press Roller Hanger L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Press Roller Hanger R",
+    "length": 20,
+    "width": 61,
+    "height": 105,
+    "center": [
+     1020.0,
+     150.5,
+     -72.5
+    ],
+    "operation": "new",
+    "body_name": "Press Roller Hanger R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Gear",
+    "diameter": 66,
+    "height": 20,
+    "base": [
+     -345.0,
+     146,
+     -100.0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Lift Gear"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Gear Tooth",
+    "length": 9,
+    "width": 20,
+    "height": 11,
+    "center": [
+     -345.0,
+     156,
+     -62.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Lift Gear"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "name": "Gear Teeth",
+    "features": [
+     "Gear Tooth"
+    ],
+    "axis": {
+     "origin": [
+      -345.0,
+      0,
+      -100.0
+     ],
+     "dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "count": 12
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Gear Bracket",
+    "length": 50,
+    "width": 6,
+    "height": 140,
+    "center": [
+     -345.0,
+     143,
+     -50
+    ],
+    "operation": "new",
+    "body_name": "Gear Bracket"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Stepper",
+    "length": 42,
+    "width": 42,
+    "height": 42,
+    "center": [
+     -345.0,
+     119,
+     -100.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Stepper"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Travel Wheel",
+    "diameter": 50,
+    "height": 20,
+    "base": [
+     -355,
+     0,
+     -60
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Travel Wheel"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Travel Wheel Shaft",
+    "diameter": 8,
+    "height": 122,
+    "base": [
+     -355,
+     0,
+     -60
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Travel Wheel Shaft"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Travel Stepper",
+    "length": 42,
+    "width": 42,
+    "height": 42,
+    "center": [
+     -355,
+     0,
+     41
+    ],
+    "operation": "new",
+    "body_name": "Travel Stepper"
+   }
+  },
+  {
+   "command": "solid.mirror",
+   "params": {
+    "name": "Mirror Lift Corner Front",
+    "bodies": [
+     "Lift Gear",
+     "Gear Bracket",
+     "Lift Stepper"
+    ],
+    "plane": "XZ"
+   }
+  },
+  {
+   "command": "solid.mirror",
+   "params": {
+    "name": "Mirror Drive To Right End",
+    "bodies": [
+     "Lift Gear",
+     "Gear Bracket",
+     "Lift Stepper",
+     "Lift Gear (2)",
+     "Gear Bracket (2)",
+     "Lift Stepper (2)",
+     "Travel Wheel",
+     "Travel Wheel Shaft",
+     "Travel Stepper"
+    ],
+    "plane": {
+     "origin": [
+      360.0,
+      0,
+      0
+     ],
+     "normal": [
+      1,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Lift Gear",
+    "name": "Lift Gear LB"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Lift Gear (2)",
+    "name": "Lift Gear LF"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Lift Gear (3)",
+    "name": "Lift Gear RB"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Lift Gear (2) (2)",
+    "name": "Lift Gear RF"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Gear Bracket",
+    "name": "Gear Bracket LB"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Gear Bracket (2)",
+    "name": "Gear Bracket LF"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Gear Bracket (3)",
+    "name": "Gear Bracket RB"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Gear Bracket (2) (2)",
+    "name": "Gear Bracket RF"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Lift Stepper",
+    "name": "Lift Stepper LB"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Lift Stepper (2)",
+    "name": "Lift Stepper LF"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Lift Stepper (3)",
+    "name": "Lift Stepper RB"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Lift Stepper (2) (2)",
+    "name": "Lift Stepper RF"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Travel Wheel",
+    "name": "Travel Wheel L"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Travel Wheel (2)",
+    "name": "Travel Wheel R"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Travel Wheel Shaft",
+    "name": "Travel Wheel Shaft L"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Travel Wheel Shaft (2)",
+    "name": "Travel Wheel Shaft R"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Travel Stepper",
+    "name": "Travel Stepper L"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Travel Stepper (2)",
+    "name": "Travel Stepper R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Camera Hanger L",
+    "length": 20,
+    "width": 85,
+    "height": 100,
+    "center": [
+     -20,
+     -162.5,
+     -70
+    ],
+    "operation": "new",
+    "body_name": "Camera Hanger L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Camera Hanger R",
+    "length": 20,
+    "width": 85,
+    "height": 100,
+    "center": [
+     1020.0,
+     -162.5,
+     -70
+    ],
+    "operation": "new",
+    "body_name": "Camera Hanger R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Camera Bar",
+    "length": 1060.0,
+    "width": 20,
+    "height": 20,
+    "center": [
+     500.0,
+     -195,
+     -110
+    ],
+    "operation": "new",
+    "body_name": "Camera Bar"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Layer Camera L",
+    "length": 30,
+    "width": 30,
+    "height": 30,
+    "center": [
+     60,
+     -195,
+     -135
+    ],
+    "operation": "new",
+    "body_name": "Layer Registration Camera L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Camera Lens L",
+    "diameter": 12,
+    "height": 6,
+    "base": [
+     60,
+     -195,
+     -150
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "operation": "new",
+    "body_name": "Camera Lens L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Layer Camera R",
+    "length": 30,
+    "width": 30,
+    "height": 30,
+    "center": [
+     940.0,
+     -195,
+     -135
+    ],
+    "operation": "new",
+    "body_name": "Layer Registration Camera R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Camera Lens R",
+    "diameter": 12,
+    "height": 6,
+    "base": [
+     940.0,
+     -195,
+     -150
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "operation": "new",
+    "body_name": "Camera Lens R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Load Cell L",
+    "length": 25,
+    "width": 40,
+    "height": 30,
+    "center": [
+     -42.5,
+     0,
+     0
+    ],
+    "operation": "new",
+    "body_name": "Drum Load Cell L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Load Cell R",
+    "length": 25,
+    "width": 40,
+    "height": 30,
+    "center": [
+     1042.5,
+     0,
+     0
+    ],
+    "operation": "new",
+    "body_name": "Drum Load Cell R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drum Shift Actuator",
+    "length": 40,
+    "width": 30,
+    "height": 30,
+    "center": [
+     1050.0,
+     60,
+     0
+    ],
+    "operation": "new",
+    "body_name": "Drum Side-Shift Actuator"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wall Code Reader L",
+    "length": 8,
+    "width": 30,
+    "height": 20,
+    "center": [
+     -374,
+     55,
+     0
+    ],
+    "operation": "new",
+    "body_name": "Wall Code Reader L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wall Code Reader R",
+    "length": 8,
+    "width": 30,
+    "height": 20,
+    "center": [
+     1094.0,
+     55,
+     0
+    ],
+    "operation": "new",
+    "body_name": "Wall Code Reader R"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Frame",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Electronics (batteries, controller, heater driver)",
+     "Drum Axle",
+     "L Rail Back",
+     "L Rail Front",
+     "R Rail Back",
+     "R Rail Front",
+     "L End Cross",
+     "L Drum Cross",
+     "R Drum Cross",
+     "R End Cross",
+     "Gantry Post L",
+     "Gantry Post R",
+     "X Crossbeam",
+     "Filament Guide Pulley",
+     "Support Gantry Post L",
+     "Support Gantry Post R",
+     "Support X Crossbeam",
+     "Support Filament Guide Pulley",
+     "Build Spool Flange A",
+     "Build Spool Flange B",
+     "Support Spool Flange A",
+     "Support Spool Flange B",
+     "Build Filament (mini spool)",
+     "Support Filament (mini spool)",
+     "Spool Axle",
+     "Heated Press Roller",
+     "Press Roller Axle",
+     "Press Roller Hanger L",
+     "Press Roller Hanger R",
+     "Gear Bracket LB",
+     "Gear Bracket LF",
+     "Gear Bracket RB",
+     "Gear Bracket RF",
+     "Lift Stepper LB",
+     "Lift Stepper LF",
+     "Lift Stepper RB",
+     "Lift Stepper RF",
+     "Travel Wheel L",
+     "Travel Wheel R",
+     "Travel Wheel Shaft L",
+     "Travel Wheel Shaft R",
+     "Travel Stepper L",
+     "Travel Stepper R",
+     "Camera Hanger L",
+     "Camera Hanger R",
+     "Camera Bar",
+     "Layer Registration Camera L",
+     "Layer Registration Camera R",
+     "Camera Lens L",
+     "Camera Lens R",
+     "Drum Load Cell L",
+     "Drum Load Cell R",
+     "Drum Side-Shift Actuator",
+     "Wall Code Reader L",
+     "Wall Code Reader R"
+    ],
+    "component": "Frame"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Drum",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Drum"
+    ],
+    "component": "Drum"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Build Head",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Printhead Carriage",
+     "Part Fan",
+     "Heater Block",
+     "Nozzle",
+     "Filament Inlet"
+    ],
+    "component": "Build Head"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Support Head",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Support Printhead Carriage",
+     "Support Part Fan",
+     "Support Heater Block",
+     "Support Nozzle",
+     "Support Filament Inlet"
+    ],
+    "component": "Support Head"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Gear LB",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Lift Gear LB"
+    ],
+    "component": "Gear LB"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Gear LF",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Lift Gear LF"
+    ],
+    "component": "Gear LF"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Gear RB",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Lift Gear RB"
+    ],
+    "component": "Gear RB"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Gear RF",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Lift Gear RF"
+    ],
+    "component": "Gear RF"
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Frame:1",
+    "grounded": true
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "revolute",
+    "name": "Drum Spin",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Drum",
+     "point": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "slider",
+    "name": "Build Head X",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      500.0,
+      0,
+      229.15494309189535
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Build Head",
+     "point": [
+      500.0,
+      0,
+      229.15494309189535
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "limits": [
+     [
+      -470,
+      470
+     ]
+    ]
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "slider",
+    "name": "Support Head X",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      500.0,
+      -147.29795811789435,
+      175.54287076879206
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Support Head",
+     "point": [
+      500.0,
+      -147.29795811789435,
+      175.54287076879206
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "limits": [
+     [
+      -470,
+      470
+     ]
+    ]
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "revolute",
+    "name": "Gear LB",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      -345.0,
+      156,
+      -100.0
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Gear LB",
+     "point": [
+      -345.0,
+      156,
+      -100.0
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "revolute",
+    "name": "Gear LF",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      -345.0,
+      -156,
+      -100.0
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Gear LF",
+     "point": [
+      -345.0,
+      -156,
+      -100.0
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "revolute",
+    "name": "Gear RB",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      1065.0,
+      156,
+      -100.0
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Gear RB",
+     "point": [
+      1065.0,
+      156,
+      -100.0
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "revolute",
+    "name": "Gear RF",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      1065.0,
+      -156,
+      -100.0
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Gear RF",
+     "point": [
+      1065.0,
+      -156,
+      -100.0
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "command": "joint.motion_link",
+   "params": {
+    "a": "Gear LB",
+    "b": "Gear LF",
+    "ratio": 1
+   }
+  },
+  {
+   "command": "joint.motion_link",
+   "params": {
+    "a": "Gear LB",
+    "b": "Gear RB",
+    "ratio": -1
+   }
+  },
+  {
+   "command": "joint.motion_link",
+   "params": {
+    "a": "Gear LB",
+    "b": "Gear RF",
+    "ratio": -1
+   }
+  }
+ ]
+}

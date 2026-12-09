@@ -1,0 +1,116 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Puller Carriage L",
+    "length": 25,
+    "width": 120,
+    "height": 32,
+    "center": [
+     -107.5,
+     0.0,
+     184.0
+    ],
+    "operation": "new",
+    "body_name": "Puller Carriage L (runs on the puller rail)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Arm L",
+    "length": 12,
+    "width": 12,
+    "height": 73,
+    "center": [
+     -106.0,
+     -104.0,
+     131.5
+    ],
+    "operation": "new",
+    "body_name": "Hook Arm L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook L",
+    "length": 34,
+    "width": 12,
+    "height": 10,
+    "center": [
+     -95.0,
+     -104.0,
+     100.0
+    ],
+    "operation": "new",
+    "body_name": "Hook L (drops behind the front track pin)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Puller Carriage R",
+    "length": 25.0,
+    "width": 120,
+    "height": 32,
+    "center": [
+     1338.5,
+     0.0,
+     184.0
+    ],
+    "operation": "new",
+    "body_name": "Puller Carriage R (runs on the puller rail)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Arm R",
+    "length": 12.0,
+    "width": 12,
+    "height": 73,
+    "center": [
+     1337.0,
+     -104.0,
+     131.5
+    ],
+    "operation": "new",
+    "body_name": "Hook Arm R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook R",
+    "length": 34.0,
+    "width": 12,
+    "height": 10,
+    "center": [
+     1326.0,
+     -104.0,
+     100.0
+    ],
+    "operation": "new",
+    "body_name": "Hook R (drops behind the front track pin)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Puller Cross Tube",
+    "length": 1471.0,
+    "width": 30,
+    "height": 16,
+    "center": [
+     615.5,
+     0.0,
+     178.0
+    ],
+    "operation": "new",
+    "body_name": "Puller Cross Tube"
+   }
+  }
+ ]
+}

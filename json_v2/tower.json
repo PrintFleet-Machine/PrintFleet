@@ -1,0 +1,2910 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Build Shelf",
+    "length": 1080,
+    "width": 1100,
+    "height": 20,
+    "center": [
+     500.0,
+     500.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Build Shelf (1 m x 1 m build square)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Leg 1",
+    "length": 20,
+    "width": 20,
+    "height": 80,
+    "center": [
+     -30.0,
+     -40.0,
+     40.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Leg 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Leg 2",
+    "length": 20,
+    "width": 20,
+    "height": 80,
+    "center": [
+     1030.0,
+     -40.0,
+     40.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Leg 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Leg 3",
+    "length": 20,
+    "width": 20,
+    "height": 80,
+    "center": [
+     -30.0,
+     1040.0,
+     40.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Leg 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Leg 4",
+    "length": 20,
+    "width": 20,
+    "height": 80,
+    "center": [
+     1030.0,
+     1040.0,
+     40.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Leg 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Support Material Block",
+    "length": 700,
+    "width": 700,
+    "height": 400,
+    "center": [
+     500.0,
+     500.0,
+     300.0
+    ],
+    "operation": "new",
+    "body_name": "Support Material (printed around part)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Part Pocket",
+    "diameter": 500,
+    "height": 402,
+    "base": [
+     500,
+     500,
+     99
+    ],
+    "axis": "Z",
+    "operation": "cut",
+    "targets": [
+     "Support Material (printed around part)"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Printed Part",
+    "diameter": 500,
+    "height": 400,
+    "base": [
+     500,
+     500,
+     100
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Printed Part"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L1",
+    "length": 40,
+    "width": 40,
+    "height": 2500,
+    "center": [
+     -235.0,
+     -420.0,
+     1250.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L2",
+    "length": 40,
+    "width": 40,
+    "height": 2500,
+    "center": [
+     -235.0,
+     600.0,
+     1250.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L3",
+    "length": 40,
+    "width": 40,
+    "height": 2500,
+    "center": [
+     -235.0,
+     1550.0,
+     1250.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L4",
+    "length": 40,
+    "width": 40,
+    "height": 2500,
+    "center": [
+     -235.0,
+     2350.0,
+     1250.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wall Top Member L",
+    "length": 40,
+    "width": 2810,
+    "height": 40,
+    "center": [
+     -235.0,
+     965.0,
+     2480.0
+    ],
+    "operation": "new",
+    "body_name": "Wall Top Member L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wall Base Member L",
+    "length": 40,
+    "width": 2810,
+    "height": 40,
+    "center": [
+     -235.0,
+     965.0,
+     20.0
+    ],
+    "operation": "new",
+    "body_name": "Wall Base Member L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Belt L Front",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -188.0,
+     -90.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Up Belt L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Belt L Front return",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -212.0,
+     -90.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Belt L Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Up Belt L Front pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     -102.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Up Belt L Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Up Belt L Front pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     -102.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Up Belt L Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Belt L Back",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -188.0,
+     310.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Up Belt L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Belt L Back return",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -212.0,
+     310.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Belt L Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Up Belt L Back pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     297.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Up Belt L Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Up Belt L Back pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     297.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Up Belt L Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Belt L Front",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -188.0,
+     910.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Down Belt L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Belt L Front return",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -212.0,
+     910.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Belt L Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Down Belt L Front pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     897.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Down Belt L Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Down Belt L Front pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     897.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Down Belt L Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Belt L Back",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -188.0,
+     1310.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Down Belt L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Belt L Back return",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -212.0,
+     1310.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Belt L Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Down Belt L Back pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     1297.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Down Belt L Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Down Belt L Back pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     1297.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Down Belt L Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Belt L Front",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -188.0,
+     1710.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Service Belt L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Belt L Front return",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -212.0,
+     1710.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Belt L Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Service Belt L Front pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     1697.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Service Belt L Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Service Belt L Front pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     1697.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Service Belt L Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Belt L Back",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -188.0,
+     2110.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Service Belt L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Belt L Back return",
+    "length": 6,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     -212.0,
+     2110.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Belt L Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Service Belt L Back pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     2097.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Service Belt L Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Service Belt L Back pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     -200,
+     2097.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Service Belt L Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg1",
+    "length": 20,
+    "width": 220.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     -230.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg2",
+    "length": 20,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     110.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg3",
+    "length": 20,
+    "width": 540.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     610.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg4",
+    "length": 20,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     1110.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg5",
+    "length": 20,
+    "width": 100.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     1390.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg5"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Lead Screw L Front",
+    "diameter": 16,
+    "height": 1760,
+    "base": [
+     -155,
+     -360,
+     40
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Lead Screw L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Nut Block L Front",
+    "length": 40,
+    "width": 40,
+    "height": 50.0,
+    "center": [
+     -155.0,
+     -360.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Nut Block L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Lead Screw L Back",
+    "diameter": 16,
+    "height": 1760,
+    "base": [
+     -155,
+     1460,
+     40
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Lead Screw L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Nut Block L Back",
+    "length": 40,
+    "width": 40,
+    "height": 50.0,
+    "center": [
+     -155.0,
+     1460.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Nut Block L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Lift Motor L",
+    "length": 42,
+    "width": 42,
+    "height": 42,
+    "center": [
+     -155.0,
+     -360.0,
+     61.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Lift Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Screw Sync Belt L",
+    "length": 6,
+    "width": 1820,
+    "height": 10,
+    "center": [
+     -155.0,
+     550.0,
+     95.0
+    ],
+    "operation": "new",
+    "body_name": "Screw Sync Belt L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Shuttle L seg1",
+    "length": 40,
+    "width": 180.0,
+    "height": 40.0,
+    "center": [
+     -155.0,
+     290.0,
+     829.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Shuttle L seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Shuttle L seg2",
+    "length": 40,
+    "width": 340.0,
+    "height": 40.0,
+    "center": [
+     -155.0,
+     610.0,
+     829.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Shuttle L seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Shuttle L seg3",
+    "length": 40,
+    "width": 60.0,
+    "height": 40.0,
+    "center": [
+     -155.0,
+     870.0,
+     829.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Shuttle L seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Shuttle L V-Block Front",
+    "length": 35,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -117.5,
+     350.0,
+     839.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Pass Shuttle L seg1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Shuttle L V-Block Back",
+    "length": 35,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -117.5,
+     750.0,
+     839.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Pass Shuttle L seg2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail L seg1",
+    "length": 20,
+    "width": 220.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     -230.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail L seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail L seg2",
+    "length": 20,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     110.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail L seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail L seg3",
+    "length": 20,
+    "width": 540.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     610.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail L seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail L seg4",
+    "length": 20,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     1110.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail L seg4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail L seg5",
+    "length": 20,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     1510.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail L seg5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail L seg6",
+    "length": 20,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     1910.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail L seg6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail L seg7",
+    "length": 20,
+    "width": 150.0,
+    "height": 20.0,
+    "center": [
+     -155.0,
+     2215.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail L seg7"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle L seg1",
+    "length": 40,
+    "width": 180.0,
+    "height": 40.0,
+    "center": [
+     -155.0,
+     290.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Top Shuttle L seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle L seg2",
+    "length": 40,
+    "width": 340.0,
+    "height": 40.0,
+    "center": [
+     -155.0,
+     610.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Top Shuttle L seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle L seg3",
+    "length": 40,
+    "width": 60.0,
+    "height": 40.0,
+    "center": [
+     -155.0,
+     870.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Top Shuttle L seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle L V-Block Front",
+    "length": 35,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -117.5,
+     350.0,
+     2220.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Top Shuttle L seg1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle L V-Block Back",
+    "length": 35,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -117.5,
+     750.0,
+     2220.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Top Shuttle L seg2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Hook L Front z1350",
+    "length": 85,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -142.5,
+     -90.0,
+     1530.0
+    ],
+    "operation": "new",
+    "body_name": "Up Hook L Front z1350"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Hook L Back z1350",
+    "length": 85,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -142.5,
+     310.0,
+     1530.0
+    ],
+    "operation": "new",
+    "body_name": "Up Hook L Back z1350"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Hook L Front z1580",
+    "length": 85,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -142.5,
+     910.0,
+     1760.0
+    ],
+    "operation": "new",
+    "body_name": "Down Hook L Front z1580"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Hook L Back z1580",
+    "length": 85,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -142.5,
+     1310.0,
+     1760.0
+    ],
+    "operation": "new",
+    "body_name": "Down Hook L Back z1580"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Hook L Front z1120",
+    "length": 85,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -142.5,
+     910.0,
+     1300.0
+    ],
+    "operation": "new",
+    "body_name": "Down Hook L Front z1120"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Hook L Back z1120",
+    "length": 85,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -142.5,
+     1310.0,
+     1300.0
+    ],
+    "operation": "new",
+    "body_name": "Down Hook L Back z1120"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Hook L Front z1250",
+    "length": 85,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -142.5,
+     1710.0,
+     1430.0
+    ],
+    "operation": "new",
+    "body_name": "Service Hook L Front z1250"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Hook L Back z1250",
+    "length": 85,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -142.5,
+     2110.0,
+     1430.0
+    ],
+    "operation": "new",
+    "body_name": "Service Hook L Back z1250"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Hook L Front z700",
+    "length": 85,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -142.5,
+     1710.0,
+     880.0
+    ],
+    "operation": "new",
+    "body_name": "Service Hook L Front z700"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Hook L Back z700",
+    "length": 85,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -142.5,
+     2110.0,
+     880.0
+    ],
+    "operation": "new",
+    "body_name": "Service Hook L Back z700"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R1",
+    "length": 40.0,
+    "width": 40,
+    "height": 2500,
+    "center": [
+     1235.0,
+     -420.0,
+     1250.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R2",
+    "length": 40.0,
+    "width": 40,
+    "height": 2500,
+    "center": [
+     1235.0,
+     600.0,
+     1250.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R3",
+    "length": 40.0,
+    "width": 40,
+    "height": 2500,
+    "center": [
+     1235.0,
+     1550.0,
+     1250.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R4",
+    "length": 40.0,
+    "width": 40,
+    "height": 2500,
+    "center": [
+     1235.0,
+     2350.0,
+     1250.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wall Top Member R",
+    "length": 40.0,
+    "width": 2810,
+    "height": 40,
+    "center": [
+     1235.0,
+     965.0,
+     2480.0
+    ],
+    "operation": "new",
+    "body_name": "Wall Top Member R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wall Base Member R",
+    "length": 40.0,
+    "width": 2810,
+    "height": 40,
+    "center": [
+     1235.0,
+     965.0,
+     20.0
+    ],
+    "operation": "new",
+    "body_name": "Wall Base Member R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Belt R Front",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1188.0,
+     -90.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Up Belt R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Belt R Front return",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1212.0,
+     -90.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Belt R Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Up Belt R Front pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     -102.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Up Belt R Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Up Belt R Front pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     -102.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Up Belt R Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Belt R Back",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1188.0,
+     310.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Up Belt R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Belt R Back return",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1212.0,
+     310.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Belt R Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Up Belt R Back pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     297.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Up Belt R Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Up Belt R Back pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     297.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Up Belt R Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Belt R Front",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1188.0,
+     910.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Down Belt R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Belt R Front return",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1212.0,
+     910.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Belt R Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Down Belt R Front pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     897.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Down Belt R Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Down Belt R Front pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     897.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Down Belt R Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Belt R Back",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1188.0,
+     1310.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Down Belt R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Belt R Back return",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1212.0,
+     1310.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Belt R Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Down Belt R Back pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     1297.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Down Belt R Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Down Belt R Back pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     1297.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Down Belt R Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Belt R Front",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1188.0,
+     1710.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Service Belt R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Belt R Front return",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1212.0,
+     1710.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Belt R Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Service Belt R Front pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     1697.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Service Belt R Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Service Belt R Front pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     1697.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Service Belt R Front"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Belt R Back",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1188.0,
+     2110.0,
+     1320.0
+    ],
+    "operation": "new",
+    "body_name": "Service Belt R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Belt R Back return",
+    "length": 6.0,
+    "width": 25.0,
+    "height": 2040.0,
+    "center": [
+     1212.0,
+     2110.0,
+     1320.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Belt R Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Service Belt R Back pulley 300",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     2097.5,
+     300.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Service Belt R Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Service Belt R Back pulley 2340",
+    "diameter": 30,
+    "height": 25,
+    "base": [
+     1200.0,
+     2097.5,
+     2340.0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Service Belt R Back"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg1",
+    "length": 20.0,
+    "width": 220.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     -230.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg2",
+    "length": 20.0,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     110.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg3",
+    "length": 20.0,
+    "width": 540.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     610.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg4",
+    "length": 20.0,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     1110.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg5",
+    "length": 20.0,
+    "width": 100.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     1390.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg5"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Lead Screw R Front",
+    "diameter": 16,
+    "height": 1760,
+    "base": [
+     1155.0,
+     -360,
+     40
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Lead Screw R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Nut Block R Front",
+    "length": 40.0,
+    "width": 40,
+    "height": 50.0,
+    "center": [
+     1155.0,
+     -360.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Nut Block R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Lead Screw R Back",
+    "diameter": 16,
+    "height": 1760,
+    "base": [
+     1155.0,
+     1460,
+     40
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Lead Screw R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Nut Block R Back",
+    "length": 40.0,
+    "width": 40,
+    "height": 50.0,
+    "center": [
+     1155.0,
+     1460.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Nut Block R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Lift Motor R",
+    "length": 42.0,
+    "width": 42,
+    "height": 42,
+    "center": [
+     1155.0,
+     -360.0,
+     61.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Lift Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Screw Sync Belt R",
+    "length": 6.0,
+    "width": 1820,
+    "height": 10,
+    "center": [
+     1155.0,
+     550.0,
+     95.0
+    ],
+    "operation": "new",
+    "body_name": "Screw Sync Belt R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Shuttle R seg1",
+    "length": 40.0,
+    "width": 180.0,
+    "height": 40.0,
+    "center": [
+     1155.0,
+     290.0,
+     829.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Shuttle R seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Shuttle R seg2",
+    "length": 40.0,
+    "width": 340.0,
+    "height": 40.0,
+    "center": [
+     1155.0,
+     610.0,
+     829.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Shuttle R seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Shuttle R seg3",
+    "length": 40.0,
+    "width": 60.0,
+    "height": 40.0,
+    "center": [
+     1155.0,
+     870.0,
+     829.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Shuttle R seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Shuttle R V-Block Front",
+    "length": 35.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1117.5,
+     350.0,
+     839.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Pass Shuttle R seg1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Shuttle R V-Block Back",
+    "length": 35.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1117.5,
+     750.0,
+     839.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Pass Shuttle R seg2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail R seg1",
+    "length": 20.0,
+    "width": 220.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     -230.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail R seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail R seg2",
+    "length": 20.0,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     110.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail R seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail R seg3",
+    "length": 20.0,
+    "width": 540.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     610.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail R seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail R seg4",
+    "length": 20.0,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     1110.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail R seg4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail R seg5",
+    "length": 20.0,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     1510.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail R seg5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail R seg6",
+    "length": 20.0,
+    "width": 340.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     1910.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail R seg6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Rail R seg7",
+    "length": 20.0,
+    "width": 150.0,
+    "height": 20.0,
+    "center": [
+     1155.0,
+     2215.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Rail R seg7"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle R seg1",
+    "length": 40.0,
+    "width": 180.0,
+    "height": 40.0,
+    "center": [
+     1155.0,
+     290.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Top Shuttle R seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle R seg2",
+    "length": 40.0,
+    "width": 340.0,
+    "height": 40.0,
+    "center": [
+     1155.0,
+     610.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Top Shuttle R seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle R seg3",
+    "length": 40.0,
+    "width": 60.0,
+    "height": 40.0,
+    "center": [
+     1155.0,
+     870.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Top Shuttle R seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle R V-Block Front",
+    "length": 35.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1117.5,
+     350.0,
+     2220.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Top Shuttle R seg1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle R V-Block Back",
+    "length": 35.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1117.5,
+     750.0,
+     2220.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Top Shuttle R seg2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Hook R Front z1350",
+    "length": 85.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1142.5,
+     -90.0,
+     1530.0
+    ],
+    "operation": "new",
+    "body_name": "Up Hook R Front z1350"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Hook R Back z1350",
+    "length": 85.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1142.5,
+     310.0,
+     1530.0
+    ],
+    "operation": "new",
+    "body_name": "Up Hook R Back z1350"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Hook R Front z1580",
+    "length": 85.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1142.5,
+     910.0,
+     1760.0
+    ],
+    "operation": "new",
+    "body_name": "Down Hook R Front z1580"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Hook R Back z1580",
+    "length": 85.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1142.5,
+     1310.0,
+     1760.0
+    ],
+    "operation": "new",
+    "body_name": "Down Hook R Back z1580"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Hook R Front z1120",
+    "length": 85.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1142.5,
+     910.0,
+     1300.0
+    ],
+    "operation": "new",
+    "body_name": "Down Hook R Front z1120"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Hook R Back z1120",
+    "length": 85.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1142.5,
+     1310.0,
+     1300.0
+    ],
+    "operation": "new",
+    "body_name": "Down Hook R Back z1120"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Hook R Front z1250",
+    "length": 85.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1142.5,
+     1710.0,
+     1430.0
+    ],
+    "operation": "new",
+    "body_name": "Service Hook R Front z1250"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Hook R Back z1250",
+    "length": 85.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1142.5,
+     2110.0,
+     1430.0
+    ],
+    "operation": "new",
+    "body_name": "Service Hook R Back z1250"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Hook R Front z700",
+    "length": 85.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1142.5,
+     1710.0,
+     880.0
+    ],
+    "operation": "new",
+    "body_name": "Service Hook R Front z700"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Hook R Back z700",
+    "length": 85.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1142.5,
+     2110.0,
+     880.0
+    ],
+    "operation": "new",
+    "body_name": "Service Hook R Back z700"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Up Sync Shaft y-90",
+    "diameter": 12,
+    "height": 1400,
+    "base": [
+     -200,
+     -90.0,
+     2340.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Up Sync Shaft y-90"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Up Sync Shaft y310",
+    "diameter": 12,
+    "height": 1400,
+    "base": [
+     -200,
+     310.0,
+     2340.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Up Sync Shaft y310"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Column Motor",
+    "length": 42,
+    "width": 42.0,
+    "height": 42.0,
+    "center": [
+     1276.0,
+     -90.0,
+     2340.0
+    ],
+    "operation": "new",
+    "body_name": "Up Column Motor"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Down Sync Shaft y910",
+    "diameter": 12,
+    "height": 1400,
+    "base": [
+     -200,
+     910.0,
+     2340.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Down Sync Shaft y910"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Down Sync Shaft y1310",
+    "diameter": 12,
+    "height": 1400,
+    "base": [
+     -200,
+     1310.0,
+     2340.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Down Sync Shaft y1310"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Column Motor",
+    "length": 42,
+    "width": 42.0,
+    "height": 42.0,
+    "center": [
+     1276.0,
+     910.0,
+     2340.0
+    ],
+    "operation": "new",
+    "body_name": "Down Column Motor"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Service Sync Shaft y1710",
+    "diameter": 12,
+    "height": 1400,
+    "base": [
+     -200,
+     1710.0,
+     2340.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Service Sync Shaft y1710"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Service Sync Shaft y2110",
+    "diameter": 12,
+    "height": 1400,
+    "base": [
+     -200,
+     2110.0,
+     2340.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Service Sync Shaft y2110"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Column Motor",
+    "length": 42,
+    "width": 42.0,
+    "height": 42.0,
+    "center": [
+     1276.0,
+     1710.0,
+     2340.0
+    ],
+    "operation": "new",
+    "body_name": "Service Column Motor"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Travel Shaft",
+    "diameter": 12,
+    "height": 1310,
+    "base": [
+     -155,
+     1420,
+     799.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Pass Travel Shaft"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Travel Motor",
+    "length": 42,
+    "width": 42,
+    "height": 42.0,
+    "center": [
+     1191.0,
+     1420.0,
+     799.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Travel Motor"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Top Travel Shaft",
+    "diameter": 12,
+    "height": 1310,
+    "base": [
+     -155,
+     2300,
+     2180.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Top Travel Shaft"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Travel Motor",
+    "length": 42,
+    "width": 42,
+    "height": 42.0,
+    "center": [
+     1191.0,
+     2300.0,
+     2180.0
+    ],
+    "operation": "new",
+    "body_name": "Top Travel Motor"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Member y-420",
+    "length": 1510,
+    "width": 40,
+    "height": 40,
+    "center": [
+     500.0,
+     -420.0,
+     2480.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Member y-420"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Member y2350",
+    "length": 1510,
+    "width": 40,
+    "height": 40,
+    "center": [
+     500.0,
+     2350.0,
+     2480.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Member y2350"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Front Camera Bar",
+    "length": 1310,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     500.0,
+     210.0,
+     819.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Front Camera Bar"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rear Camera Bar",
+    "length": 1310,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     500.0,
+     890.0,
+     819.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rear Camera Bar"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Layer Scan Bracket",
+    "length": 20,
+    "width": 20.0,
+    "height": 130.0,
+    "center": [
+     500.0,
+     210.0,
+     744.0
+    ],
+    "operation": "new",
+    "body_name": "Layer Scan Bracket"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Layer Scan Camera",
+    "length": 160,
+    "width": 40.0,
+    "height": 40.0,
+    "center": [
+     500.0,
+     245.0,
+     659.0
+    ],
+    "operation": "new",
+    "body_name": "Layer Scan Camera (line-scan, reads drum before contact)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Part Scan Bracket",
+    "length": 20,
+    "width": 20.0,
+    "height": 250.0,
+    "center": [
+     500.0,
+     890.0,
+     684.0
+    ],
+    "operation": "new",
+    "body_name": "Part Scan Bracket"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Part Scan Camera",
+    "length": 160,
+    "width": 40.0,
+    "height": 40.0,
+    "center": [
+     500.0,
+     870.0,
+     539.0
+    ],
+    "operation": "new",
+    "body_name": "Part Scan Camera (line-scan, reads part after contact)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "ID Camera Bracket",
+    "length": 10,
+    "width": 20.0,
+    "height": 105.0,
+    "center": [
+     -20.0,
+     210.0,
+     756.5
+    ],
+    "operation": "new",
+    "body_name": "ID Camera Bracket"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drone ID Camera",
+    "length": 30,
+    "width": 30.0,
+    "height": 30.0,
+    "center": [
+     -20.0,
+     230.0,
+     689.0
+    ],
+    "operation": "new",
+    "body_name": "Drone ID Camera"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Scrap Catch Bin",
+    "length": 1040,
+    "width": 400.0,
+    "height": 340,
+    "center": [
+     500.0,
+     1850.0,
+     230.0
+    ],
+    "operation": "new",
+    "body_name": "Scrap Catch Bin"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Scraper Actuator",
+    "length": 40,
+    "width": 40.0,
+    "height": 70,
+    "center": [
+     500.0,
+     1830.0,
+     435.0
+    ],
+    "operation": "new",
+    "body_name": "Scraper Actuator"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Scraper Holder",
+    "length": 1000,
+    "width": 40.0,
+    "height": 62.84505690810465,
+    "center": [
+     500.0,
+     1830.0,
+     501.4225284540523
+    ],
+    "operation": "new",
+    "body_name": "Scraper Holder"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drum Scraper Blade",
+    "length": 1000,
+    "width": 60.0,
+    "height": 6.0,
+    "center": [
+     500.0,
+     1820.0,
+     535.8450569081047
+    ],
+    "operation": "new",
+    "body_name": "Drum Scraper Blade"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Refill Coupling Motor",
+    "length": 40,
+    "width": 40.0,
+    "height": 40.0,
+    "center": [
+     1085.0,
+     2045.0,
+     760.0
+    ],
+    "operation": "new",
+    "body_name": "Refill Coupling Motor"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Refill Coupling Bracket",
+    "length": 110,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     1160.0,
+     2045.0,
+     760.0
+    ],
+    "operation": "new",
+    "body_name": "Refill Coupling Bracket"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bulk Spool Stand",
+    "length": 120,
+    "width": 750,
+    "height": 150,
+    "center": [
+     1315.0,
+     2025.0,
+     75.0
+    ],
+    "operation": "new",
+    "body_name": "Bulk Spool Stand"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bulk Spool Build",
+    "diameter": 300,
+    "height": 90,
+    "base": [
+     1270,
+     1850,
+     300
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Bulk Spool Build (refill)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bulk Spool Support",
+    "diameter": 300,
+    "height": 90,
+    "base": [
+     1270,
+     2200,
+     300
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Bulk Spool Support (refill)"
+   }
+  }
+ ]
+}

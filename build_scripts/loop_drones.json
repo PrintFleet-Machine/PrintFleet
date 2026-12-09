@@ -1,0 +1,101 @@
+{
+ "commands": [
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\solidcraft-mcp-35184-214d9d08\\Print Drone 1m v3.sc",
+    "translate": [
+     0,
+     1000,
+     660
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\solidcraft-mcp-35184-214d9d08\\Print Drone 1m v3.sc",
+    "translate": [
+     0,
+     0,
+     2040
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\solidcraft-mcp-35184-214d9d08\\Print Drone 1m v3.sc",
+    "translate": [
+     0,
+     1000,
+     2040
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\solidcraft-mcp-35184-214d9d08\\Print Drone 1m v3.sc",
+    "translate": [
+     0,
+     1000,
+     1580
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\solidcraft-mcp-35184-214d9d08\\Print Drone 1m v3.sc",
+    "translate": [
+     0,
+     1000,
+     1120
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\solidcraft-mcp-35184-214d9d08\\Print Drone 1m v3.sc",
+    "translate": [
+     0,
+     1470,
+     1120
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\solidcraft-mcp-35184-214d9d08\\Print Drone 1m v3.sc",
+    "translate": [
+     0,
+     -500,
+     660
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  }
+ ]
+}

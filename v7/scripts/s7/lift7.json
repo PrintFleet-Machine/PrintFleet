@@ -1,0 +1,304 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Shoe L Front",
+    "length": 26,
+    "width": 29.0,
+    "height": 130,
+    "center": [
+     -129.0,
+     -124.5,
+     -85.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Shoe L Front (rollers on the lift guide, belt clamp)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Arm L Front",
+    "length": 86,
+    "width": 29.0,
+    "height": 18,
+    "center": [
+     -73.0,
+     -124.5,
+     -71.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Arm L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Fork L Front",
+    "length": 24,
+    "width": 29.0,
+    "height": 20,
+    "center": [
+     -20.0,
+     -124.5,
+     -70.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Fork L Front (under the shelf side rail)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Shoe L Back",
+    "length": 26,
+    "width": 29.0,
+    "height": 130,
+    "center": [
+     -129.0,
+     124.5,
+     -85.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Shoe L Back (rollers on the lift guide, belt clamp)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Arm L Back",
+    "length": 86,
+    "width": 29.0,
+    "height": 18,
+    "center": [
+     -73.0,
+     124.5,
+     -71.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Arm L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Fork L Back",
+    "length": 24,
+    "width": 29.0,
+    "height": 20,
+    "center": [
+     -20.0,
+     124.5,
+     -70.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Fork L Back (under the shelf side rail)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Shoe R Front",
+    "length": 26.0,
+    "width": 29.0,
+    "height": 130,
+    "center": [
+     1360.0,
+     -124.5,
+     -85.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Shoe R Front (rollers on the lift guide, belt clamp)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Arm R Front",
+    "length": 86.0,
+    "width": 29.0,
+    "height": 18,
+    "center": [
+     1304.0,
+     -124.5,
+     -71.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Arm R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Fork R Front",
+    "length": 24.0,
+    "width": 29.0,
+    "height": 20,
+    "center": [
+     1251.0,
+     -124.5,
+     -70.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Fork R Front (under the shelf side rail)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Shoe R Back",
+    "length": 26.0,
+    "width": 29.0,
+    "height": 130,
+    "center": [
+     1360.0,
+     124.5,
+     -85.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Shoe R Back (rollers on the lift guide, belt clamp)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Arm R Back",
+    "length": 86.0,
+    "width": 29.0,
+    "height": 18,
+    "center": [
+     1304.0,
+     124.5,
+     -71.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Arm R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lift Fork R Back",
+    "length": 24.0,
+    "width": 29.0,
+    "height": 20,
+    "center": [
+     1251.0,
+     124.5,
+     -70.0
+    ],
+    "operation": "new",
+    "body_name": "Lift Fork R Back (under the shelf side rail)"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Shoe L Front (rollers on the lift guide, belt clamp)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Arm L Front"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Fork L Front (under the shelf side rail)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Shoe L Back (rollers on the lift guide, belt clamp)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Arm L Back"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Fork L Back (under the shelf side rail)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Shoe R Front (rollers on the lift guide, belt clamp)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Arm R Front"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Fork R Front (under the shelf side rail)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Shoe R Back (rollers on the lift guide, belt clamp)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Arm R Back"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lift Fork R Back (under the shelf side rail)"
+    ],
+    "color": "#e07a1f"
+   }
+  }
+ ]
+}

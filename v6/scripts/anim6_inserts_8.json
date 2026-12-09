@@ -1,0 +1,559 @@
+{
+ "commands": [
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     450.0,
+     1395.493
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     450.0,
+     1124.493
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     450.0,
+     853.493
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     450.0,
+     582.493
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     450.0,
+     311.493
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     710.0,
+     195.493
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     750.0,
+     466.493
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     750.0,
+     737.493
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Shelf v6.sc",
+    "translate": [
+     0,
+     0,
+     -50.0
+    ],
+    "structure": true
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage A Shoe L Front",
+    "body_name": "Carriage A Shoe L Front",
+    "operation": "new",
+    "length": 19,
+    "width": 14.0,
+    "height": 110.0,
+    "center": [
+     -130.5,
+     -552.0,
+     1490.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage A Arm L Front",
+    "body_name": "Carriage A Arm L Front",
+    "operation": "new",
+    "length": 59,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     -91.5,
+     -547.0,
+     1475.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lift Carriage A Arm L Front",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Carriage A Arm L Front"
+    ],
+    "component": "Lift Carriage A Arm L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage A Shoe L Back",
+    "body_name": "Carriage A Shoe L Back",
+    "operation": "new",
+    "length": 19,
+    "width": 14.0,
+    "height": 110.0,
+    "center": [
+     -130.5,
+     -362.0,
+     1490.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage A Arm L Back",
+    "body_name": "Carriage A Arm L Back",
+    "operation": "new",
+    "length": 59,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     -91.5,
+     -357.0,
+     1475.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lift Carriage A Arm L Back",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Carriage A Arm L Back"
+    ],
+    "component": "Lift Carriage A Arm L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage A Shoe R Front",
+    "body_name": "Carriage A Shoe R Front",
+    "operation": "new",
+    "length": 19.0,
+    "width": 14.0,
+    "height": 110.0,
+    "center": [
+     961.5,
+     -552.0,
+     1490.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage A Arm R Front",
+    "body_name": "Carriage A Arm R Front",
+    "operation": "new",
+    "length": 59.0,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     922.5,
+     -547.0,
+     1475.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lift Carriage A Arm R Front",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Carriage A Arm R Front"
+    ],
+    "component": "Lift Carriage A Arm R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage A Shoe R Back",
+    "body_name": "Carriage A Shoe R Back",
+    "operation": "new",
+    "length": 19.0,
+    "width": 14.0,
+    "height": 110.0,
+    "center": [
+     961.5,
+     -362.0,
+     1490.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage A Arm R Back",
+    "body_name": "Carriage A Arm R Back",
+    "operation": "new",
+    "length": 59.0,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     922.5,
+     -357.0,
+     1475.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lift Carriage A Arm R Back",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Carriage A Arm R Back"
+    ],
+    "component": "Lift Carriage A Arm R Back"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lift Carriage A",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Carriage A Shoe L Front",
+     "Carriage A Shoe L Back",
+     "Carriage A Shoe R Front",
+     "Carriage A Shoe R Back"
+    ],
+    "component": "Lift Carriage A"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage B Shoe L Front",
+    "body_name": "Carriage B Shoe L Front",
+    "operation": "new",
+    "length": 19,
+    "width": 14.0,
+    "height": 110.0,
+    "center": [
+     -130.5,
+     -518.0,
+     1490.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage B Arm L Front",
+    "body_name": "Carriage B Arm L Front",
+    "operation": "new",
+    "length": 59,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     -91.5,
+     -523.0,
+     1475.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lift Carriage B Arm L Front",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Carriage B Arm L Front"
+    ],
+    "component": "Lift Carriage B Arm L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage B Shoe L Back",
+    "body_name": "Carriage B Shoe L Back",
+    "operation": "new",
+    "length": 19,
+    "width": 14.0,
+    "height": 110.0,
+    "center": [
+     -130.5,
+     -328.0,
+     1490.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage B Arm L Back",
+    "body_name": "Carriage B Arm L Back",
+    "operation": "new",
+    "length": 59,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     -91.5,
+     -333.0,
+     1475.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lift Carriage B Arm L Back",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Carriage B Arm L Back"
+    ],
+    "component": "Lift Carriage B Arm L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage B Shoe R Front",
+    "body_name": "Carriage B Shoe R Front",
+    "operation": "new",
+    "length": 19.0,
+    "width": 14.0,
+    "height": 110.0,
+    "center": [
+     961.5,
+     -518.0,
+     1490.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage B Arm R Front",
+    "body_name": "Carriage B Arm R Front",
+    "operation": "new",
+    "length": 59.0,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     922.5,
+     -523.0,
+     1475.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lift Carriage B Arm R Front",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Carriage B Arm R Front"
+    ],
+    "component": "Lift Carriage B Arm R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage B Shoe R Back",
+    "body_name": "Carriage B Shoe R Back",
+    "operation": "new",
+    "length": 19.0,
+    "width": 14.0,
+    "height": 110.0,
+    "center": [
+     961.5,
+     -328.0,
+     1490.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage B Arm R Back",
+    "body_name": "Carriage B Arm R Back",
+    "operation": "new",
+    "length": 59.0,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     922.5,
+     -333.0,
+     1475.4929658551373
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lift Carriage B Arm R Back",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Carriage B Arm R Back"
+    ],
+    "component": "Lift Carriage B Arm R Back"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lift Carriage B",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Carriage B Shoe L Front",
+     "Carriage B Shoe L Back",
+     "Carriage B Shoe R Front",
+     "Carriage B Shoe R Back"
+    ],
+    "component": "Lift Carriage B"
+   }
+  }
+ ]
+}

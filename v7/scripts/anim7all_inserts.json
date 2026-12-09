@@ -1,0 +1,240 @@
+{
+ "commands": [
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v7.sc",
+    "translate": [
+     0,
+     750.0,
+     300.0
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v7.sc",
+    "translate": [
+     0,
+     750.0,
+     571.0
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v7.sc",
+    "translate": [
+     0,
+     750.0,
+     842.0
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v7.sc",
+    "translate": [
+     0,
+     750.0,
+     1113.0
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v7.sc",
+    "translate": [
+     0,
+     750.0,
+     1384.0
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v7.sc",
+    "translate": [
+     0,
+     750.0,
+     1655.0
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v7.sc",
+    "translate": [
+     0,
+     1010.0,
+     1830.0
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v7.sc",
+    "translate": [
+     0,
+     1050.0,
+     2101.0
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Shelf A v7.sc",
+    "translate": [
+     0,
+     0,
+     -40.0
+    ],
+    "structure": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Shelf B v7.sc",
+    "translate": [
+     0,
+     1230.0,
+     -50.0
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Shelf Lift v7.sc",
+    "translate": [
+     0,
+     0,
+     90.0
+    ],
+    "structure": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Park Latch v7.sc",
+    "translate": [
+     0,
+     0,
+     0
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Storage Stack v7.sc",
+    "translate": [
+     0,
+     1230.0,
+     140.0
+    ],
+    "structure": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Stack Lift v7.sc",
+    "translate": [
+     0,
+     1230.0,
+     140.0
+    ],
+    "structure": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Print Track v7.sc",
+    "translate": [
+     0,
+     0,
+     485.493
+    ],
+    "structure": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Refill Puller v7.sc",
+    "translate": [
+     0,
+     1350.0,
+     2160.0
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Service Carriage v7.sc",
+    "translate": [
+     0,
+     -800.0,
+     2160.0
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Operator v7.sc",
+    "translate": [
+     0,
+     -1600.0,
+     0
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  }
+ ]
+}

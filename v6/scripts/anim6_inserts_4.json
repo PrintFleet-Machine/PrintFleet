@@ -1,0 +1,71 @@
+{
+ "commands": [
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     450.0,
+     1395.493
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     450.0,
+     1124.493
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     450.0,
+     853.493
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v6.sc",
+    "translate": [
+     0,
+     450.0,
+     582.493
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Shelf v6.sc",
+    "translate": [
+     0,
+     0,
+     -50.0
+    ],
+    "structure": true
+   }
+  }
+ ]
+}

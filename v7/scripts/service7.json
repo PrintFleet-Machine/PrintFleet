@@ -1,0 +1,304 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Shoe L Front",
+    "length": 26,
+    "width": 21.0,
+    "height": 110,
+    "center": [
+     -129.0,
+     -73.5,
+     95.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Shoe L Front (runs on the service column guide)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Arm L Front",
+    "length": 58,
+    "width": 16.0,
+    "height": 20,
+    "center": [
+     -87.0,
+     -75.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Arm L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Fork L Front",
+    "length": 24,
+    "width": 40.0,
+    "height": 20,
+    "center": [
+     -46.0,
+     -87.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Fork L Front (under the track pin)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Shoe L Back",
+    "length": 26,
+    "width": 21.0,
+    "height": 110,
+    "center": [
+     -129.0,
+     116.5,
+     95.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Shoe L Back (runs on the service column guide)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Arm L Back",
+    "length": 58,
+    "width": 16.0,
+    "height": 20,
+    "center": [
+     -87.0,
+     115.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Arm L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Fork L Back",
+    "length": 24,
+    "width": 40.0,
+    "height": 20,
+    "center": [
+     -46.0,
+     103.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Fork L Back (under the track pin)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Shoe R Front",
+    "length": 26.0,
+    "width": 21.0,
+    "height": 110,
+    "center": [
+     1360.0,
+     -73.5,
+     95.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Shoe R Front (runs on the service column guide)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Arm R Front",
+    "length": 58.0,
+    "width": 16.0,
+    "height": 20,
+    "center": [
+     1318.0,
+     -75.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Arm R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Fork R Front",
+    "length": 24.0,
+    "width": 40.0,
+    "height": 20,
+    "center": [
+     1277.0,
+     -87.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Fork R Front (under the track pin)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Shoe R Back",
+    "length": 26.0,
+    "width": 21.0,
+    "height": 110,
+    "center": [
+     1360.0,
+     116.5,
+     95.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Shoe R Back (runs on the service column guide)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Arm R Back",
+    "length": 58.0,
+    "width": 16.0,
+    "height": 20,
+    "center": [
+     1318.0,
+     115.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Arm R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Fork R Back",
+    "length": 24.0,
+    "width": 40.0,
+    "height": 20,
+    "center": [
+     1277.0,
+     103.0,
+     90.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Fork R Back (under the track pin)"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Shoe L Front (runs on the service column guide)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Arm L Front"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Fork L Front (under the track pin)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Shoe L Back (runs on the service column guide)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Arm L Back"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Fork L Back (under the track pin)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Shoe R Front (runs on the service column guide)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Arm R Front"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Fork R Front (under the track pin)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Shoe R Back (runs on the service column guide)"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Arm R Back"
+    ],
+    "color": "#e07a1f"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Carriage Fork R Back (under the track pin)"
+    ],
+    "color": "#e07a1f"
+   }
+  }
+ ]
+}

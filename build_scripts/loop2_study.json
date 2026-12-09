@@ -1,0 +1,1521 @@
+{
+ "commands": [
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Print Drone 1m v3:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Print Drone 1m v3:10",
+    "grounded": true
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Print Drone 1m v3:11",
+    "grounded": true
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Loop Travel 1",
+    "flip": true,
+    "limits": [
+     [
+      -5000,
+      5000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1500,
+       1120
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Print Drone 1m v3:1",
+     "frame": {
+      "origin": [
+       500,
+       1500,
+       1120
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Loop Travel 2",
+    "flip": true,
+    "limits": [
+     [
+      -5000,
+      5000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1000,
+       660
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Print Drone 1m v3:2",
+     "frame": {
+      "origin": [
+       500,
+       1000,
+       660
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Loop Travel 3",
+    "flip": true,
+    "limits": [
+     [
+      -5000,
+      5000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       500,
+       660
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Print Drone 1m v3:3",
+     "frame": {
+      "origin": [
+       500,
+       500,
+       660
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Loop Travel 4",
+    "flip": true,
+    "limits": [
+     [
+      -5000,
+      5000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       0,
+       660
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Print Drone 1m v3:4",
+     "frame": {
+      "origin": [
+       500,
+       0,
+       660
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Loop Travel 5",
+    "flip": true,
+    "limits": [
+     [
+      -5000,
+      5000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       -500,
+       1120
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Print Drone 1m v3:5",
+     "frame": {
+      "origin": [
+       500,
+       -500,
+       1120
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Loop Travel 6",
+    "flip": true,
+    "limits": [
+     [
+      -5000,
+      5000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       -500,
+       2040
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Print Drone 1m v3:6",
+     "frame": {
+      "origin": [
+       500,
+       -500,
+       2040
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Loop Travel 7",
+    "flip": true,
+    "limits": [
+     [
+      -5000,
+      5000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       500,
+       2040
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Print Drone 1m v3:7",
+     "frame": {
+      "origin": [
+       500,
+       500,
+       2040
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Loop Travel 8",
+    "flip": true,
+    "limits": [
+     [
+      -5000,
+      5000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1500,
+       2040
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Print Drone 1m v3:8",
+     "frame": {
+      "origin": [
+       500,
+       1500,
+       2040
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Loop Travel 9",
+    "flip": true,
+    "limits": [
+     [
+      -5000,
+      5000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1500,
+       1580
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Print Drone 1m v3:9",
+     "frame": {
+      "origin": [
+       500,
+       1500,
+       1580
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "motion.study",
+   "params": {
+    "name": "Overlapping Loop",
+    "steps": 40,
+    "keys": [
+     {
+      "joint": "Loop Travel 1",
+      "index": 0,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        -500
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 1",
+      "index": 1,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        -460
+       ],
+       [
+        40,
+        -460
+       ]
+      ]
+     },
+     {
+      "joint": "Drum Spin",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Gear LB",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        690
+       ],
+       [
+        40,
+        690
+       ]
+      ]
+     },
+     {
+      "joint": "Build Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Support Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 2",
+      "index": 0,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        -500
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 2",
+      "index": 1,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:2: Drum Spin",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        0
+       ],
+       [
+        40,
+        126
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:2: Gear LB",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:2: Build Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:2: Support Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 3",
+      "index": 0,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        -500
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 3",
+      "index": 1,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:3: Drum Spin",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        28,
+        126
+       ],
+       [
+        40,
+        126
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:3: Gear LB",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:3: Build Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:3: Support Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 4",
+      "index": 0,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        -500
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 4",
+      "index": 1,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        460
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:4: Drum Spin",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        60
+       ],
+       [
+        40,
+        18
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:4: Gear LB",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        -690
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:4: Build Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:4: Support Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 5",
+      "index": 0,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 5",
+      "index": 1,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        920
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:5: Drum Spin",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        60
+       ],
+       [
+        40,
+        18
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:5: Gear LB",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        -1380
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:5: Build Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:5: Support Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 6",
+      "index": 0,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        1000
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 6",
+      "index": 1,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:6: Drum Spin",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        60
+       ],
+       [
+        40,
+        18
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:6: Gear LB",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:6: Build Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:6: Support Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 7",
+      "index": 0,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        1000
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 7",
+      "index": 1,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:7: Drum Spin",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        60
+       ],
+       [
+        40,
+        18
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:7: Gear LB",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:7: Build Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:7: Support Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 8",
+      "index": 0,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 8",
+      "index": 1,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        -460
+       ],
+       [
+        40,
+        -460
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:8: Drum Spin",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        60
+       ],
+       [
+        40,
+        18
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:8: Gear LB",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        690
+       ],
+       [
+        40,
+        690
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:8: Build Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:8: Support Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 9",
+      "index": 0,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "joint": "Loop Travel 9",
+      "index": 1,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        -460
+       ],
+       [
+        40,
+        -460
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:9: Drum Spin",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        60
+       ],
+       [
+        40,
+        18
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:9: Gear LB",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        690
+       ],
+       [
+        40,
+        690
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:9: Build Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     },
+     {
+      "joint": "Print Drone 1m v3:9: Support Head X",
+      "points": [
+       [
+        0,
+        -450
+       ],
+       [
+        10,
+        450
+       ],
+       [
+        20,
+        -450
+       ],
+       [
+        30,
+        450
+       ],
+       [
+        40,
+        -450
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

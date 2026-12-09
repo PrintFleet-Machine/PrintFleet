@@ -1,0 +1,807 @@
+{
+ "commands": [
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lead Screw L (16 mm, 8 mm lead, self-locking)",
+    "diameter": 16,
+    "height": 1540.0,
+    "base": [
+     -127.5,
+     -200.0,
+     80.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Lead Screw L (16 mm, 8 mm lead, self-locking)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Screw Bottom Bearing L",
+    "length": 50,
+    "width": 50,
+    "height": 25,
+    "center": [
+     -127.5,
+     -200.0,
+     87.5
+    ],
+    "operation": "new",
+    "body_name": "Screw Bottom Bearing L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Screw Top Bearing L",
+    "length": 50,
+    "width": 50,
+    "height": 25,
+    "center": [
+     -127.5,
+     -200.0,
+     1612.5
+    ],
+    "operation": "new",
+    "body_name": "Screw Top Bearing L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Floor Post L screw",
+    "length": 40,
+    "width": 40,
+    "height": 75,
+    "center": [
+     -127.5,
+     -200.0,
+     37.5
+    ],
+    "operation": "new",
+    "body_name": "Floor Post L screw"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Belt Pulley L (GT2 60T)",
+    "diameter": 40,
+    "height": 12,
+    "base": [
+     -127.5,
+     -200.0,
+     104
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Belt Pulley L (GT2 60T)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Anti-backlash Nut L",
+    "length": 40,
+    "width": 40,
+    "height": 40,
+    "center": [
+     -127.5,
+     -200.0,
+     800.0
+    ],
+    "operation": "new",
+    "body_name": "Anti-backlash Nut L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lead Screw R (16 mm, 8 mm lead, self-locking)",
+    "diameter": 16,
+    "height": 1540.0,
+    "base": [
+     1358.5,
+     200.0,
+     80.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Lead Screw R (16 mm, 8 mm lead, self-locking)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Screw Bottom Bearing R",
+    "length": 50,
+    "width": 50,
+    "height": 25,
+    "center": [
+     1358.5,
+     200.0,
+     87.5
+    ],
+    "operation": "new",
+    "body_name": "Screw Bottom Bearing R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Screw Top Bearing R",
+    "length": 50,
+    "width": 50,
+    "height": 25,
+    "center": [
+     1358.5,
+     200.0,
+     1612.5
+    ],
+    "operation": "new",
+    "body_name": "Screw Top Bearing R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Floor Post R screw",
+    "length": 40,
+    "width": 40,
+    "height": 75,
+    "center": [
+     1358.5,
+     200.0,
+     37.5
+    ],
+    "operation": "new",
+    "body_name": "Floor Post R screw"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Belt Pulley R (GT2 60T)",
+    "diameter": 40,
+    "height": 12,
+    "base": [
+     1358.5,
+     200.0,
+     104
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Belt Pulley R (GT2 60T)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Anti-backlash Nut R",
+    "length": 40,
+    "width": 40,
+    "height": 40,
+    "center": [
+     1358.5,
+     200.0,
+     800.0
+    ],
+    "operation": "new",
+    "body_name": "Anti-backlash Nut R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Guide Rod L (20 mm)",
+    "diameter": 20,
+    "height": 1500.0,
+    "base": [
+     -127.5,
+     200.0,
+     100.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Guide Rod L (20 mm)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rod Clamp Bottom L",
+    "length": 44,
+    "width": 44,
+    "height": 25,
+    "center": [
+     -127.5,
+     200.0,
+     87.5
+    ],
+    "operation": "new",
+    "body_name": "Rod Clamp Bottom L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rod Clamp Top L",
+    "length": 44,
+    "width": 44,
+    "height": 25,
+    "center": [
+     -127.5,
+     200.0,
+     1612.5
+    ],
+    "operation": "new",
+    "body_name": "Rod Clamp Top L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Floor Post L rod",
+    "length": 40,
+    "width": 40,
+    "height": 75,
+    "center": [
+     -127.5,
+     200.0,
+     37.5
+    ],
+    "operation": "new",
+    "body_name": "Floor Post L rod"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Long Linear Bearing L (LM20LUU, 112 long)",
+    "length": 42,
+    "width": 42,
+    "height": 112,
+    "center": [
+     -127.5,
+     200.0,
+     800.0
+    ],
+    "operation": "new",
+    "body_name": "Long Linear Bearing L (LM20LUU, 112 long)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Guide Rod R (20 mm)",
+    "diameter": 20,
+    "height": 1500.0,
+    "base": [
+     1358.5,
+     -200.0,
+     100.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Guide Rod R (20 mm)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rod Clamp Bottom R",
+    "length": 44,
+    "width": 44,
+    "height": 25,
+    "center": [
+     1358.5,
+     -200.0,
+     87.5
+    ],
+    "operation": "new",
+    "body_name": "Rod Clamp Bottom R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Rod Clamp Top R",
+    "length": 44,
+    "width": 44,
+    "height": 25,
+    "center": [
+     1358.5,
+     -200.0,
+     1612.5
+    ],
+    "operation": "new",
+    "body_name": "Rod Clamp Top R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Floor Post R rod",
+    "length": 40,
+    "width": 40,
+    "height": 75,
+    "center": [
+     1358.5,
+     -200.0,
+     37.5
+    ],
+    "operation": "new",
+    "body_name": "Floor Post R rod"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Long Linear Bearing R (LM20LUU, 112 long)",
+    "length": 42,
+    "width": 42,
+    "height": 112,
+    "center": [
+     1358.5,
+     -200.0,
+     800.0
+    ],
+    "operation": "new",
+    "body_name": "Long Linear Bearing R (LM20LUU, 112 long)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Motor Coupler",
+    "diameter": 25,
+    "height": 30,
+    "base": [
+     -127.5,
+     -200.0,
+     1625
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Motor Coupler"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "NEMA23 Motor (with brake)",
+    "length": 57,
+    "width": 57,
+    "height": 76,
+    "center": [
+     -127.5,
+     -200.0,
+     1693
+    ],
+    "operation": "new",
+    "body_name": "NEMA23 Motor (with brake)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Motor Brake",
+    "length": 57,
+    "width": 57,
+    "height": 35,
+    "center": [
+     -127.5,
+     -200.0,
+     1748.5
+    ],
+    "operation": "new",
+    "body_name": "Motor Brake"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Belt Left -19",
+    "length": 1.6,
+    "width": 1350.0,
+    "height": 9.0,
+    "center": [
+     -146.5,
+     475.0,
+     110.0
+    ],
+    "operation": "new",
+    "body_name": "Belt Left -19"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Belt Right -19",
+    "length": 1.6,
+    "width": 950.0,
+    "height": 9.0,
+    "center": [
+     1339.5,
+     675.0,
+     110.0
+    ],
+    "operation": "new",
+    "body_name": "Belt Right -19"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Belt Back -19",
+    "length": 1486.0,
+    "width": 1.6,
+    "height": 9.0,
+    "center": [
+     615.5,
+     1131.0,
+     110.0
+    ],
+    "operation": "new",
+    "body_name": "Belt Back -19"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Belt Left 19",
+    "length": 1.6,
+    "width": 1350.0,
+    "height": 9.0,
+    "center": [
+     -108.5,
+     475.0,
+     110.0
+    ],
+    "operation": "new",
+    "body_name": "Belt Left 19"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Belt Right 19",
+    "length": 1.6,
+    "width": 950.0,
+    "height": 9.0,
+    "center": [
+     1377.5,
+     675.0,
+     110.0
+    ],
+    "operation": "new",
+    "body_name": "Belt Right 19"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Belt Back 19",
+    "length": 1486.0,
+    "width": 1.6,
+    "height": 9.0,
+    "center": [
+     615.5,
+     1169.0,
+     110.0
+    ],
+    "operation": "new",
+    "body_name": "Belt Back 19"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Corner Idler L",
+    "diameter": 40,
+    "height": 12,
+    "base": [
+     -127.5,
+     1150.0,
+     104
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Corner Idler L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Corner Idler Post L",
+    "length": 30,
+    "width": 30,
+    "height": 98,
+    "center": [
+     -127.5,
+     1150.0,
+     49
+    ],
+    "operation": "new",
+    "body_name": "Corner Idler Post L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Corner Idler R",
+    "diameter": 40,
+    "height": 12,
+    "base": [
+     1358.5,
+     1150.0,
+     104
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Corner Idler R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Corner Idler Post R",
+    "length": 30,
+    "width": 30,
+    "height": 98,
+    "center": [
+     1358.5,
+     1150.0,
+     49
+    ],
+    "operation": "new",
+    "body_name": "Corner Idler Post R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Belt Tensioner",
+    "length": 60,
+    "width": 30,
+    "height": 30,
+    "center": [
+     615.5,
+     1190.0,
+     110.0
+    ],
+    "operation": "new",
+    "body_name": "Belt Tensioner"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Side Beam L",
+    "length": 30,
+    "width": 1180,
+    "height": 15,
+    "center": [
+     -98.0,
+     -100,
+     760.0
+    ],
+    "operation": "new",
+    "body_name": "Track Side Beam L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Side Beam R",
+    "length": 30,
+    "width": 1180,
+    "height": 15,
+    "center": [
+     1329.0,
+     -100,
+     760.0
+    ],
+    "operation": "new",
+    "body_name": "Track Side Beam R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Cross Tie Front",
+    "length": 1457,
+    "width": 20,
+    "height": 15,
+    "center": [
+     615.5,
+     -680,
+     760.0
+    ],
+    "operation": "new",
+    "body_name": "Track Cross Tie Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Cross Tie Back",
+    "length": 1457,
+    "width": 20,
+    "height": 15,
+    "center": [
+     615.5,
+     480,
+     760.0
+    ],
+    "operation": "new",
+    "body_name": "Track Cross Tie Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Bracket Nut L",
+    "length": 24.5,
+    "width": 30,
+    "height": 15,
+    "center": [
+     -110.25,
+     -200.0,
+     760.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Bracket Nut L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Bracket Rod L",
+    "length": 24.5,
+    "width": 30,
+    "height": 15,
+    "center": [
+     -110.25,
+     200.0,
+     760.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Bracket Rod L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Bracket Nut R",
+    "length": 24.5,
+    "width": 30,
+    "height": 15,
+    "center": [
+     1341.25,
+     200.0,
+     760.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Bracket Nut R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Carriage Bracket Rod R",
+    "length": 24.5,
+    "width": 30,
+    "height": 15,
+    "center": [
+     1341.25,
+     -200.0,
+     760.0
+    ],
+    "operation": "new",
+    "body_name": "Carriage Bracket Rod R"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lead Screw L (16 mm, 8 mm lead, self-locking)",
+     "Lead Screw R (16 mm, 8 mm lead, self-locking)"
+    ],
+    "color": "#c9a227"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Screw Bottom Bearing L",
+     "Screw Top Bearing L",
+     "Anti-backlash Nut L",
+     "Screw Bottom Bearing R",
+     "Screw Top Bearing R",
+     "Anti-backlash Nut R",
+     "Rod Clamp Bottom L",
+     "Rod Clamp Top L",
+     "Long Linear Bearing L (LM20LUU, 112 long)",
+     "Rod Clamp Bottom R",
+     "Rod Clamp Top R",
+     "Long Linear Bearing R (LM20LUU, 112 long)",
+     "Belt Tensioner"
+    ],
+    "color": "#4a6fa5"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Floor Post L screw",
+     "Belt Pulley L (GT2 60T)",
+     "Floor Post R screw",
+     "Belt Pulley R (GT2 60T)",
+     "Guide Rod L (20 mm)",
+     "Floor Post L rod",
+     "Guide Rod R (20 mm)",
+     "Floor Post R rod",
+     "Motor Coupler",
+     "Corner Idler L",
+     "Corner Idler Post L",
+     "Corner Idler R",
+     "Corner Idler Post R"
+    ],
+    "color": "#9aa3ad"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "NEMA23 Motor (with brake)",
+     "Motor Brake"
+    ],
+    "color": "#2b2f36"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Belt Left -19",
+     "Belt Right -19",
+     "Belt Back -19",
+     "Belt Left 19",
+     "Belt Right 19",
+     "Belt Back 19"
+    ],
+    "color": "#1a1a1a"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Track Side Beam L",
+     "Track Side Beam R",
+     "Track Cross Tie Front",
+     "Track Cross Tie Back",
+     "Carriage Bracket Nut L",
+     "Carriage Bracket Rod L",
+     "Carriage Bracket Nut R",
+     "Carriage Bracket Rod R"
+    ],
+    "color": "#e0742c"
+   }
+  },
+  {
+   "command": "file.save_as",
+   "params": {
+    "path": "C:/Users/USER/Documents/SolidCraft Projects/3D Print Fleet/v7/mechanisms/Rack Lift v7.sc",
+    "overwrite": true
+   }
+  }
+ ]
+}

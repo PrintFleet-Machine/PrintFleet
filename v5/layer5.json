@@ -1,0 +1,36 @@
+{
+ "commands": [
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Thigh Layer L",
+    "diameter": 170,
+    "height": 12,
+    "base": [
+     390,
+     470,
+     0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Thigh Section L (one 12 mm layer, exaggerated)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Thigh Layer R",
+    "diameter": 170,
+    "height": 12,
+    "base": [
+     610,
+     470,
+     0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Thigh Section R"
+   }
+  }
+ ]
+}

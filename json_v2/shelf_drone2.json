@@ -1,0 +1,662 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pin Bar L",
+    "length": 16,
+    "width": 670,
+    "height": 80,
+    "center": [
+     -55.0,
+     0.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Pin Bar L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin L Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     -150.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin L Front (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin L Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     250.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin L Back (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin L Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     -90.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin L Front (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin L Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     310.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin L Back (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook L Front",
+    "length": 16,
+    "width": 15,
+    "height": 123,
+    "center": [
+     -55.0,
+     -327.5,
+     98.5
+    ],
+    "operation": "new",
+    "body_name": "Hook L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Finger L Front",
+    "length": 16,
+    "width": 50,
+    "height": 15,
+    "center": [
+     -55.0,
+     -310.0,
+     44.5
+    ],
+    "operation": "new",
+    "body_name": "Hook Finger L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook L Back",
+    "length": 16,
+    "width": 15,
+    "height": 123,
+    "center": [
+     -55.0,
+     272.5,
+     98.5
+    ],
+    "operation": "new",
+    "body_name": "Hook L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Finger L Back",
+    "length": 16,
+    "width": 50,
+    "height": 15,
+    "center": [
+     -55.0,
+     290.0,
+     44.5
+    ],
+    "operation": "new",
+    "body_name": "Hook Finger L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Release Solenoid L Front",
+    "length": 12,
+    "width": 30.0,
+    "height": 60,
+    "center": [
+     -41.0,
+     -300.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Release Solenoid L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Release Plunger L Front",
+    "diameter": 10,
+    "height": 40,
+    "base": [
+     -55.0,
+     -300.0,
+     147
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Release Plunger L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Release Solenoid L Back",
+    "length": 12,
+    "width": 30.0,
+    "height": 60,
+    "center": [
+     -41.0,
+     300.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Release Solenoid L Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Release Plunger L Back",
+    "diameter": 10,
+    "height": 40,
+    "base": [
+     -55.0,
+     300.0,
+     147
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Release Plunger L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Blade Camera L",
+    "length": 12,
+    "width": 40,
+    "height": 50,
+    "center": [
+     -69.0,
+     0.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Blade Camera L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fiducial Dot L",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     -65,
+     60,
+     220
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fiducial Dot L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pin Bar R",
+    "length": 16.0,
+    "width": 670,
+    "height": 80,
+    "center": [
+     1055.0,
+     0.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Pin Bar R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin R Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     -150.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin R Front (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin R Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     250.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin R Back (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin R Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     -90.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin R Front (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin R Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     310.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin R Back (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook R Front",
+    "length": 16.0,
+    "width": 15,
+    "height": 123,
+    "center": [
+     1055.0,
+     -327.5,
+     98.5
+    ],
+    "operation": "new",
+    "body_name": "Hook R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Finger R Front",
+    "length": 16.0,
+    "width": 50,
+    "height": 15,
+    "center": [
+     1055.0,
+     -310.0,
+     44.5
+    ],
+    "operation": "new",
+    "body_name": "Hook Finger R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook R Back",
+    "length": 16.0,
+    "width": 15,
+    "height": 123,
+    "center": [
+     1055.0,
+     272.5,
+     98.5
+    ],
+    "operation": "new",
+    "body_name": "Hook R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hook Finger R Back",
+    "length": 16.0,
+    "width": 50,
+    "height": 15,
+    "center": [
+     1055.0,
+     290.0,
+     44.5
+    ],
+    "operation": "new",
+    "body_name": "Hook Finger R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Release Solenoid R Front",
+    "length": 12.0,
+    "width": 30.0,
+    "height": 60,
+    "center": [
+     1041.0,
+     -300.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Release Solenoid R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Release Plunger R Front",
+    "diameter": 10,
+    "height": 40,
+    "base": [
+     1055.0,
+     -300.0,
+     147
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Release Plunger R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Release Solenoid R Back",
+    "length": 12.0,
+    "width": 30.0,
+    "height": 60,
+    "center": [
+     1041.0,
+     300.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Release Solenoid R Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Release Plunger R Back",
+    "diameter": 10,
+    "height": 40,
+    "base": [
+     1055.0,
+     300.0,
+     147
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Release Plunger R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Blade Camera R",
+    "length": 12.0,
+    "width": 40,
+    "height": 50,
+    "center": [
+     1069.0,
+     0.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Blade Camera R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fiducial Dot R",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     1063.0,
+     60,
+     220
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fiducial Dot R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Cross Tube Front",
+    "length": 1094.0,
+    "width": 30,
+    "height": 60,
+    "center": [
+     500.0,
+     -225.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Cross Tube Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Cross Tube Back",
+    "length": 1094.0,
+    "width": 30,
+    "height": 60,
+    "center": [
+     500.0,
+     225.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Cross Tube Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drone Controller",
+    "length": 200,
+    "width": 105,
+    "height": 50,
+    "center": [
+     500.0,
+     27.5,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Controller + battery"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drone ID Tag",
+    "length": 16,
+    "width": 2,
+    "height": 60,
+    "center": [
+     -55.0,
+     -336.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Drone ID Tag (ArUco)"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Drone Frame",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Pin Bar L",
+     "Lane Pin L Front (seat + power contact)",
+     "Lane Pin L Back (seat + power contact)",
+     "Lift Pin L Front (seat + power contact)",
+     "Lift Pin L Back (seat + power contact)",
+     "Hook L Front",
+     "Hook Finger L Front",
+     "Hook L Back",
+     "Hook Finger L Back",
+     "Release Solenoid L Front",
+     "Release Solenoid L Back",
+     "Blade Camera L",
+     "Fiducial Dot L",
+     "Pin Bar R",
+     "Lane Pin R Front (seat + power contact)",
+     "Lane Pin R Back (seat + power contact)",
+     "Lift Pin R Front (seat + power contact)",
+     "Lift Pin R Back (seat + power contact)",
+     "Hook R Front",
+     "Hook Finger R Front",
+     "Hook R Back",
+     "Hook Finger R Back",
+     "Release Solenoid R Front",
+     "Release Solenoid R Back",
+     "Blade Camera R",
+     "Fiducial Dot R",
+     "Cross Tube Front",
+     "Cross Tube Back",
+     "Controller + battery",
+     "Drone ID Tag (ArUco)"
+    ],
+    "component": "Drone Frame"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Release Plungers",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Release Plunger L Front",
+     "Release Plunger L Back",
+     "Release Plunger R Front",
+     "Release Plunger R Back"
+    ],
+    "component": "Release Plungers"
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Drone Frame:1",
+    "grounded": true
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "slider",
+    "name": "Release Plungers",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Drone Frame",
+     "point": [
+      -55.0,
+      -300.0,
+      160
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ]
+    },
+    "b": {
+     "occurrence": "Release Plungers",
+     "point": [
+      -55.0,
+      -300.0,
+      160
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ]
+    },
+    "limits": [
+     [
+      -10.0,
+      20.0
+     ]
+    ]
+   }
+  }
+ ]
+}

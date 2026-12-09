@@ -1,0 +1,116 @@
+# ================================================================== OPTIONAL ITEMS (as v17, same places)
+# ---- service switch hardware on C1: pivot plates + actuators
+for s, x in zip("LR", TX):
+    xo = x - 40 if s == "L" else x + 40
+    boxr(f"Switch Hub Plate {s}", xo - 4, xo + 4, Y_D + R - 35, Y_D + R + 120, Z_STUB - 35, Z_STUB + 35, "frame")
+    cyl(f"Switch Arm Pivot {s}", [xo - 10 if s == "R" else xo + 6, Y_D + R, Z_STUB], "X", 16, 4 + 10, "arm")
+    rod(f"Switch Actuator In {s}", [xo, Y_D + 200, Z_STUB + 220], [xo, Y_D + R + 20, Z_STUB + 60], 22, "motor")
+    rod(f"Switch Actuator Out {s}", [xo, Y_D + 200, Z_STUB - 220], [xo, Y_D + R + 20, Z_STUB - 60], 22, "motor")
+    rod(f"Switch Actuator Straight {s}", [xo, Y_D - 160, Z_STUB + 260], [xo, Y_D - 30, Z_STUB + R + 20], 22, "motor")
+
+# ---- low service bay: support tabs under the parked drone
+Z_DB = Z_STUB + DZ0
+for s_, x in (("L", 10.0), ("R", MX - 10.0)):
+    for f_, y in (("Front", Y_END - 90), ("Back", Y_END + 90)):
+        boxr(f"Bay Support Post {s_} {f_}", x - 15, x + 15, y - 15, y + 15, 40, Z_DB - 30, "frame")
+        boxr(f"Bay Support Tab {s_} {f_} (retracted)", x - 15, x + 15, y - 12, y + 12, Z_DB - 30, Z_DB - 18, "station")
+    boxr(f"Bay Support Floor Beam {s_}", x - 20, x + 20, Y_END - 110, Y_END + 110, 0, 40, "frame")
+
+# ---- black box over the bay: thin panels, open at the front of the floor (rig entry slot)
+EX0, EX1, EY0, EY1 = X_PL + 20, X_PR - 20, Y_END - 128.0, Y_BK - 1
+boxr("Rig Station Panel Top", EX0, EX1, EY0, EY1, Z_BOX1 - 3, Z_BOX1, "blackbox")
+boxr("Rig Station Panel Floor (open at the front: rig entry slot)", EX0, EX1, Y_END + 128.0, EY1, Z_BOX0, Z_BOX0 + 3, "blackbox")
+boxr("Rig Station Panel Back", EX0, EX1, EY1 - 3, EY1, Z_BOX0 + 3, Z_BOX1 - 3, "blackbox")
+boxr("Rig Station Panel Front", EX0, EX1, EY0, EY0 + 3, Z_BOX0 + 3, Z_BOX1 - 3, "blackbox")
+boxr("Rig Station Panel L", EX0, EX0 + 3, EY0 + 3, EY1 - 3, Z_BOX0 + 3, Z_BOX1 - 3, "blackbox")
+boxr("Rig Station Panel R", EX1 - 3, EX1, EY0 + 3, EY1 - 3, Z_BOX0 + 3, Z_BOX1 - 3, "blackbox")
+# rig service station (v16, unchanged)
+Z_RIG = Z_BOX0 + 120.0
+Y_FX = Y_BK - 130.0
+RZ55 = 130.0 * math.cos(math.radians(55)) - 6.0
+for tag, zr in (("Station Fixture", Z_RIG), ("Ready Rack 1", Z_BOX0 + 460.0), ("Ready Rack 2", Z_BOX0 + 780.0)):
+    for s_, x0, x1 in (("L", 190.0, 204.0), ("R", 1028.0, 1042.0)):
+        boxr(f"{tag} Rail {s_}", x0, x1, Y_FX - 118, EY1 - 3, zr + RZ55 - 12, zr + RZ55, "station")
+        if tag == "Station Fixture":
+            for y in (Y_FX - 60, Y_FX + 60):
+                boxr(f"Station Fixture Post {s_} {round(y - Y_FX):+d}", x0 + 2, x1 - 2, y - 6, y + 6, Z_BOX0 + 3, zr + RZ55 - 12, "frame")
+        else:
+            boxr(f"{tag} Wall Bracket {s_}", x0 - 6, x1 + 6, EY1 - 23, EY1 - 3, zr + RZ55 - 40, zr + RZ55, "frame")
+cyl("Service Roller (brush / wiper / PEI test bands; lowered)", [210.0, Y_FX, Z_RIG - 10], "X", 120, 810.0, "silicone")
+for s_, x in (("L", 205.0), ("R", 1022.0)):
+    boxr(f"Service Roller Lift {s_}", x - 3 if s_ == "L" else x - 2, x + 2 if s_ == "L" else x + 3, Y_FX - 8, Y_FX + 8, Z_BOX0 + 3, Z_RIG - 10, "motor")
+boxr("Purge Chute (to the remnant bin)", 215.0, 820.0, Y_FX - 50, Y_FX + 50, Z_BOX0 + 5, Z_BOX0 + 45, "stationbox")
+boxr("Remnant Bin (purge + cut-offs)", 830.0, 1015.0, Y_FX - 50, Y_FX + 50, Z_BOX0 + 5, Z_BOX0 + 45, "stationbox")
+boxr("Refill Comb (8 level-wind guides + spool drive rollers)", 1057.0, 1240.0, Y_FX - 40, Y_FX - 25, Z_RIG - 10, Z_RIG + 5, "arm")
+boxr("Refill Comb Post", 1140.0, 1152.0, Y_FX - 38, Y_FX - 27, Z_BOX0 + 3, Z_RIG - 10, "frame")
+for k in range(8):
+    yk = Y_FX - 140 + 26 * k
+    box(f"Filament Encoder {k + 1}", [MX + 32, yk, Z_RIG - 48], [24, 22, 24], "motor")
+    box(f"Filament Cutter {k + 1} (servo blade)", [MX + 32, yk, Z_RIG - 78], [24, 22, 20], "station")
+box("Check Camera (looks across the test band)", [MX + 42, Y_FX + 100, Z_BOX0 + 40], [24, 40, 40], "motor")
+for k in range(8):
+    yc = Y_FX - 215.0 if k < 4 else Y_FX + 0.0
+    zc = Z_BOX0 + 130.0 + 240.0 * (k % 4)
+    cyl(f"Master Spool {k + 1} (1 kg, on driven rollers)", [MX + 60, yc, zc], "X", 200, 70, "spool")
+    boxr(f"Master Spool Roller Cradle {k + 1}", MX + 60, MX + 150, yc - 70, yc + 70, zc - 112, zc - 101, "frame")
+for yc in (Y_FX - 215.0, Y_FX + 0.0):
+    boxr(f"Master Spool Rack Post {round(yc - Y_FX):+d}", MX + 150, MX + 172, yc - 10, yc + 10, Z_BOX0 + 3, Z_BOX0 + 960, "frame")
+boxr("Rig Station Panel Floor Right Strip (under the master spools)", MX + 50, EX1, EY0, Y_END + 128.0, Z_BOX0, Z_BOX0 + 3, "blackbox")
+
+# ---- fix-it drone attic: dead-end storage track at the overhead height, in front of the rotating corner
+for s, x in zip("LR", TX):
+    cyl(f"EMT Fix-it Storage Track {s}", [x, Y_UST1 + 1, ZT], [0, -1, 0], TD, Y_UST1 - Y_UEND + 1, "emt")
+    cyl(f"Fix-it Track End Stop {s}", [x, Y_UEND, ZT], [0, -1, 0], 34, 30, "station")
+for y in (Y_FR, Y_AF):
+    saddle(f"Fix-it Track {round(y)}", y, ZT, XO_H); hanger(f"Fix-it Track {round(y)}", y, ZT + 8, XO_H)
+
+# ---- rotating top corner: swing arms + hubs (turn with the corner), pivot shafts, bearings hung from the top beam
+for s, x in zip("LR", TX):
+    xo = x - 30 if s == "L" else x + 30
+    for tag, p in (("Low", (Y_FB, Z_P + R)), ("High", (Y_FB + R + RISE_L, ZT))):
+        rod(f"Corner Swing Arm {tag} {s}", [xo, PIVOT[0], PIVOT[1]], [xo, p[0], p[1]], 14, "corner")
+        boxr(f"Corner Swing Arm Clamp {tag} {s}", (xo - 5) if s == "L" else (x + 8), (x - 8) if s == "L" else (xo + 5), p[0] - 6, p[0] + 6, p[1] - 6, p[1] + 6, "corner")
+    cyl(f"Corner Hub {s}", [xo - 8, PIVOT[0], PIVOT[1]], "X", 36, 16, "corner")
+    x0, x1 = (X_PL, x - 34) if s == "L" else (x + 34, X_PR)
+    cyl(f"Corner Pivot Shaft {s}", [x0, PIVOT[0], PIVOT[1]], "X", 20, x1 - x0, "arm")
+    xp = X_PL if s == "L" else X_PR
+    boxr(f"Corner Pivot Bearing {s}", xp - 20, xp + 20, PIVOT[0] - 25, PIVOT[0] + 25, PIVOT[1] - 25, PIVOT[1] + 25, "frame")
+    boxr(f"Corner Bearing Hanger {s}", xp - 20, xp + 20, PIVOT[0] - 20, PIVOT[0] + 20, PIVOT[1] + 25, H - 40, "frame")
+box("Corner Rotary Actuator (90 deg CW / CCW)", [X_PR + 45, PIVOT[0], PIVOT[1]], [50, 70, 70], "motor")
+
+# ---- back shelf store above the black box + telescoping transfer rails (as v17)
+ST_YM = (ST_Y0 + ST_Y1) / 2
+ST_YF, ST_YB = ST_Y0 + 30.0, ST_Y1 - 30.0
+for k in range(N_STORE):
+    z = Z_ST0 + k * SPITCH + 12
+    boxr(f"Stored Shelf {k + 1}", SHX0, SHX1, ST_Y0, ST_Y1, z - 12, z, "shelf")
+    for s_, x in (("L", SHX0 - 20), ("R", SHX1 + 20)):
+        a_, b_ = (x - 6, x + 20) if s_ == "L" else (x - 20, x + 6)
+        boxr(f"Stored Shelf {k + 1} Half Nut Front {s_}", a_, b_, ST_YF - 20, ST_YF + 20, z - 30, z, "brass")
+        boxr(f"Stored Shelf {k + 1} Half Nut Back {s_}", a_, b_, ST_YB - 20, ST_YB + 20, z - 30, z - 16, "brass")
+Z_STTOP = Z_ST0 + N_STORE * SPITCH + 20
+Z_SF = Z_BOX1
+for s_, x in (("L", SHX0 - 20), ("R", SHX1 + 20)):
+    for f_, y, z0 in (("Front", ST_YF, Z_ST0 - 1), ("Back", ST_YB, Z_SF + 40)):
+        cyl(f"Store Lead Screw {f_} {s_} (T8x2)", [x, y, z0], "Z", 8, Z_STTOP - z0, "shelfhw")
+        box(f"Store Screw Motor {f_} {s_}", [x, y, Z_STTOP + 20], [42, 42, 40], "motor")
+        xp = X_PL if s_ == "L" else X_PR
+        boxr(f"Store Top Bracket {f_} {s_}", min(x, xp) - 8, max(x, xp) + 8, y - 8, y + 8, Z_STTOP + 40, Z_STTOP + 56, "shelfhw")
+for x, s_ in ((X_PL, "L"), (X_PR, "R")):
+    boxr(f"Store Floor Side Beam {s_}", x - 20, x + 20, Y_D - 20, Y_BK + 20, Z_SF, Z_SF + 40, "frame")
+    boxr(f"Store Top Side Beam {s_}", x - 20, x + 20, Y_D - 20, Y_BK + 20, Z_STTOP + 56, Z_STTOP + 96, "frame")
+boxr("Store Floor Cross Beam", X_PL - 20, X_PR + 20, ST_YM - 20, ST_YM + 20, Z_SF, Z_SF + 40, "frame")
+for s_, x in (("L", SHX0 - 45), ("R", SHX1 + 45)):
+    for k, (dx, dz) in enumerate(((0, 0), (3, -6), (6, -12))):
+        boxr(f"Telescoping Rail {s_} Stage {k + 1} (stowed)", x - 10 + dx, x + 10 - dx, ST_Y0 + 5 * k, ST_Y1 - 5 * k,
+             Z_ST0 - 12 + dz, (Z_ST0 - 6 + dz) if k else Z_ST0, "shelfhw" if k == 0 else "arm")
+    box(f"Telescoping Rail Drive {s_}", [x, ST_Y1 - 30, Z_ST0 - 46], [40, 40, 30], "motor")
+    xp = X_PL if s_ == "L" else X_PR
+    for y in (ST_Y0 + 40, ST_Y1 - 80):
+        boxr(f"Telescoping Rail Hanger {round(y)} {s_}", min(x, xp) - 5, max(x, xp) + 5, y - 5, y + 5, Z_SF + 40, Z_ST0 - 24, "shelfhw")
+for s_, x in (("L", SHX0 - 45), ("R", SHX1 + 45)):
+    boxr(f"Transfer Rail Print Area (flip-down) {s_}", x - 10, x + 10, SH_Y0, SH_Y1, Z_ST0 - 12, Z_ST0, "shelfhw")
+    xp = X_PL if s_ == "L" else X_PR
+    for y in (SH_Y0 + 20, SH_Y1 - 20):
+        boxr(f"Transfer Rail Bracket {round(y)} {s_}", min(x, xp) - 5, max(x, xp) + 5, y - 5, y + 5, Z_ST0 - 24, Z_ST0 - 12, "shelfhw")
+    boxr(f"Transfer Rail Side Beam {s_}", xp - 10, xp + 10, Y_FR - 20, Y_PS + 60, Z_ST0 - 44, Z_ST0 - 24, "frame")

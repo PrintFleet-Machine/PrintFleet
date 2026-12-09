@@ -1,0 +1,382 @@
+"""Smooth timetable animation for the v9 front-attic + columns layout (2026-12-06), same concept as v7's gen_flow_train.py:
+- One speed profile for the whole loop: print speed on the fixed print run, quicker in the bends and on the
+  overhead / down column, slower on the queue columns; lap = N print slots, so drones never stop or bunch up.
+- Drone k runs the profile TAU*k frames behind drone 0; clearances are checked by math for every frame.
+- Service swap on the down column: B (parked in the service stub) backs out through arm OUT into A's slot,
+  A (held just above the switch) goes down arm IN into the stub, A's follower takes a small scheduled delay.
+- The shelf lowers under the print run (exaggerated); the newest layers are revealed at the print plane.
+Run: python gen_flow_v12.py <out dir>  -> drones_v10.json, drones_insert.json, drones_grips.json,
+                                         flow_setup.json, flow_study.json, flow_meta.json
+"""
+import json, math, sys, bisect, os
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from v12_geo import *
+
+OUT = (sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("-") and "=" not in sys.argv[1] else HERE).rstrip("/\\")
+ARGS = dict(a.split("=") for a in sys.argv[1:] if "=" in a)
+def P_(k, d): return float(ARGS.get(k, d))
+
+TAU = 40                                    # frames between print slots
+V_P = 16 * IN / TAU                         # print speed: 16" between printing drones
+M = 4                                       # slots per GIF run
+T_RUN = M * TAU
+T = T_RUN
+
+# ---------------- speed profile (mm per frame)
+VC, CZ = P_("VC", 24), P_("CZ", 160)        # bends (and the short rises between them)
+VF = P_("VF", 24)                           # overhead return + down column
+W = P_("W", 60)                             # smoothing window, mm
+DX = 2.0
+NS = int(round(LEN / DX))
+XS = [i * DX for i in range(NS)]
+PT = [LOOP.tube(x) for x in XS]
+corner = [False] * NS
+for i in range(1, NS - 1):
+    a = math.atan2(PT[i][1] - PT[i - 1][1], PT[i][0] - PT[i - 1][0])
+    b = math.atan2(PT[i + 1][1] - PT[i][1], PT[i + 1][0] - PT[i][0])
+    if abs((b - a + math.pi) % (2 * math.pi) - math.pi) > 1e-3: corner[i] = True
+near = [False] * NS
+for i in range(NS):
+    if corner[i]:
+        for j in range(max(0, i - int(CZ / DX)), min(NS, i + int(CZ / DX))): near[j] = True
+S_SUH = S_of("Step Up High")                 # top of C4: speed up before turning onto the print run
+for i, x in enumerate(XS):
+    if S_SUH - P_("CZU", 350) <= x < S_SUH: near[i] = True
+S_DOWN_END = S_of("Down Column Foot")
+fast = [S_of("Front Bend Rise") <= x < S_DOWN_END for x in XS]
+base = []
+for i, x in enumerate(XS):
+    if x >= S_RACK0: base.append(V_P)
+    elif near[i]: base.append(VC)
+    elif fast[i]: base.append(VF)
+    else: base.append(None)                 # queue columns: solved speed
+
+
+def solve(N):
+    VS = 8.0
+    for it in range(100):
+        v = [b if b is not None else VS for b in base]
+        h = int(W / DX / 2)
+        ext = v[-h:] + v + v[:h]; pre = [0.0]
+        for q in ext: pre.append(pre[-1] + q)
+        v = [V_P if XS[i] >= S_RACK0 else (pre[i + 2 * h + 1] - pre[i]) / (2 * h + 1) for i in range(NS)]
+        LAP = sum(DX / q for q in v)
+        if abs(LAP - N * TAU) < 1e-4: break
+        VS *= 1 + (LAP - N * TAU) / (N * TAU) * 2
+    return v, VS, LAP
+
+
+N = int(P_("N", 0))
+if not N:                                    # most drones whose queue-column speed still leaves a body + 1/2" between them
+    for n in range(40, 10, -1):
+        v, VS, _ = solve(n)
+        if VS * TAU >= BOX_Z + P_("ROWGAP", 8): N = n; break
+VPRO, VS, LAP = solve(N)
+FT = [0.0]
+for i in range(NS): FT.append(FT[-1] + DX / VPRO[i])
+LAP = FT[-1]
+def sof(t):
+    t %= LAP
+    i = min(max(bisect.bisect_right(FT, t) - 1, 0), NS - 1)
+    return (i + (t - FT[i]) / (FT[i + 1] - FT[i])) * DX
+def tof(x):
+    x %= LEN; i = min(int(x / DX), NS - 1)
+    return FT[i] + (x - i * DX) / VPRO[i]
+def vof(x): return VPRO[min(int((x % LEN) / DX), NS - 1)]
+print(f"slots N={N}; columns {VS:.2f} mm/f ({VS * TAU / IN:.1f}\" apart), print {V_P:.2f}, bends {VC}, overhead/down {VF}, lap {LAP:.0f} f")
+
+# ---------------- slots
+T_SLOT0 = (tof(S_RET) - P_("TR", 58.4)) % LAP
+def tau(k, t): return T_SLOT0 + t - k * TAU
+
+# ---------------- service swap plan (times in frames)
+T_R_WANT = P_("TR", 62)
+k_A = min(range(N), key=lambda k: abs(((tof(S_RET) - tau(k, 0)) % LAP) - T_R_WANT))
+T_R = (tof(S_RET) - tau(k_A, 0)) % LAP
+k_A2 = (k_A + 1) % N
+H_A = S_SW - P_("HOLD", 300)               # A waits here, above the switch
+ACC = P_("ACC", 3.0)
+V_GO = P_("VGO", 20)
+V_BK = vof(S_RET)
+FL2 = 6
+CLR_RET = P_("CLRR", 120)
+CLR_B = P_("CLRB", 60)
+
+
+class Mover: pass
+def stop_dist(v, a): return v * v / (2 * a)
+
+tA_brk_s = H_A - stop_dist(vof(H_A), ACC)
+tA_brk = T_R - (tof(S_RET) - tof(tA_brk_s))
+vA = vof(tA_brk_s)
+tA_stop = tA_brk + vA / ACC
+LB = BACK.L
+V_BF = max(V_BK, P_("VBF", 12))
+_ta1 = V_BF / ACC; _d1 = 0.5 * ACC * _ta1 ** 2
+_td = (V_BF - V_BK) / ACC; _d3 = (V_BF ** 2 - V_BK ** 2) / (2 * ACC)
+_tc = (LB - _d1 - _d3) / V_BF
+assert _tc >= 0, "stub too short for VBF"
+tB0 = T_R - (_ta1 + _tc + _td)
+def B_p(t):
+    if t <= tB0: return 0.0
+    dt = t - tB0
+    if dt < _ta1: return 0.5 * ACC * dt * dt
+    if dt < _ta1 + _tc: return _d1 + V_BF * (dt - _ta1)
+    u = dt - _ta1 - _tc
+    if u < _td: return _d1 + V_BF * _tc + V_BF * u - 0.5 * ACC * u * u
+    return LB + V_BK * (u - _td)
+def B_t(p):
+    lo, hi = tB0, T_R + 1
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        if B_p(mid) >= p: hi = mid
+        else: lo = mid
+    return hi
+t_L = T_R - TAU + (tof(S_RET + CLR_RET) - tof(S_RET))
+t_NS = max(t_L, 0.0)                         # straight -> arm OUT
+t_gate = B_t(B_GATE)
+t_SF = T_R + (tof(S_RET + CLR_B) - tof(S_RET))   # arm OUT -> arm IN
+tA_go = P_("TGO", t_SF + FL2 - 8)
+A_total = (S_SW - H_A) + FWD.L
+ta_go = V_GO / ACC; da_go = 0.5 * ACC * ta_go * ta_go
+tc_go = (A_total - 2 * da_go) / V_GO
+tA_end = tA_go + 2 * ta_go + tc_go
+def A_dist(t):
+    if t <= tA_go: return 0.0
+    dt = t - tA_go
+    if dt < ta_go: return 0.5 * ACC * dt * dt
+    if dt < ta_go + tc_go: return da_go + V_GO * (dt - ta_go)
+    u = min(dt - ta_go - tc_go, ta_go)
+    return da_go + V_GO * tc_go + V_GO * u - 0.5 * ACC * u * u
+def A_state(t):
+    if t < tA_brk: return ("loop", sof(tau(k_A, t)))
+    if t < tA_stop:
+        dt = t - tA_brk; return ("loop", tA_brk_s + vA * dt - 0.5 * ACC * dt * dt)
+    d = A_dist(t)
+    if H_A + d < S_SW: return ("loop", H_A + d)
+    return ("fwd", min(FWD.L, H_A + d - S_SW))
+def A_time_at_fwd(p):
+    lo, hi = tA_go, tA_end
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        st = A_state(mid)
+        if st[0] == "fwd" and st[1] >= p: hi = mid
+        else: lo = mid
+    return hi
+t_SW_A = A_time_at_fwd(1e-6)
+t_FN = A_time_at_fwd(FA_CLEAR)               # arm IN -> straight
+t_N = t_FN + FL2
+CLR2 = P_("CLR2", 40)
+tA2_nom = T_R + TAU - (tof(S_RET) - tof(S_SW - CLR2))
+t_A_drop = A_time_at_fwd(P_("PDROP", FWD.L - 60))
+tA2_hold = T_R + TAU - (tof(S_RET) - tof(H_A))
+D2 = max(0.0, t_N - tA2_nom, t_A_drop - tA2_hold) + P_("D2X", 1)
+R2 = P_("R2", 1.0); C2 = P_("C2", 0.3)
+a1 = tA2_nom - D2 / R2 * 1.5 - P_("A2E", 15); a2 = a1 + D2 / R2 * 1.5
+b1 = max(a2, t_A_drop) + P_("B1", 0); b2 = b1 + D2 / C2 * 1.5
+def ss(u): u = max(0.0, min(1.0, u)); return u * u * (3 - 2 * u)
+def delay(t): return D2 * (ss((t - a1) / (a2 - a1)) - ss((t - b1) / (b2 - b1)))
+def delay_slot(k, t):                        # periodic: cycle c works on slot k_A2 + M*c
+    d = 0.0
+    for c in (-2, -1, 0, 1, 2):
+        if (k - k_A2 - M * c) % N == 0: d += delay(t - T_RUN * c)
+    return d
+print(f"slot A {k_A}: T_R {T_R:.1f}; A brakes {tA_brk:.1f} stops {tA_stop:.1f} goes {tA_go:.1f} at switch {t_SW_A:.1f} parked {tA_end:.1f}")
+print(f"B starts {tB0:.1f} gate {t_gate:.1f}; straight->OUT {t_NS:.1f}, OUT->IN {t_SF:.1f}, IN->straight {t_FN:.1f}; A2 delay {D2:.1f} ({a1:.0f}-{a2:.0f}, back {b1:.0f}-{b2:.0f})")
+
+
+# ---------------- positions
+def state(occ, t):
+    """occ 0..N-1 = slot k, N = B. Returns (y, z, grip, label, s-or-None)."""
+    if occ == N:
+        if t < T_R:
+            y, z, f = BACK.at(B_p(t)); return y, z, f, "back", None
+        x = sof(tau(k_A, t)); y, z, f = lat(x); return y, z, lgrip(x), "loop", x
+    k = occ
+    if k == k_A:
+        st = A_state(t)
+        if st[0] == "loop":
+            x = st[1]; y, z, f = lat(x); return y, z, lgrip(x), "loop", x
+        y, z, f = FWD.at(st[1]); return y, z, f, "fwd", None
+    x = sof(tau(k, t) - delay_slot(k, t)); y, z, f = lat(x); return y, z, lgrip(x), "loop", x
+
+def arms(t):
+    """(straight, out, in) engagement 0..1."""
+    def sw(t0): return max(0.0, min(1.0, (t - t0) / FL2))
+    if t < t_NS: return 1.0, 0.0, 0.0
+    if t < t_SF: u = sw(t_NS); return 1 - u, u, 0.0
+    if t < t_FN: u = sw(t_SF); return 0.0, 1 - u, u
+    u = sw(t_FN); return u, 0.0, 1 - u
+
+# ---------------- checks by math
+NO = N + 1
+errs = []
+assert tB0 >= 0 and tA_end <= T_RUN - 1, ("swap outside the window", tB0, tA_end)
+assert t_gate >= t_NS + FL2, ("B at the gate before arm OUT is in", t_gate, t_NS + FL2)
+assert t_SW_A >= t_SF + FL2, ("A at the switch before arm IN is in", t_SW_A, t_SF + FL2)
+worst = 1e9; wh = None
+rack_ok = True
+for f4 in range(T_RUN * 4):
+    t = f4 / 4
+    S = [state(o, t) for o in range(NO)]
+    for i in range(NO):
+        for j in range(i + 1, NO):
+            m = max(abs(S[i][0] - S[j][0]) - BOX_Y, abs(S[i][1] - S[j][1]) - BOX_Z)
+            if m < worst: worst = m; wh = (t, i, j, S[i][3], S[j][3], [round(S[i][0]), round(S[i][1])], [round(S[j][0]), round(S[j][1])])
+    st_, ou, in_ = arms(t)
+    for o in range(NO):
+        x = S[o][4]
+        if x is None: continue
+        on_sw = S_SW - 1 < x % LEN < S_RET + (CLR_RET if t_NS <= t < t_NS + FL2 or t_FN <= t < t_N else 0)
+        if on_sw and st_ != 1.0 and o not in (k_A, N):
+            errs.append(("switch zone while switched", t, o, round(x)))
+    for k in range(N):
+        if k == k_A: continue
+        x = sof(tau(k, t) - delay_slot(k, t)) % LEN
+        if x > S_RACK0 - 1 and abs(delay_slot(k, t)) > 1e-6: rack_ok = False
+print("worst body clearance beyond the 1/2in box", round(worst, 1), "mm at", wh)
+print("switch rule breaks", len(errs), errs[:3], "; print run untouched", rack_ok)
+if "--check" in sys.argv: sys.exit(0)
+assert worst >= 0 and not errs and rack_ok
+
+mx_v = 0
+for o in range(NO):
+    P = [state(o, f)[:2] for f in range(T_RUN + 2)]
+    mx_v = max(mx_v, max(math.dist(P[f + 1], P[f]) for f in range(T_RUN + 1)))
+print("top speed", round(mx_v, 1), "mm/frame (", round(mx_v / V_P, 2), "x print )")
+
+# ---------------- histories, closure
+hist = [[state(o, f) for f in range(T_RUN)] for o in range(NO)]
+P0 = [h[0][:2] for h in hist]
+P1 = [state(o, T_RUN)[:2] for o in range(NO)]
+cl = max(min(math.dist(p, q) for q in P0) for p in P1)
+print("loop closure: worst mismatch", round(cl, 1), "mm")
+assert cl < 3
+for f in range(T_RUN):
+    for i in range(NO):
+        for j in range(i + 1, NO):
+            a, b = hist[i][f], hist[j][f]
+            assert not (abs(a[0] - b[0]) < 2 * DH and abs(a[1] - b[1]) < 270.0), ("CLASH", f, i, j)
+arm_hist = [arms(f) for f in range(T_RUN)]
+
+# ---------------- rig swap on drone A once it is parked (offsets from the park origin, mm: (dy, dz))
+T0S = math.ceil(tA_end) + 1
+assert T0S + 53 <= T_RUN - 2, ("rig swap does not fit before the loop closes", T0S)
+def seg(t, pts):
+    """smoothstep through [(frame, (dy, dz)), ...]; frames relative to T0S"""
+    t -= T0S
+    if t <= pts[0][0]: return pts[0][1]
+    for (f0, a), (f1, b) in zip(pts, pts[1:]):
+        if t <= f1:
+            u = ss((t - f0) / (f1 - f0)); return (a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u)
+    return pts[-1][1]
+CA = [(0, (0, CAR_HOVER)), (2, (0, CAR_HOVER)), (6, (0, 0)), (9, (0, 0)), (27, (0, CAR_HIGH)),
+      (40, (0, CAR_HIGH)), (53, (CAR_BEHIND, CAR_HIGH))]
+CB = [(0, (CAR_BEHIND, CAR_HIGH)), (2, (CAR_BEHIND, CAR_HIGH)), (20, (CAR_BEHIND, CAR_HOVER)), (27, (CAR_BEHIND, CAR_HOVER)),
+      (40, (0, CAR_HOVER)), (44, (0, 0)), (47, (0, 0)), (51, (0, CAR_HOVER))]
+def rigA(t): return seg(t, CA) if t >= T0S + 9 else (0.0, 0.0)        # A's old rig rides carrier A after the grab
+def spare(t): return seg(t, CB) if t < T0S + 44 else (0.0, 0.0)        # fresh rig rides carrier B until it is locked
+print(f"rig swap on parked drone A: frames {T0S}-{T0S + 53} (drone parked {tA_end:.1f} .. {T_RUN + tB0:.1f})")
+
+# ---------------- drones at frame 0 -> model inserts (occurrence k+1 = slot k, occurrence N+1 = B)
+DR = [(f"Drone {o + 1}", round(hist[o][0][0], 2), round(hist[o][0][1], 2), round(math.degrees(hist[o][0][2]) % 360, 2))
+      for o in range(NO)]
+json.dump(DR, open(f"{OUT}/drones_v10.json", "w"))
+DRONE = f"{OUT}/EMT Drone v10.sc"
+S_ = [{"command": "component.insert_design", "params": {"path": DRONE, "name": "Drone 1",
+       "translate": [0, y, z], "structure": True, "flexible": True, "reuse": True}} for nm, y, z, g in DR]
+json.dump({"commands": S_}, open(f"{OUT}/drones_insert.json", "w"))
+OCC = "Drone 1"
+def jn(k, j): return j if k == 1 else f"{OCC}:{k}: {j}"
+G = []
+for k, (nm, y, z, g) in enumerate(DR, start=1):
+    for s in "LR":
+        G.append({"command": "joint.drive", "params": {"joint": jn(k, f"Grip Turn {s}"), "value": float(g), "quiet": True}})
+json.dump({"commands": G}, open(f"{OUT}/drones_grips.json", "w"))
+
+# ---------------- motion study
+setup = []
+for k in range(1, NO + 1):
+    setup.append({"command": "occurrence.ground", "params": {"occurrence": f"{OCC}:{k}", "grounded": False}})
+    fr = {"origin": [500, DR[k - 1][1], DR[k - 1][2]], "z": [1, 0, 0], "x": [0, 1, 0]}
+    setup.append({"command": "joint.create", "params": {
+        "type": "planar", "name": f"Travel {k}", "flip": True, "limits": [[-6000, 6000], [-3000, 3000], [0, 0]],
+        "quiet": True, "a": {"occurrence": 0, "frame": fr}, "b": {"occurrence": f"{OCC}:{k}", "frame": fr}}})
+PIV = (Y_D + R, Z_STUB)
+PARTS = {"Switch Straight": [500, Y_D, Z_STUB + R], "Switch Arm In": [500, PIV[0], PIV[1]],
+         "Switch Arm Out": [500, PIV[0], PIV[1]], "Print Shelf": [500, 0, 0]}
+for nm, o in PARTS.items():
+    setup.append({"command": "occurrence.ground", "params": {"occurrence": f"{nm}:1", "grounded": False}})
+    fr = {"origin": o, "z": [1, 0, 0], "x": [0, 1, 0]}
+    setup.append({"command": "joint.create", "params": {
+        "type": "planar", "name": f"Move {nm}", "flip": True, "limits": [[-6000, 6000], [-4000, 4000], [-360, 360]],
+        "quiet": True, "a": {"occurrence": 0, "frame": fr}, "b": {"occurrence": f"{nm}:1", "frame": fr}}})
+SWAP_OCC = {"Rig Carrier:1": (0.0, CAR_HOVER), "Rig Carrier:2": (CAR_BEHIND, CAR_HIGH), "Spare Rig:1": (CAR_BEHIND, CAR_HIGH)}
+YP, ZP = DR[N][1], DR[N][2]
+for nm, (dy, dz) in SWAP_OCC.items():
+    setup.append({"command": "occurrence.ground", "params": {"occurrence": nm, "grounded": False}})
+    fr = {"origin": [500, round(YP + dy, 2), round(ZP + dz, 2)], "z": [1, 0, 0], "x": [0, 1, 0]}
+    setup.append({"command": "joint.create", "params": {
+        "type": "planar", "name": f"Move {nm.replace(':', ' ')}", "flip": True, "limits": [[-3000, 3000], [-3000, 3000], [0, 0]],
+        "quiet": True, "a": {"occurrence": 0, "frame": fr}, "b": {"occurrence": nm, "frame": fr}}})
+json.dump({"commands": setup}, open(f"{OUT}/flow_setup.json", "w"), indent=1)
+SWAP_INS = [{"command": "component.insert_design", "params": {"path": f"{OUT}/{p}", "name": n, "translate": [0, round(YP + dy, 2), round(ZP + dz, 2)],
+             "structure": True, "flexible": True, "reuse": True}}
+            for (n, p), (dy, dz) in zip((("Rig Carrier", "V10 Rig Carrier.sc"), ("Rig Carrier", "V10 Rig Carrier.sc"), ("Spare Rig", "V10 Print Rig.sc")),
+                                        SWAP_OCC.values())]
+json.dump({"commands": SWAP_INS}, open(f"{OUT}/swap_insert.json", "w"), indent=1)
+
+def unwrap(seq):
+    out, prev = [], None
+    for gg in seq:
+        gg = math.degrees(gg)
+        if prev is not None:
+            while gg - prev > 180: gg -= 360
+            while gg - prev < -180: gg += 360
+        out.append(gg); prev = gg
+    return out
+SPIN_PER_F = 360 * 6 / 120
+HEAD_P = TAU / 1.6
+keys = []
+for k in range(1, NO + 1):
+    hh = hist[k - 1]
+    keys.append({"joint": f"Travel {k}", "index": 0, "points": [[f, round(hh[f][0] - DR[k - 1][1], 2)] for f in range(T)]})
+    keys.append({"joint": f"Travel {k}", "index": 1, "points": [[f, round(hh[f][1] - DR[k - 1][2], 2)] for f in range(T)]})
+    gr = unwrap([q[2] for q in hh])
+    g0 = DR[k - 1][3]
+    while gr[0] - g0 > 180: gr = [q - 360 for q in gr]
+    while gr[0] - g0 < -180: gr = [q + 360 for q in gr]
+    for s_ in "LR":
+        keys.append({"joint": jn(k, f"Grip Turn {s_}"), "points": [[f, round(gr[f], 2)] for f in range(T)]})
+    keys.append({"joint": jn(k, "Drum Spin"), "points": [[0, 0.0], [T - 1, round(SPIN_PER_F * (T - 1), 2)]]})
+    # heads print onto the drum while travelling; they hold still on the print run (only the drum rolls)
+    hx = []
+    for f in range(T):
+        x = hh[f][4]
+        on_run = x is not None and (x % LEN) >= S_RACK0 - 40
+        hx.append([f, 0.0 if on_run else round(260 * math.sin(2 * math.pi * (f / HEAD_P + k / 7)), 2)])
+    keys.append({"joint": jn(k, "Build Head X"), "points": hx})
+    keys.append({"joint": jn(k, "Support Head X"), "points": [[f, -v_] for f, v_ in hx]})
+PARK = {"Switch Straight": P_("PST", 35.0), "Switch Arm In": P_("PIN", -70.0), "Switch Arm Out": P_("POUT", 70.0)}
+for j, nm in enumerate(("Switch Straight", "Switch Arm Out", "Switch Arm In")):
+    keys.append({"joint": f"Move {nm}", "index": 2,
+                 "points": [[f, round(PARK[nm] * (1 - arm_hist[f][j]), 2)] for f in range(T)]})
+for nm, fn in (("Rig Carrier:1", lambda t: seg(t, CA)), ("Rig Carrier:2", lambda t: seg(t, CB)), ("Spare Rig:1", spare)):
+    d0 = SWAP_OCC[nm]
+    for ix in (0, 1):
+        keys.append({"joint": f"Move {nm.replace(':', ' ')}", "index": ix,
+                     "points": [[f, round(fn(f)[ix] - d0[ix], 2)] for f in range(T)]})
+for ix in (0, 1):
+    keys.append({"joint": jn(k_A + 1, "Rig Move"), "index": ix, "points": [[f, round(rigA(f)[ix], 2)] for f in range(T)]})
+DROP = P_("DROP", 120.0)
+keys.append({"joint": "Move Print Shelf", "index": 1, "points": [[0, 0.0], [T - 1, round(-DROP * (T - 1) / T, 2)]]})
+for t_ in keys:
+    p = t_["points"]
+    if len(p) > 2:
+        t_["points"] = [p[0]] + [p[q] for q in range(1, len(p) - 1)
+                                 if abs(p[q][1] - (p[q - 1][1] + p[q + 1][1]) / 2) > 0.005] + [p[-1]]
+json.dump({"commands": [{"command": "motion.study", "params": {"name": "V12 Flow", "steps": T - 1, "keys": keys}}]},
+          open(f"{OUT}/flow_study.json", "w"))
+json.dump({"T": T, "N": N, "TAU": TAU, "V_P": V_P, "LAP": LAP, "DROP": DROP, "k_A": k_A, "T0S": T0S, "park": [DR[N][1], DR[N][2]]}, open(f"{OUT}/flow_meta.json", "w"))
+print("ok keys", len(keys), "frames", T, "drones", NO)

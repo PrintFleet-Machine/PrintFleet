@@ -1,0 +1,171 @@
+{
+ "commands": [
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Swivel Tube L",
+    "diameter": 23.4,
+    "height": 180.0,
+    "base": [
+     -50.0,
+     -41.7,
+     -90.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Swivel Tube L (EMT)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Swivel Plate L",
+    "length": 14,
+    "width": 60,
+    "height": 180.0,
+    "center": [
+     -89.0,
+     -25,
+     0
+    ],
+    "operation": "new",
+    "body_name": "Swivel Plate L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Swivel Clamp L -1",
+    "length": 21,
+    "width": 30,
+    "height": 20,
+    "center": [
+     -71.5,
+     -41.7,
+     -80.0
+    ],
+    "operation": "new",
+    "body_name": "Swivel Clamp L -1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Swivel Clamp L 1",
+    "length": 21,
+    "width": 30,
+    "height": 20,
+    "center": [
+     -71.5,
+     -41.7,
+     80.0
+    ],
+    "operation": "new",
+    "body_name": "Swivel Clamp L 1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Swivel Hub L",
+    "diameter": 60,
+    "height": 14,
+    "base": [
+     -110,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Swivel Hub L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Swivel Tube R",
+    "diameter": 23.4,
+    "height": 180.0,
+    "base": [
+     1281.0,
+     -41.7,
+     -90.0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Swivel Tube R (EMT)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Swivel Plate R",
+    "length": 14.0,
+    "width": 60,
+    "height": 180.0,
+    "center": [
+     1320.0,
+     -25,
+     0
+    ],
+    "operation": "new",
+    "body_name": "Swivel Plate R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Swivel Clamp R -1",
+    "length": 21.0,
+    "width": 30,
+    "height": 20,
+    "center": [
+     1302.5,
+     -41.7,
+     -80.0
+    ],
+    "operation": "new",
+    "body_name": "Swivel Clamp R -1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Swivel Clamp R 1",
+    "length": 21.0,
+    "width": 30,
+    "height": 20,
+    "center": [
+     1302.5,
+     -41.7,
+     80.0
+    ],
+    "operation": "new",
+    "body_name": "Swivel Clamp R 1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Swivel Hub R",
+    "diameter": 60,
+    "height": 14.0,
+    "base": [
+     1327.0,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Swivel Hub R"
+   }
+  },
+  {
+   "command": "file.save_as",
+   "params": {
+    "path": "C:/Users/USER/Documents/SolidCraft Projects/3D Print Fleet/v7/full/Turntable EMT v7.sc",
+    "overwrite": true
+   }
+  }
+ ]
+}

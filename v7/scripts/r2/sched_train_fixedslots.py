@@ -1,0 +1,346 @@
+"""EMT v7 drone train, CENTRAL TIMETABLE (no drone reacts to another; nothing is simulated frame by frame).
+
+The scheduling computer works out every drone's whole motion in advance, with formulas:
+  1. speed map v(s) of the loop: VMAX, ACC, corner speeds (VARC 20, VARC_P 36 on the print corners and the jog).
+  2. need(p): the path distance a drone at p must keep to the one ahead so their real boxes stay MARGIN apart
+     (one table per print height, computed once, vectorised).
+  3. every leg is the fastest profile between two rests (or rest -> print start at print speed -> print -> rest),
+     integrated once from the speed map.
+  4. departure of a leg = the earliest time it stays behind every drone ahead:
+        tau = max_u [ T_ahead( x(u) + need(x(u)) ) - u ]        (one sweep: positions only ever increase)
+     print slots: slot_k = max(slot_{k-1} + 15, tau_k + runtime_k).
+  5. turntables: a drone parks on one only after the drone ahead is clear; a drone behind keeps clr back from
+     a turned turntable (same formula, the parked drone counts as standing at the turntable).
+Adding a drone = one more row of the same formulas. A last pass checks every pair of drones (the proof).
+
+Run: python sched_train.py <out dir> [N=8]   -> the same emt_*.json files as gen_tower7_train.py
+"""
+import math, sys, time
+import numpy as np
+
+t_run = time.time()
+WRITE = "--write" in sys.argv
+ARGS = [a for a in sys.argv if a != "--write"]
+_saved, sys.argv = sys.argv, ARGS[:3]          # the sim module reads out dir and N only
+import gen_tower7_train as G
+sys.argv = _saved
+from gen_tower7_train import (boxes, gap, scene, ease, MARGIN, VMAX, ACC, PRINT_FR, PASS, TRAIN_FR, V_PRINT,
+                              SW1, SW2, SWIV, BR, N, main_path, pass0, arcs, S_HOLD, obj_hits)
+from _emt_path_tr import PZ_A, PZ_B
+
+STEP, DMAX, BUF, SUB = 2.0, 1100.0, 1.0, 4
+TOL = 1e-6         # strict: the 10 mm margin is never touched
+CORNER = float(ARGS[3]) if len(ARGS) > 3 else 36.0
+                                    # every r150 corner at the print-corner speed (r140 already runs at 36): a
+                                    # train 15 frames apart has 15 x 36 = 540 mm in a corner, the worst corner needs 534
+DEST = {N - 2: "S", N - 1: "R"}     # last two printers of phase A go to service / refill: nobody queues behind
+                                    # them, and the S drone passes the R turntable before the R drone parks on it
+
+
+class Track:
+    """main loop at one print height: speed map + need table"""
+
+    def __init__(self, pz):
+        self.pz, self.P = pz, main_path(pz)
+        self.L, self.s0 = self.P.L, pass0(self.P)
+        self.arcs = [(a0, a1, max(va, CORNER)) for a0, a1, va in arcs(self.P)]
+        n0, K = int(math.ceil(self.L / STEP)), int(DMAX / STEP)
+        B = np.array([[c for b in boxes(*self.P.at((i * STEP) % self.L)) for c in b] for i in range(n0 + K + 1)])
+        B = B.reshape(-1, 3, 4)
+        F = B[:n0]
+        last = np.zeros(n0, dtype=int)
+        for k in range(1, K + 1):
+            A = B[k:k + n0]
+            g = np.max(np.stack([F[..., 0] - A[..., 1], A[..., 0] - F[..., 1],
+                                 F[..., 2] - A[..., 3], A[..., 2] - F[..., 3]]), axis=0).min(axis=1)
+            last[g < MARGIN] = k
+        assert last.max() < K, "need table too short"
+        self.need = (last + 1) * STEP + BUF
+
+    def need_at(self, x):
+        x = np.asarray(x)
+        return self.need[np.rint((x % self.L) / STEP).astype(int) % len(self.need)]
+
+    def vmap(self, x):
+        r, v = x % self.L, VMAX
+        for a0, a1, va in self.arcs:
+            if a0 - 1e-6 <= r < a1: return va
+            v = min(v, math.sqrt(va * va + 2 * ACC * ((a0 - r) % self.L)))
+        return v
+
+    def drive(self, x0, v0, x1, v1, cap=VMAX, cap_to=-1e9):
+        """fastest per-frame positions from (x0, v0) to x1, arriving at speed v1 (exactly on x1);
+        no faster than cap before cap_to"""
+        xs, x, v = [x0], x0, v0
+        while x1 - x > 0.05:
+            md = x1 - x
+            v = min(v + ACC, VMAX if x >= cap_to else cap, self.vmap(x), math.sqrt(v1 * v1 + 2 * ACC * md), md)
+            x += v
+            xs.append(x)
+        xs[-1] = x1
+        return xs
+
+
+def drive_straight(Lb):
+    xs, x, v = [0.0], 0.0, 0.0
+    while Lb - x > 0.05:
+        md = Lb - x
+        v = min(v + ACC, VMAX, math.sqrt(2 * ACC * md), md)
+        x += v
+        xs.append(x)
+    xs[-1] = Lb
+    return xs
+
+
+def queue_slots(tr):
+    """drones parked nose to tail behind the hold mark (static gap MARGIN + 8)"""
+    Q = [S_HOLD]
+    for _ in range(1, N):
+        b0 = boxes(*tr.P.at(Q[-1]))
+        s = Q[-1] - 200.0
+        while gap(boxes(*tr.P.at(s)), b0) < MARGIN + 8: s -= 0.5
+        Q.append(s)
+    return Q
+
+
+class Drone:
+    def __init__(self, k, x0):
+        self.k = k
+        self.rec = []          # per frame: (track, rt, s, ps, still, stop_t)
+        self.V = []            # per frame: virtual position on the main loop (a drone on a spur stands at its turntable)
+        self.x0 = x0
+        self.band = None       # (tt, clr) of its spur trip in the current phase
+
+    def fill_to(self, f, tr):
+        """stand still until frame f"""
+        last = self.rec[-1] if self.rec else (tr, "M", self.x0, None, False, None)
+        while len(self.rec) < f:
+            self.rec.append((last[0], last[1], last[2], None, False, None))
+            self.V.append(self.V[-1] if self.V else self.x0)
+
+    def T_of(self, y):
+        """first (fractional) frame the drone's virtual position reaches y (clipped to where it ends)"""
+        V = self.Varr
+        y = np.minimum(y, V[-1])
+        i = np.searchsorted(V, y, side="left")
+        i = np.clip(i, 1, len(V) - 1)
+        a, b = V[i - 1], V[i]
+        t = (i - 1) + np.where(b > a, (y - a) / np.maximum(b - a, 1e-12), 1.0)
+        return np.where(y <= V[0], 0.0, t)
+
+
+def tau(X, tr, ahead):
+    """earliest departure frame so that the leg X (per-frame positions) stays behind every drone in ahead"""
+    if not ahead: return -10 ** 9
+    u = np.arange(0, len(X) - 1 + 1e-9, 1.0 / SUB)
+    xs = np.interp(u, np.arange(len(X)), X)
+    y0 = xs + tr.need_at(xs)
+    best = -10 ** 9
+    for o in ahead:
+        y = y0
+        if o.band is not None:
+            tt, clr = o.band
+            y = np.where((xs > tt - clr) & (xs <= tt), np.maximum(y0, tt + 0.01), y0)
+        best = max(best, float(np.max(o.T_of(y) - u)))
+    return best
+
+
+def plan_phase(tr, D, Q, t_ready, dests, label, ev, PL):
+    """timetable of one phase: every drone leaves its queue slot, prints in the train, laps (maybe via a spur)
+    and parks in its queue slot again. Returns the frame of the last print start."""
+    L = tr.L
+    for o in D:
+        o.Varr = np.array(o.V + [o.V[-1]] * 4000)     # standing in its slot from now on, until planned
+    # one unbroken train: the first slot is late enough that every drone is ready for its own (slot_k = slot_1 + 15k)
+    runs = [len(tr.drive(Q[k], 0.0, tr.s0, V_PRINT)) - 1 for k in range(N)]
+    prev_slot = max(t_ready[k] + runs[k] - TRAIN_FR * k for k in range(N)) - TRAIN_FR
+    done = []
+    for o in D:
+        k = o.k
+        legA = tr.drive(Q[k], 0.0, tr.s0, V_PRINT)
+        runA = len(legA) - 1
+        legP = [tr.s0 + V_PRINT * n for n in range(1, PRINT_FR + 1)]
+        bk = dests.get(k)
+        xend = BR[bk]["tt"] + L if bk else Q[k] + L
+        # the train spreads out after printing (the lap corners need more room than 15 frames give): the drone
+        # climbs the front riser no faster than cap; cap = the fastest that keeps its print slot in the train
+        want = max(t_ready[k], prev_slot + TRAIN_FR - runA)
+
+        def leg(cap):
+            return legA + legP + tr.drive(tr.s0 + PASS, V_PRINT, xend, 0.0, cap, L)[1:]
+        cap = VMAX
+        if tau(leg(VMAX), tr, done) > want + 1e-6 and tau(leg(V_PRINT * 0.5), tr, done) <= want + 1e-6:
+            lo, hi = V_PRINT * 0.5, VMAX
+            for _ in range(18):
+                mid = (lo + hi) / 2
+                if tau(leg(mid), tr, done) <= want + 1e-6: lo = mid
+                else: hi = mid
+            cap = lo
+        X = leg(cap)
+        t_tau = tau(X, tr, done)
+        o.cap = cap
+        dep = max(want, math.ceil(t_tau - TOL))
+        slot = dep + runA
+        why = "train" if dep == prev_slot + TRAIN_FR - runA else ("ready" if dep == t_ready[k] else "spacing")
+        ev.append((f"{label}: d{k + 1} leaves its slot, prints at {slot} ({why}), climbs at {cap:.1f}", dep))
+        PL.append((k, slot, label))
+        prev_slot = slot
+        o.fill_to(dep, tr)
+        del o.rec[dep:], o.V[dep:]                     # (standing frames only)
+        for n, x in enumerate(X):
+            ps = slot if runA <= n < runA + PRINT_FR else None
+            o.rec.append((tr, "M", x, ps, ps is not None, None))
+            o.V.append(x)
+        if bk:
+            b = BR[bk]
+            tt = b["tt"] + L
+            o.band = (tt, b["clr"])
+            f = len(o.rec) - 1
+            ev.append((("refill" if bk == "R" else "service") + f" turntable out d{k + 1}", f))
+            for n in range(1, SWIV + 1):
+                o.rec.append((tr, "T" + bk, ease(n / SWIV), None, False, None)); o.V.append(tt)
+            out = drive_straight(b["P"].L)
+            for s in out[1:]:
+                o.rec.append((tr, bk, s, None, False, None)); o.V.append(tt)
+            stop = len(o.rec) - 1
+            o.rec[stop] = (tr, bk, b["P"].L, None, True, stop)
+            ev.append((("refill" if bk == "R" else "service") + f" stop d{k + 1}", stop))
+            for n in range(b["dwell"]):
+                o.rec.append((tr, bk, b["P"].L, None, n < b["dwell"] - 1, stop)); o.V.append(tt)
+            for s in out[::-1][1:]:
+                o.rec.append((tr, bk, s, None, False, None)); o.V.append(tt)
+            for n in range(1, SWIV + 1):
+                o.rec.append((tr, "T" + bk, 1 - ease(n / SWIV), None, False, None)); o.V.append(tt)
+            o.rec[-1] = (tr, "M", tt, None, False, None)
+            ready = len(o.rec) - 1
+            ev.append((("refill" if bk == "R" else "service") + f" back on main d{k + 1}", ready))
+            leg = tr.drive(tt, 0.0, Q[k] + L, 0.0)
+            o.Varr = np.array(o.V + [tt] * 4000)
+            dep2 = max(ready, math.ceil(tau(leg, tr, done) - TOL))
+            o.fill_to(dep2 + 1, tr)
+            for x in leg[1:]:
+                o.rec.append((tr, "M", x, None, False, None)); o.V.append(x)
+        o.Varr = np.array(o.V + [o.V[-1]] * 4000)
+        done.append(o)
+    return prev_slot
+
+
+def build():
+    TA, TB = Track(PZ_A), Track(PZ_B)
+    t_tab = time.time() - t_run
+    Q = queue_slots(TA)
+    D = [Drone(k, Q[k]) for k in range(N)]
+    for o in D: o.fill_to(1, TA)
+    ev, PL, marks = [], [], {"A": 0}
+    # ---- phase A ----
+    last_A = plan_phase(TA, D, Q, [0] * N, DEST, "A", ev, PL)
+    marks["holdA"] = last_A
+    # swap 1 may start once every drone is back on the part of the loop the print height does not touch
+    ts1 = max(next(f for f, x in enumerate(o.V) if x >= TA.L + 1.0) for o in D)
+    marks["swap1"] = ts1
+    tb = ts1 + SW1
+    marks["B"] = tb
+    # re-base every drone to phase B (same slots: the queue is above the print height)
+    end_A = [len(o.rec) - 1 for o in D]
+    for o in D:
+        o.fill_to(max(tb, len(o.rec)), TA)
+        o.V = [v - TA.L for v in o.V]                 # keeps every timeline increasing
+        o.band = None
+    last_B = plan_phase(TB, D, Q, [max(tb, e) for e in end_A], {}, "B", ev, PL)
+    marks["holdB"] = last_B
+    ts2 = max(next(f for f, x in enumerate(o.V) if x >= TB.L + 1.0 and f > tb) for o in D)
+    marks["swap2"] = ts2
+    T = max(ts2 + SW2, max(len(o.rec) - 1 for o in D))
+    for o in D: o.fill_to(T + 1, TB)
+    t_plan = time.time() - t_run
+    return TA, TB, Q, D, ev, PL, marks, T, t_tab, t_plan
+
+
+def phase_at(f, marks):
+    ph = "A"
+    for p in ("A", "holdA", "swap1", "B", "holdB", "swap2"):
+        if p in marks and f >= marks[p]: ph = p
+    return ph
+
+
+def pos(rec):
+    tr, rt, s = rec[0], rec[1], rec[2]
+    if rt == "M": return tr.P.at(s % tr.L)
+    return G.at(rt, s)
+
+
+def tt_deg(D, f, bk):
+    for o in D:
+        rt, s = o.rec[f][1], o.rec[f][2]
+        if rt == "T" + bk: return 90.0 * s
+        if rt == bk: return 90.0
+    return 0.0
+
+
+def history(D, marks, T):
+    H = []
+    for f in range(T + 1):
+        ph = phase_at(f, marks)
+        sc = scene(ph, f - marks[ph])
+        d_ = []
+        for o in D:
+            r = o.rec[f]
+            y, z, dy, dz = pos(r)
+            s = r[2] % r[0].L if r[1] == "M" else r[2]
+            d_.append(dict(y=y, z=z, dy=dy, dz=dz, rt=r[1], s=s, ps=r[3], still=r[4], stop_t=r[5]))
+        trk = D[0].rec[f][0]
+        H.append(dict(d=d_, sc=sc, ph=ph, L=trk.L, tt={bk: tt_deg(D, f, bk) for bk in BR}))
+    return H
+
+
+def proof(D, H, T):
+    """every pair of drones at 1/SUB frame steps, the scene objects, and the turntables"""
+    gmin, worst, hits = 1e9, None, 0
+    for f in range(T):
+        for j in range(SUB):
+            u = j / SUB
+            P = []
+            for o in D:
+                a, b = o.rec[f], o.rec[f + 1]
+                if a[1] == b[1] and a[0] is b[0]:
+                    r = (a[0], a[1], a[2] + (b[2] - a[2]) * u)
+                else:
+                    r = a
+                P.append(pos(r))
+            bx = [boxes(*p) for p in P]
+            for a in range(N):
+                for b in range(a + 1, N):
+                    g = gap(bx[a], bx[b])
+                    if g < gmin: gmin, worst = g, (f + u, a + 1, b + 1)
+        hits += obj_hits([(q["y"], q["z"], q["dy"], q["dz"]) for q in H[f]["d"]], H[f]["sc"])
+    tt_bad = 0
+    for f in range(T + 1):
+        for bk, b in BR.items():
+            if H[f]["tt"][bk] <= 0.0: continue
+            for o in D:
+                r = o.rec[f]
+                if r[1] == "M" and b["tt"] - b["clr"] < r[2] % r[0].L < b["tt"] + 330: tt_bad += 1
+    return gmin, worst, hits, tt_bad
+
+
+if __name__ == "__main__":
+    TA, TB, Q, D, ev, PL, marks, T, t_tab, t_plan = build()
+    print(f"N = {N}: need tables {t_tab:.2f} s, timetable {t_plan - t_tab:.2f} s, T = {T} frames")
+    print("queue slots", [round(q) for q in Q])
+    print("need on the print stretch", round(float(TA.need_at(TA.s0 + 300))), "max need", round(float(TA.need.max())))
+    pa = [f for _, f, p in PL if p == "A"]
+    pb = [f for _, f, p in PL if p == "B"]
+    print("print starts A", pa, "\nprint starts B", pb, "\nmarks", marks)
+    for e in sorted(ev, key=lambda e: e[1]): print("  ", e[1], e[0])
+    H = history(D, marks, T)
+    t0 = time.time()
+    gmin, worst, hits, tt_bad = proof(D, H, T)
+    print(f"proof ({time.time() - t0:.1f} s): closest pair gap {gmin:.1f} mm at {worst}, scene hits {hits}, "
+          f"turntable band hits {tt_bad}")
+    c0 = sorted(round(q["s"], 1) for q in H[0]["d"])
+    c1 = sorted(round(q["s"], 1) for q in H[T]["d"])
+    print("end state = start state:", max(abs(a - b) for a, b in zip(c0, c1)) < 0.5)
+    if gmin < MARGIN - 0.5 or hits or tt_bad:
+        sys.exit("PROOF FAILED")
+    if WRITE:
+        G.write(H, PL, marks, T, ev)

@@ -1,0 +1,312 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Side Rail L",
+    "length": 20,
+    "width": 600,
+    "height": 60,
+    "center": [
+     -20.0,
+     0.0,
+     100.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Frame (carbon tubes)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Side Rail R",
+    "length": 20.0,
+    "width": 600,
+    "height": 60,
+    "center": [
+     1211.0,
+     0.0,
+     100.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Frame (carbon tubes)"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Cross Beam Front",
+    "length": 1211.0,
+    "width": 20,
+    "height": 30,
+    "center": [
+     595.5,
+     -290.0,
+     85.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Frame (carbon tubes)"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Cross Beam Mid",
+    "length": 1211.0,
+    "width": 20,
+    "height": 30,
+    "center": [
+     595.5,
+     0.0,
+     85.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Frame (carbon tubes)"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Cross Beam Back",
+    "length": 1211.0,
+    "width": 20,
+    "height": 30,
+    "center": [
+     595.5,
+     290.0,
+     85.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Frame (carbon tubes)"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bed Edge Rail",
+    "length": 20.0,
+    "width": 560,
+    "height": 30,
+    "center": [
+     1010.0,
+     0.0,
+     85.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Frame (carbon tubes)"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Build Bed",
+    "length": 1000.0,
+    "width": 600,
+    "height": 30,
+    "center": [
+     500.0,
+     0.0,
+     115.0
+    ],
+    "operation": "new",
+    "body_name": "Build Bed (30 mm carbon honeycomb, 1000 x 600)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Pin L Front",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     -80.0,
+     -95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Pin L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Pin L Back",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     -80.0,
+     95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Pin L Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Carry Pin L Front",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     -80.0,
+     -45.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Carry Pin L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Carry Pin L Back",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     -80.0,
+     45.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Carry Pin L Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Pin R Front",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     1261.0,
+     -95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Pin R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Track Pin R Back",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     1261.0,
+     95.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Track Pin R Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Carry Pin R Front",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     1261.0,
+     -45.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Carry Pin R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Carry Pin R Back",
+    "diameter": 20,
+    "height": 50,
+    "base": [
+     1261.0,
+     45.0,
+     110.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Carry Pin R Back"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "Shelf D Copy",
+    "bodies": [
+     "Shelf Frame (carbon tubes)",
+     "Build Bed (30 mm carbon honeycomb, 1000 x 600)",
+     "Track Pin L Front",
+     "Track Pin L Back",
+     "Carry Pin L Front",
+     "Carry Pin L Back",
+     "Track Pin R Front",
+     "Track Pin R Back",
+     "Carry Pin R Front",
+     "Carry Pin R Back"
+    ],
+    "translate": [
+     0,
+     0,
+     60
+    ],
+    "copy": true
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "Stack Down",
+    "bodies": [
+     "Shelf Frame (carbon tubes)",
+     "Build Bed (30 mm carbon honeycomb, 1000 x 600)",
+     "Track Pin L Front",
+     "Track Pin L Back",
+     "Carry Pin L Front",
+     "Carry Pin L Back",
+     "Track Pin R Front",
+     "Track Pin R Back",
+     "Carry Pin R Front",
+     "Carry Pin R Back",
+     "Shelf Frame (carbon tubes) (2)",
+     "Build Bed (30 mm carbon honeycomb, 1000 x 600) (2)",
+     "Track Pin L Front (2)",
+     "Track Pin L Back (2)",
+     "Carry Pin L Front (2)",
+     "Carry Pin L Back (2)",
+     "Track Pin R Front (2)",
+     "Track Pin R Back (2)",
+     "Carry Pin R Front (2)",
+     "Carry Pin R Back (2)"
+    ],
+    "translate": [
+     0,
+     0,
+     -130
+    ],
+    "copy": false
+   }
+  }
+ ]
+}

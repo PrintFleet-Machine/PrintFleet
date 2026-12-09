@@ -1,0 +1,1212 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DrumL",
+    "expression": "1000.0 mm",
+    "comment": "Drum length = print width (1 m)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DrumCirc",
+    "expression": "1000 mm",
+    "comment": "Drum circumference (1 m)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Drum",
+    "diameter": 318.3098861837907,
+    "height": 1000.0,
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Drum"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Drum Bore",
+    "diameter": 312.3098861837907,
+    "height": 990.0,
+    "base": [
+     5,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "targets": [
+     "Drum"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Fiducial Stripe",
+    "length": 1000.0,
+    "width": 12,
+    "height": 1.5,
+    "center": [
+     500.0,
+     0.0,
+     159.60494309189534
+    ],
+    "operation": "join",
+    "targets": [
+     "Drum"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "name": "Fiducial Stripes",
+    "features": [
+     "Fiducial Stripe"
+    ],
+    "axis": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "count": 3
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Angle Mark Ring",
+    "diameter": 250,
+    "height": 8,
+    "base": [
+     -8,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "join",
+    "targets": [
+     "Drum"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Angle Tick",
+    "length": 2,
+    "width": 6,
+    "height": 20,
+    "center": [
+     -9.0,
+     0.0,
+     112.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Drum"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "name": "Angle Ticks",
+    "features": [
+     "Angle Tick"
+    ],
+    "axis": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "count": 24
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pin Bar L",
+    "length": 16,
+    "width": 550,
+    "height": 80.0,
+    "center": [
+     -55.0,
+     60.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Pin Bar L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin L Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     -150.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin L Front (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin L Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     250.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin L Back (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin L Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     -90.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin L Front (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin L Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     -130.0,
+     310.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin L Back (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Axle Hanger L",
+    "length": 16,
+    "width": 30,
+    "height": 180,
+    "center": [
+     -55.0,
+     0.0,
+     70.0
+    ],
+    "operation": "new",
+    "body_name": "Axle Hanger L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Heater Hanger L",
+    "length": 16,
+    "width": 20,
+    "height": 310,
+    "center": [
+     -55.0,
+     -90.0,
+     5.0
+    ],
+    "operation": "new",
+    "body_name": "Heater Hanger L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Spool Hanger L",
+    "length": 16,
+    "width": 20,
+    "height": 110,
+    "center": [
+     -55.0,
+     245.0,
+     105.0
+    ],
+    "operation": "new",
+    "body_name": "Spool Hanger L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fiducial Dot L Upper",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     -65,
+     40,
+     222
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fiducial Dot L Upper"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fiducial Dot L Lower",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     -65,
+     150,
+     178
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fiducial Dot L Lower"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pin Bar R",
+    "length": 16.0,
+    "width": 550,
+    "height": 80.0,
+    "center": [
+     1055.0,
+     60.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Pin Bar R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin R Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     -150.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin R Front (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lane Pin R Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     250.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lane Pin R Back (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin R Front",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     -90.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin R Front (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lift Pin R Back",
+    "diameter": 20,
+    "height": 67.0,
+    "base": [
+     1063.0,
+     310.0,
+     200.0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Lift Pin R Back (seat + power contact)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Axle Hanger R",
+    "length": 16.0,
+    "width": 30,
+    "height": 180,
+    "center": [
+     1055.0,
+     0.0,
+     70.0
+    ],
+    "operation": "new",
+    "body_name": "Axle Hanger R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Heater Hanger R",
+    "length": 16.0,
+    "width": 20,
+    "height": 310,
+    "center": [
+     1055.0,
+     -90.0,
+     5.0
+    ],
+    "operation": "new",
+    "body_name": "Heater Hanger R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Spool Hanger R",
+    "length": 16.0,
+    "width": 20,
+    "height": 110,
+    "center": [
+     1055.0,
+     245.0,
+     105.0
+    ],
+    "operation": "new",
+    "body_name": "Spool Hanger R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fiducial Dot R Upper",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     1063.0,
+     40,
+     222
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fiducial Dot R Upper"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Fiducial Dot R Lower",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     1063.0,
+     150,
+     178
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Fiducial Dot R Lower"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Drone ID Tag",
+    "length": 16,
+    "width": 2,
+    "height": 70,
+    "center": [
+     -55.0,
+     -216.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Drone ID Tag (ArUco)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Drum Axle",
+    "diameter": 25,
+    "height": 1126.0,
+    "base": [
+     -63,
+     0,
+     0
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Drum Axle"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Controller",
+    "length": 400,
+    "width": 120,
+    "height": 80,
+    "center": [
+     500.0,
+     0.0,
+     0.0
+    ],
+    "operation": "new",
+    "body_name": "Controller + heater driver (inside drum)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Gantry Post L",
+    "length": 30,
+    "width": 30,
+    "height": 224.15494309189535,
+    "center": [
+     -25.0,
+     0.0,
+     132.07747154594767
+    ],
+    "operation": "new",
+    "body_name": "Gantry Post L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Gantry Post R",
+    "length": 30.0,
+    "width": 30,
+    "height": 224.15494309189535,
+    "center": [
+     1025.0,
+     0.0,
+     132.07747154594767
+    ],
+    "operation": "new",
+    "body_name": "Gantry Post R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "X Crossbeam",
+    "length": 1080.0,
+    "width": 30,
+    "height": 30.0,
+    "center": [
+     500.0,
+     0.0,
+     229.15494309189535
+    ],
+    "operation": "new",
+    "body_name": "X Crossbeam"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Filament Guide Pulley",
+    "diameter": 30,
+    "height": 12,
+    "base": [
+     -25,
+     -6,
+     259.15494309189535
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "body_name": "Filament Guide Pulley"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Printhead Carriage",
+    "length": 50.0,
+    "width": 60,
+    "height": 70.0,
+    "center": [
+     500.0,
+     0.0,
+     229.15494309189535
+    ],
+    "operation": "new",
+    "body_name": "Printhead Carriage"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Part Fan",
+    "diameter": 36,
+    "height": 8,
+    "base": [
+     500.0,
+     -30,
+     219.15494309189535
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "operation": "new",
+    "body_name": "Part Fan"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Heater Block",
+    "length": 24.0,
+    "width": 24,
+    "height": 12.0,
+    "center": [
+     500.0,
+     0.0,
+     188.15494309189535
+    ],
+    "operation": "new",
+    "body_name": "Heater Block"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Nozzle",
+    "diameter": 6,
+    "height": 19,
+    "base": [
+     500.0,
+     0,
+     163.15494309189535
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Nozzle"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Filament Inlet",
+    "diameter": 10,
+    "height": 15,
+    "base": [
+     500.0,
+     0,
+     264.15494309189535
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Filament Inlet"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "Support Head Gantry",
+    "bodies": [
+     "Gantry Post L",
+     "Gantry Post R",
+     "X Crossbeam",
+     "Filament Guide Pulley",
+     "Printhead Carriage",
+     "Part Fan",
+     "Heater Block",
+     "Nozzle",
+     "Filament Inlet"
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "angle": "40 deg",
+    "copy": true
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Gantry Post L (2)",
+    "name": "Support Gantry Post L"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Gantry Post R (2)",
+    "name": "Support Gantry Post R"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "X Crossbeam (2)",
+    "name": "Support X Crossbeam"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Filament Guide Pulley (2)",
+    "name": "Support Filament Guide Pulley"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Printhead Carriage (2)",
+    "name": "Support Printhead Carriage"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Part Fan (2)",
+    "name": "Support Part Fan"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Heater Block (2)",
+    "name": "Support Heater Block"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Nozzle (2)",
+    "name": "Support Nozzle"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Filament Inlet (2)",
+    "name": "Support Filament Inlet"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Spool Axle",
+    "diameter": 10,
+    "height": 1094.0,
+    "base": [
+     -47,
+     245,
+     60
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Spool Axle"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Build Spool Flange A",
+    "diameter": 170,
+    "height": 4,
+    "base": [
+     180,
+     245,
+     60
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Build Spool Flange A"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Build Filament",
+    "diameter": 150,
+    "height": 50,
+    "base": [
+     184,
+     245,
+     60
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Build Filament (mini spool)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Build Spool Flange B",
+    "diameter": 170,
+    "height": 4,
+    "base": [
+     234,
+     245,
+     60
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Build Spool Flange B"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Support Spool Flange A",
+    "diameter": 170,
+    "height": 4,
+    "base": [
+     760,
+     245,
+     60
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Support Spool Flange A"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Support Filament",
+    "diameter": 150,
+    "height": 50,
+    "base": [
+     764,
+     245,
+     60
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Support Filament (mini spool)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Support Spool Flange B",
+    "diameter": 170,
+    "height": 4,
+    "base": [
+     814,
+     245,
+     60
+    ],
+    "axis": "X",
+    "operation": "new",
+    "body_name": "Support Spool Flange B"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Nip IR Heater",
+    "length": 1094.0,
+    "width": 30.0,
+    "height": 10.0,
+    "center": [
+     500.0,
+     -90.0,
+     -149.0
+    ],
+    "operation": "new",
+    "body_name": "Nip IR Heater (line emitter + reflector)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "IR Window",
+    "length": 1000.0,
+    "width": 2.0,
+    "height": 10.0,
+    "center": [
+     500.0,
+     -76.0,
+     -149.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Nip IR Heater (line emitter + reflector)"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Gantry Tie L",
+    "length": 7,
+    "width": 30,
+    "height": 60,
+    "center": [
+     -43.5,
+     0.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Gantry Tie L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Support Gantry Tie L",
+    "length": 7,
+    "width": 30,
+    "height": 30,
+    "center": [
+     -43.5,
+     -125.0,
+     150.0
+    ],
+    "operation": "new",
+    "body_name": "Support Gantry Tie L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Gantry Tie R",
+    "length": 7.0,
+    "width": 30,
+    "height": 60,
+    "center": [
+     1043.5,
+     0.0,
+     200.0
+    ],
+    "operation": "new",
+    "body_name": "Gantry Tie R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Support Gantry Tie R",
+    "length": 7.0,
+    "width": 30,
+    "height": 30,
+    "center": [
+     1043.5,
+     -125.0,
+     150.0
+    ],
+    "operation": "new",
+    "body_name": "Support Gantry Tie R"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Frame",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Pin Bar L",
+     "Lane Pin L Front (seat + power contact)",
+     "Lane Pin L Back (seat + power contact)",
+     "Lift Pin L Front (seat + power contact)",
+     "Lift Pin L Back (seat + power contact)",
+     "Axle Hanger L",
+     "Heater Hanger L",
+     "Spool Hanger L",
+     "Fiducial Dot L Upper",
+     "Fiducial Dot L Lower",
+     "Pin Bar R",
+     "Lane Pin R Front (seat + power contact)",
+     "Lane Pin R Back (seat + power contact)",
+     "Lift Pin R Front (seat + power contact)",
+     "Lift Pin R Back (seat + power contact)",
+     "Axle Hanger R",
+     "Heater Hanger R",
+     "Spool Hanger R",
+     "Fiducial Dot R Upper",
+     "Fiducial Dot R Lower",
+     "Drone ID Tag (ArUco)",
+     "Drum Axle",
+     "Controller + heater driver (inside drum)",
+     "Gantry Post L",
+     "Gantry Post R",
+     "X Crossbeam",
+     "Filament Guide Pulley",
+     "Support Gantry Post L",
+     "Support Gantry Post R",
+     "Support X Crossbeam",
+     "Support Filament Guide Pulley",
+     "Spool Axle",
+     "Build Spool Flange A",
+     "Build Spool Flange B",
+     "Support Spool Flange A",
+     "Support Spool Flange B",
+     "Build Filament (mini spool)",
+     "Support Filament (mini spool)",
+     "Nip IR Heater (line emitter + reflector)",
+     "Gantry Tie L",
+     "Gantry Tie R",
+     "Support Gantry Tie L",
+     "Support Gantry Tie R"
+    ],
+    "component": "Frame"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Drum",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Drum"
+    ],
+    "component": "Drum"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Build Head",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Printhead Carriage",
+     "Part Fan",
+     "Heater Block",
+     "Nozzle",
+     "Filament Inlet"
+    ],
+    "component": "Build Head"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Support Head",
+    "parent": "root",
+    "activate": false
+   }
+  },
+  {
+   "command": "component.move_bodies",
+   "params": {
+    "bodies": [
+     "Support Printhead Carriage",
+     "Support Part Fan",
+     "Support Heater Block",
+     "Support Nozzle",
+     "Support Filament Inlet"
+    ],
+    "component": "Support Head"
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Frame:1",
+    "grounded": true
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "revolute",
+    "name": "Drum Spin",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Drum",
+     "point": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "slider",
+    "name": "Build Head X",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      500.0,
+      0,
+      229.15494309189535
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Build Head",
+     "point": [
+      500.0,
+      0,
+      229.15494309189535
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "limits": [
+     [
+      -470,
+      470
+     ]
+    ]
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "slider",
+    "name": "Support Head X",
+    "flip": true,
+    "quiet": true,
+    "a": {
+     "occurrence": "Frame",
+     "point": [
+      500.0,
+      -147.29795811789435,
+      175.54287076879206
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "b": {
+     "occurrence": "Support Head",
+     "point": [
+      500.0,
+      -147.29795811789435,
+      175.54287076879206
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ]
+    },
+    "limits": [
+     [
+      -470,
+      470
+     ]
+    ]
+   }
+  }
+ ]
+}

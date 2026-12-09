@@ -1,0 +1,49 @@
+{
+ "commands": [
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-22600-b0166b0/V10 Rig Carrier.sc",
+    "name": "Rig Carrier",
+    "translate": [
+     0,
+     1895.9,
+     443.1
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-22600-b0166b0/V10 Rig Carrier.sc",
+    "name": "Rig Carrier",
+    "translate": [
+     0,
+     2155.9,
+     803.1
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-22600-b0166b0/V10 Print Rig.sc",
+    "name": "Spare Rig",
+    "translate": [
+     0,
+     2155.9,
+     803.1
+    ],
+    "structure": true,
+    "flexible": true,
+    "reuse": true
+   }
+  }
+ ]
+}

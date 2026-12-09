@@ -1,0 +1,5030 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Foot L",
+    "length": 92.0,
+    "width": 190,
+    "height": 45.0,
+    "center": [
+     390.0,
+     495.0,
+     102.5
+    ],
+    "operation": "new",
+    "body_name": "Printed Leg L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Toes L",
+    "diameter": 70,
+    "height": 92,
+    "base": [
+     344.0,
+     400,
+     115.0
+    ],
+    "axis": "X",
+    "operation": "join",
+    "targets": [
+     "Printed Leg L"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Heel L",
+    "diameter": 92,
+    "height": 70,
+    "base": [
+     390.0,
+     560,
+     80.0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Printed Leg L"
+    ]
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Ankle L",
+    "radius": 46,
+    "center": [
+     390.0,
+     545,
+     180.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Printed Leg L"
+    ]
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "Lower Shin L",
+    "radius": 40,
+    "top_radius": 58,
+    "height": 190,
+    "base": [
+     390.0,
+     535,
+     175.0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Printed Leg L"
+    ]
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "Calf L",
+    "radius": 58,
+    "top_radius": 52,
+    "height": 170,
+    "base": [
+     390.0,
+     530,
+     365.0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Printed Leg L"
+    ]
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Knee L",
+    "radius": 56,
+    "center": [
+     390.0,
+     528,
+     550.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Printed Leg L"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Knee Cut L",
+    "length": 160.0,
+    "width": 180,
+    "height": 100.0,
+    "center": [
+     390.0,
+     530.0,
+     650.0
+    ],
+    "operation": "cut",
+    "targets": [
+     "Printed Leg L"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Foot R",
+    "length": 92.0,
+    "width": 190,
+    "height": 45.0,
+    "center": [
+     610.0,
+     495.0,
+     102.5
+    ],
+    "operation": "new",
+    "body_name": "Printed Leg R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Toes R",
+    "diameter": 70,
+    "height": 92,
+    "base": [
+     564.0,
+     400,
+     115.0
+    ],
+    "axis": "X",
+    "operation": "join",
+    "targets": [
+     "Printed Leg R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Heel R",
+    "diameter": 92,
+    "height": 70,
+    "base": [
+     610.0,
+     560,
+     80.0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Printed Leg R"
+    ]
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Ankle R",
+    "radius": 46,
+    "center": [
+     610.0,
+     545,
+     180.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Printed Leg R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "Lower Shin R",
+    "radius": 40,
+    "top_radius": 58,
+    "height": 190,
+    "base": [
+     610.0,
+     535,
+     175.0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Printed Leg R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "Calf R",
+    "radius": 58,
+    "top_radius": 52,
+    "height": 170,
+    "base": [
+     610.0,
+     530,
+     365.0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Printed Leg R"
+    ]
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Knee R",
+    "radius": 56,
+    "center": [
+     610.0,
+     528,
+     550.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Printed Leg R"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Knee Cut R",
+    "length": 160.0,
+    "width": 180,
+    "height": 100.0,
+    "center": [
+     610.0,
+     530.0,
+     650.0
+    ],
+    "operation": "cut",
+    "targets": [
+     "Printed Leg R"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L1",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     -145.0,
+     -3000.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L1 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L2",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     -145.0,
+     -2050.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L2 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L3",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     -145.0,
+     -500.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L3 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L4",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     -145.0,
+     500.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L4 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L5",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     -145.0,
+     1475.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L5 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L6",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     -145.0,
+     2050.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L6 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright L7",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     -145.0,
+     3050.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright L7 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Longitudinal L",
+    "length": 50.0,
+    "width": 6100.0,
+    "height": 40.0,
+    "center": [
+     -145.0,
+     25.0,
+     2370.0
+    ],
+    "operation": "new",
+    "body_name": "Top Longitudinal L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base Longitudinal L Front",
+    "length": 50.0,
+    "width": 1000.0,
+    "height": 50,
+    "center": [
+     -145.0,
+     -2525.0,
+     25.0
+    ],
+    "operation": "new",
+    "body_name": "Base Longitudinal L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base Longitudinal L Back",
+    "length": 50.0,
+    "width": 3600.0,
+    "height": 50,
+    "center": [
+     -145.0,
+     1275.0,
+     25.0
+    ],
+    "operation": "new",
+    "body_name": "Base Longitudinal L Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Side Brace L Dock A",
+    "diameter": 30,
+    "height": 2460.772236514383,
+    "base": [
+     -185,
+     -3000.0,
+     60
+    ],
+    "axis": [
+     0.0,
+     0.38605767161354565,
+     0.9224746469081564
+    ],
+    "operation": "new",
+    "body_name": "Side Brace L Dock A"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Side Brace L Dock B",
+    "diameter": 30,
+    "height": 2460.772236514383,
+    "base": [
+     -185,
+     -2050.0,
+     60
+    ],
+    "axis": [
+     0.0,
+     -0.38605767161354565,
+     0.9224746469081564
+    ],
+    "operation": "new",
+    "body_name": "Side Brace L Dock B"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Side Brace L Stack A",
+    "diameter": 30,
+    "height": 2480.5039810490125,
+    "base": [
+     -185,
+     2050.0,
+     60
+    ],
+    "axis": [
+     0.0,
+     0.40314388029205944,
+     0.9151366082629749
+    ],
+    "operation": "new",
+    "body_name": "Side Brace L Stack A"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Side Brace L Stack B",
+    "diameter": 30,
+    "height": 2480.5039810490125,
+    "base": [
+     -185,
+     3050.0,
+     60
+    ],
+    "axis": [
+     0.0,
+     -0.40314388029205944,
+     0.9151366082629749
+    ],
+    "operation": "new",
+    "body_name": "Side Brace L Stack B"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Walkway Knee Brace L Front",
+    "diameter": 30,
+    "height": 420.7433897282285,
+    "base": [
+     -185,
+     -2050.0,
+     2050
+    ],
+    "axis": [
+     0.0,
+     0.7130236798105836,
+     0.7011399518137406
+    ],
+    "operation": "new",
+    "body_name": "Walkway Knee Brace L Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Walkway Knee Brace L Rear",
+    "diameter": 30,
+    "height": 420.7433897282285,
+    "base": [
+     -185,
+     -500.0,
+     2050
+    ],
+    "axis": [
+     0.0,
+     -0.7130236798105836,
+     0.7011399518137406
+    ],
+    "operation": "new",
+    "body_name": "Walkway Knee Brace L Rear"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Clamp Blade L 200",
+    "length": 15,
+    "width": 12.0,
+    "height": 2300,
+    "center": [
+     -112.5,
+     200.0,
+     1150.0
+    ],
+    "operation": "new",
+    "body_name": "Clamp Blade L 200 (ground steel, shelf calipers grip it)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Clamp Blade L 800",
+    "length": 15,
+    "width": 12.0,
+    "height": 2300,
+    "center": [
+     -112.5,
+     800.0,
+     1150.0
+    ],
+    "operation": "new",
+    "body_name": "Clamp Blade L 800 (ground steel, shelf calipers grip it)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Guide L Front",
+    "length": 13,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     -128.5,
+     -2630.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Service Lift Guide L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Guide L Back",
+    "length": 13,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     -128.5,
+     -2370.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Service Lift Guide L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Belt L",
+    "length": 10,
+    "width": 15.0,
+    "height": 2210.0,
+    "center": [
+     -130.0,
+     -2327.5,
+     1185.0
+    ],
+    "operation": "new",
+    "body_name": "Service Lift Belt L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Motor L",
+    "length": 28,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     -136.0,
+     -2595.0,
+     2320.0
+    ],
+    "operation": "new",
+    "body_name": "Service Lift Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Carriage L 1",
+    "length": 17,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     -113.5,
+     -2500.0,
+     1062.5
+    ],
+    "operation": "new",
+    "body_name": "Service Lift Carriage L 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Arm L 1 Front",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     -2630.0,
+     1062.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift V-Block L 1 Front",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     -2630.0,
+     1082.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Arm L 1 Back",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     -2370.0,
+     1062.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift V-Block L 1 Back",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     -2370.0,
+     1082.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Guide L Front",
+    "length": 13,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     -128.5,
+     -430.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Front Lift Guide L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Guide L Back",
+    "length": 13,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     -128.5,
+     -170.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Front Lift Guide L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Belt L",
+    "length": 10,
+    "width": 15.0,
+    "height": 2210.0,
+    "center": [
+     -130.0,
+     -127.5,
+     1185.0
+    ],
+    "operation": "new",
+    "body_name": "Front Lift Belt L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Motor L",
+    "length": 28,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     -136.0,
+     -395.0,
+     2320.0
+    ],
+    "operation": "new",
+    "body_name": "Front Lift Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Carriage L 1",
+    "length": 17,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     -113.5,
+     -300.0,
+     2222.5
+    ],
+    "operation": "new",
+    "body_name": "Front Lift Carriage L 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Arm L 1 Front",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     -430.0,
+     2222.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Front Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift V-Block L 1 Front",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     -430.0,
+     2242.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Front Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Arm L 1 Back",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     -170.0,
+     2222.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Front Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift V-Block L 1 Back",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     -170.0,
+     2242.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Front Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Guide L Front",
+    "length": 13,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     -128.5,
+     1120.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Up Lift Guide L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Guide L Back",
+    "length": 13,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     -128.5,
+     1380.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Up Lift Guide L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Belt L",
+    "length": 10,
+    "width": 15.0,
+    "height": 2210.0,
+    "center": [
+     -130.0,
+     1422.5,
+     1185.0
+    ],
+    "operation": "new",
+    "body_name": "Up Lift Belt L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Motor L",
+    "length": 28,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     -136.0,
+     1155.0,
+     2320.0
+    ],
+    "operation": "new",
+    "body_name": "Up Lift Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Carriage L 1",
+    "length": 17,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     -113.5,
+     1250.0,
+     841.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Up Lift Carriage L 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Arm L 1 Front",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     1120.0,
+     841.6549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift V-Block L 1 Front",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     1120.0,
+     861.1549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Arm L 1 Back",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     1380.0,
+     841.6549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift V-Block L 1 Back",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     1380.0,
+     861.1549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Guide L Front",
+    "length": 13,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     -128.5,
+     1570.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Guide L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Guide L Back",
+    "length": 13,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     -128.5,
+     1830.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Guide L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Belt L",
+    "length": 10,
+    "width": 15.0,
+    "height": 2210.0,
+    "center": [
+     -130.0,
+     1872.5,
+     1185.0
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Belt L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Motor L",
+    "length": 28,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     -136.0,
+     1605.0,
+     2320.0
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Carriage L 1",
+    "length": 17,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     -113.5,
+     1700.0,
+     342.5
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Carriage L 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Arm L 1 Front",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     1570.0,
+     342.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift V-Block L 1 Front",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     1570.0,
+     362.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Arm L 1 Back",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     1830.0,
+     342.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift V-Block L 1 Back",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     1830.0,
+     362.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Carriage L 2",
+    "length": 17,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     -113.5,
+     1700.0,
+     772.5
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Carriage L 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Arm L 2 Front",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     1570.0,
+     772.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage L 2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift V-Block L 2 Front",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     1570.0,
+     792.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage L 2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Arm L 2 Back",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     1830.0,
+     772.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage L 2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift V-Block L 2 Back",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     1830.0,
+     792.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage L 2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Guide L Front",
+    "length": 13,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     -128.5,
+     2370.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Lift Guide L Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Guide L Back",
+    "length": 13,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     -128.5,
+     2630.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Lift Guide L Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Belt L",
+    "length": 10,
+    "width": 15.0,
+    "height": 2210.0,
+    "center": [
+     -130.0,
+     2672.5,
+     1185.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Lift Belt L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Motor L",
+    "length": 28,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     -136.0,
+     2405.0,
+     2320.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Lift Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Carriage L 1",
+    "length": 17,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     -113.5,
+     2500.0,
+     862.5
+    ],
+    "operation": "new",
+    "body_name": "Shelf Lift Carriage L 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Arm L 1 Front",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     2370.0,
+     862.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift V-Block L 1 Front",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     2370.0,
+     882.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Arm L 1 Back",
+    "length": 70,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     -70.0,
+     2630.0,
+     862.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift V-Block L 1 Back",
+    "length": 22,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     -47.0,
+     2630.0,
+     882.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Lift Carriage L 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track L seg1",
+    "length": 20,
+    "width": 45.0,
+    "height": 19.0,
+    "center": [
+     -70.0,
+     -2697.5,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track L seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track L seg2",
+    "length": 20,
+    "width": 170.0,
+    "height": 19.0,
+    "center": [
+     -70.0,
+     -2500.0,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track L seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track L seg3",
+    "length": 20,
+    "width": 1850.0,
+    "height": 19.0,
+    "center": [
+     -70.0,
+     -1400.0,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track L seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track L seg4",
+    "length": 20,
+    "width": 170.0,
+    "height": 19.0,
+    "center": [
+     -70.0,
+     -300.0,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track L seg4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track L seg5",
+    "length": 20,
+    "width": 1650.0,
+    "height": 19.0,
+    "center": [
+     -70.0,
+     700.0,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track L seg5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track L seg6",
+    "length": 20,
+    "width": 170.0,
+    "height": 19.0,
+    "center": [
+     -70.0,
+     1700.0,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track L seg6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track L seg7",
+    "length": 20,
+    "width": 45.0,
+    "height": 19.0,
+    "center": [
+     -70.0,
+     1897.5,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track L seg7"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger L2",
+    "length": 15,
+    "width": 30.0,
+    "height": 150.0,
+    "center": [
+     -112.5,
+     -2050.0,
+     2275.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger L2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger Foot L2",
+    "length": 45,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -82.5,
+     -2050.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger Foot L2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger L3",
+    "length": 15,
+    "width": 30.0,
+    "height": 150.0,
+    "center": [
+     -112.5,
+     -500.0,
+     2275.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger L3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger Foot L3",
+    "length": 45,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -82.5,
+     -500.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger Foot L3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger L4",
+    "length": 15,
+    "width": 30.0,
+    "height": 150.0,
+    "center": [
+     -112.5,
+     500.0,
+     2275.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger L4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger Foot L4",
+    "length": 45,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -82.5,
+     500.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger Foot L4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger L5",
+    "length": 15,
+    "width": 30.0,
+    "height": 150.0,
+    "center": [
+     -112.5,
+     1475.0,
+     2275.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger L5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger Foot L5",
+    "length": 45,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     -82.5,
+     1475.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger Foot L5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle Belt L",
+    "length": 15,
+    "width": 4640.0,
+    "height": 15.0,
+    "center": [
+     -97.5,
+     -400.0,
+     2297.5
+    ],
+    "operation": "new",
+    "body_name": "Top Shuttle Belt L (dogs push the track rollers)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg1",
+    "length": 20,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     -300.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg1 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg2",
+    "length": 20,
+    "width": 1200.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     475.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg2 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg3",
+    "length": 20,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     1250.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg3 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg4",
+    "length": 20,
+    "width": 100.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     1475.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg4 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg5",
+    "length": 20,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     1700.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg5 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg6",
+    "length": 20,
+    "width": 450.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     2100.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg6 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg7",
+    "length": 20,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     2500.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg7 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail L seg8",
+    "length": 20,
+    "width": 45.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     2697.5,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail L seg8 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Rail Screw L y-100",
+    "diameter": 15,
+    "height": 2200,
+    "base": [
+     -127.5,
+     -100.0,
+     100
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Rail Screw L y-100"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Nut L y-100",
+    "length": 15,
+    "width": 50.0,
+    "height": 35.0,
+    "center": [
+     -112.5,
+     -100.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Nut L y-100"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Step Motor L y-100",
+    "length": 45,
+    "width": 50.0,
+    "height": 50,
+    "center": [
+     -127.5,
+     -100.0,
+     75.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Step Motor L y-100"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Rail Screw L y1000",
+    "diameter": 15,
+    "height": 2200,
+    "base": [
+     -127.5,
+     1000.0,
+     100
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Rail Screw L y1000"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Nut L y1000",
+    "length": 15,
+    "width": 50.0,
+    "height": 35.0,
+    "center": [
+     -112.5,
+     1000.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Nut L y1000"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Step Motor L y1000",
+    "length": 45,
+    "width": 50.0,
+    "height": 50,
+    "center": [
+     -127.5,
+     1000.0,
+     75.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Step Motor L y1000"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Rail Screw L y1950",
+    "diameter": 15,
+    "height": 2200,
+    "base": [
+     -127.5,
+     1950.0,
+     100
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Rail Screw L y1950"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Nut L y1950",
+    "length": 15,
+    "width": 50.0,
+    "height": 35.0,
+    "center": [
+     -112.5,
+     1950.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Nut L y1950"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Step Motor L y1950",
+    "length": 45,
+    "width": 50.0,
+    "height": 50,
+    "center": [
+     -127.5,
+     1950.0,
+     75.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Step Motor L y1950"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Rail Screw L y2720",
+    "diameter": 15,
+    "height": 2200,
+    "base": [
+     -127.5,
+     2720.0,
+     100
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Rail Screw L y2720"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Nut L y2720",
+    "length": 15,
+    "width": 50.0,
+    "height": 35.0,
+    "center": [
+     -112.5,
+     2720.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Nut L y2720"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Step Motor L y2720",
+    "length": 45,
+    "width": 50.0,
+    "height": 50,
+    "center": [
+     -127.5,
+     2720.0,
+     75.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Step Motor L y2720"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bottom Transfer Rail L seg1",
+    "length": 20,
+    "width": 35.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     1057.5,
+     307.5
+    ],
+    "operation": "new",
+    "body_name": "Bottom Transfer Rail L seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bottom Transfer Rail L seg2",
+    "length": 20,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     1250.0,
+     307.5
+    ],
+    "operation": "new",
+    "body_name": "Bottom Transfer Rail L seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bottom Transfer Rail L seg3",
+    "length": 20,
+    "width": 100.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     1475.0,
+     307.5
+    ],
+    "operation": "new",
+    "body_name": "Bottom Transfer Rail L seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bottom Transfer Rail L seg4",
+    "length": 20,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     1700.0,
+     307.5
+    ],
+    "operation": "new",
+    "body_name": "Bottom Transfer Rail L seg4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bottom Transfer Rail L seg5",
+    "length": 20,
+    "width": 35.0,
+    "height": 35.0,
+    "center": [
+     -95.0,
+     1892.5,
+     307.5
+    ],
+    "operation": "new",
+    "body_name": "Bottom Transfer Rail L seg5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Carriage L",
+    "length": 69,
+    "width": 180.0,
+    "height": 24.0,
+    "center": [
+     -70.5,
+     500.0,
+     837.1549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Carriage L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass V-Block L Front",
+    "length": 22,
+    "width": 30.0,
+    "height": 19.0,
+    "center": [
+     -47.0,
+     440.0,
+     858.6549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Pass Carriage L"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass V-Block L Back",
+    "length": 22,
+    "width": 30.0,
+    "height": 19.0,
+    "center": [
+     -47.0,
+     560.0,
+     858.6549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Pass Carriage L"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Carriage Motor L",
+    "length": 30,
+    "width": 40.0,
+    "height": 30.0,
+    "center": [
+     -85.0,
+     500.0,
+     864.1549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Carriage Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Transfer Carriage L",
+    "length": 69,
+    "width": 180.0,
+    "height": 24.0,
+    "center": [
+     -70.5,
+     1700.0,
+     338.0
+    ],
+    "operation": "new",
+    "body_name": "Transfer Carriage L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Transfer V-Block L Front",
+    "length": 22,
+    "width": 30.0,
+    "height": 19.0,
+    "center": [
+     -47.0,
+     1640.0,
+     359.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Transfer Carriage L"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Transfer V-Block L Back",
+    "length": 22,
+    "width": 30.0,
+    "height": 19.0,
+    "center": [
+     -47.0,
+     1760.0,
+     359.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Transfer Carriage L"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Transfer Carriage Motor L",
+    "length": 30,
+    "width": 40.0,
+    "height": 30.0,
+    "center": [
+     -85.0,
+     1700.0,
+     365.0
+    ],
+    "operation": "new",
+    "body_name": "Transfer Carriage Motor L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R1",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     1485.0,
+     -3000.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R1 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R2",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     1485.0,
+     -2050.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R2 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R3",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     1485.0,
+     -500.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R3 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R4",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     1485.0,
+     500.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R4 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R5",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     1485.0,
+     1475.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R5 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R6",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     1485.0,
+     2050.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R6 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Upright R7",
+    "length": 50.0,
+    "width": 50.0,
+    "height": 2390.0,
+    "center": [
+     1485.0,
+     3050.0,
+     1195.0
+    ],
+    "operation": "new",
+    "body_name": "Upright R7 (50x50 steel)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Longitudinal R",
+    "length": 50.0,
+    "width": 6100.0,
+    "height": 40.0,
+    "center": [
+     1485.0,
+     25.0,
+     2370.0
+    ],
+    "operation": "new",
+    "body_name": "Top Longitudinal R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base Longitudinal R Front",
+    "length": 50.0,
+    "width": 1000.0,
+    "height": 50,
+    "center": [
+     1485.0,
+     -2525.0,
+     25.0
+    ],
+    "operation": "new",
+    "body_name": "Base Longitudinal R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base Longitudinal R Back",
+    "length": 50.0,
+    "width": 3600.0,
+    "height": 50,
+    "center": [
+     1485.0,
+     1275.0,
+     25.0
+    ],
+    "operation": "new",
+    "body_name": "Base Longitudinal R Back"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Side Brace R Dock A",
+    "diameter": 30,
+    "height": 2460.772236514383,
+    "base": [
+     1525.0,
+     -3000.0,
+     60
+    ],
+    "axis": [
+     0.0,
+     0.38605767161354565,
+     0.9224746469081564
+    ],
+    "operation": "new",
+    "body_name": "Side Brace R Dock A"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Side Brace R Dock B",
+    "diameter": 30,
+    "height": 2460.772236514383,
+    "base": [
+     1525.0,
+     -2050.0,
+     60
+    ],
+    "axis": [
+     0.0,
+     -0.38605767161354565,
+     0.9224746469081564
+    ],
+    "operation": "new",
+    "body_name": "Side Brace R Dock B"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Side Brace R Stack A",
+    "diameter": 30,
+    "height": 2480.5039810490125,
+    "base": [
+     1525.0,
+     2050.0,
+     60
+    ],
+    "axis": [
+     0.0,
+     0.40314388029205944,
+     0.9151366082629749
+    ],
+    "operation": "new",
+    "body_name": "Side Brace R Stack A"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Side Brace R Stack B",
+    "diameter": 30,
+    "height": 2480.5039810490125,
+    "base": [
+     1525.0,
+     3050.0,
+     60
+    ],
+    "axis": [
+     0.0,
+     -0.40314388029205944,
+     0.9151366082629749
+    ],
+    "operation": "new",
+    "body_name": "Side Brace R Stack B"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Walkway Knee Brace R Front",
+    "diameter": 30,
+    "height": 420.7433897282285,
+    "base": [
+     1525.0,
+     -2050.0,
+     2050
+    ],
+    "axis": [
+     0.0,
+     0.7130236798105836,
+     0.7011399518137406
+    ],
+    "operation": "new",
+    "body_name": "Walkway Knee Brace R Front"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Walkway Knee Brace R Rear",
+    "diameter": 30,
+    "height": 420.7433897282285,
+    "base": [
+     1525.0,
+     -500.0,
+     2050
+    ],
+    "axis": [
+     0.0,
+     -0.7130236798105836,
+     0.7011399518137406
+    ],
+    "operation": "new",
+    "body_name": "Walkway Knee Brace R Rear"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Clamp Blade R 200",
+    "length": 15.0,
+    "width": 12.0,
+    "height": 2300,
+    "center": [
+     1452.5,
+     200.0,
+     1150.0
+    ],
+    "operation": "new",
+    "body_name": "Clamp Blade R 200 (ground steel, shelf calipers grip it)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Clamp Blade R 800",
+    "length": 15.0,
+    "width": 12.0,
+    "height": 2300,
+    "center": [
+     1452.5,
+     800.0,
+     1150.0
+    ],
+    "operation": "new",
+    "body_name": "Clamp Blade R 800 (ground steel, shelf calipers grip it)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Guide R Front",
+    "length": 13.0,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     1468.5,
+     -2630.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Service Lift Guide R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Guide R Back",
+    "length": 13.0,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     1468.5,
+     -2370.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Service Lift Guide R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Belt R",
+    "length": 10.0,
+    "width": 15.0,
+    "height": 2210.0,
+    "center": [
+     1470.0,
+     -2327.5,
+     1185.0
+    ],
+    "operation": "new",
+    "body_name": "Service Lift Belt R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Motor R",
+    "length": 28.0,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     1476.0,
+     -2595.0,
+     2320.0
+    ],
+    "operation": "new",
+    "body_name": "Service Lift Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Carriage R 1",
+    "length": 17.0,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     1453.5,
+     -2500.0,
+     1062.5
+    ],
+    "operation": "new",
+    "body_name": "Service Lift Carriage R 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Arm R 1 Front",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     -2630.0,
+     1062.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift V-Block R 1 Front",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     -2630.0,
+     1082.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift Arm R 1 Back",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     -2370.0,
+     1062.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Service Lift V-Block R 1 Back",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     -2370.0,
+     1082.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Service Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Guide R Front",
+    "length": 13.0,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     1468.5,
+     -430.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Front Lift Guide R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Guide R Back",
+    "length": 13.0,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     1468.5,
+     -170.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Front Lift Guide R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Belt R",
+    "length": 10.0,
+    "width": 15.0,
+    "height": 2210.0,
+    "center": [
+     1470.0,
+     -127.5,
+     1185.0
+    ],
+    "operation": "new",
+    "body_name": "Front Lift Belt R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Motor R",
+    "length": 28.0,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     1476.0,
+     -395.0,
+     2320.0
+    ],
+    "operation": "new",
+    "body_name": "Front Lift Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Carriage R 1",
+    "length": 17.0,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     1453.5,
+     -300.0,
+     2222.5
+    ],
+    "operation": "new",
+    "body_name": "Front Lift Carriage R 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Arm R 1 Front",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     -430.0,
+     2222.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Front Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift V-Block R 1 Front",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     -430.0,
+     2242.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Front Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift Arm R 1 Back",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     -170.0,
+     2222.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Front Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Front Lift V-Block R 1 Back",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     -170.0,
+     2242.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Front Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Guide R Front",
+    "length": 13.0,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     1468.5,
+     1120.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Up Lift Guide R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Guide R Back",
+    "length": 13.0,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     1468.5,
+     1380.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Up Lift Guide R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Belt R",
+    "length": 10.0,
+    "width": 15.0,
+    "height": 2210.0,
+    "center": [
+     1470.0,
+     1422.5,
+     1185.0
+    ],
+    "operation": "new",
+    "body_name": "Up Lift Belt R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Motor R",
+    "length": 28.0,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     1476.0,
+     1155.0,
+     2320.0
+    ],
+    "operation": "new",
+    "body_name": "Up Lift Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Carriage R 1",
+    "length": 17.0,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     1453.5,
+     1250.0,
+     841.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Up Lift Carriage R 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Arm R 1 Front",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     1120.0,
+     841.6549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift V-Block R 1 Front",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     1120.0,
+     861.1549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift Arm R 1 Back",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     1380.0,
+     841.6549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Up Lift V-Block R 1 Back",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     1380.0,
+     861.1549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Up Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Guide R Front",
+    "length": 13.0,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     1468.5,
+     1570.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Guide R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Guide R Back",
+    "length": 13.0,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     1468.5,
+     1830.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Guide R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Belt R",
+    "length": 10.0,
+    "width": 15.0,
+    "height": 2210.0,
+    "center": [
+     1470.0,
+     1872.5,
+     1185.0
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Belt R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Motor R",
+    "length": 28.0,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     1476.0,
+     1605.0,
+     2320.0
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Carriage R 1",
+    "length": 17.0,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     1453.5,
+     1700.0,
+     342.5
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Carriage R 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Arm R 1 Front",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     1570.0,
+     342.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift V-Block R 1 Front",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     1570.0,
+     362.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Arm R 1 Back",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     1830.0,
+     342.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift V-Block R 1 Back",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     1830.0,
+     362.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Carriage R 2",
+    "length": 17.0,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     1453.5,
+     1700.0,
+     772.5
+    ],
+    "operation": "new",
+    "body_name": "Down Lift Carriage R 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Arm R 2 Front",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     1570.0,
+     772.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage R 2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift V-Block R 2 Front",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     1570.0,
+     792.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage R 2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift Arm R 2 Back",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     1830.0,
+     772.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage R 2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Down Lift V-Block R 2 Back",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     1830.0,
+     792.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Down Lift Carriage R 2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Guide R Front",
+    "length": 13.0,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     1468.5,
+     2370.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Lift Guide R Front"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Guide R Back",
+    "length": 13.0,
+    "width": 20.0,
+    "height": 2300.0,
+    "center": [
+     1468.5,
+     2630.0,
+     1200.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Lift Guide R Back"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Belt R",
+    "length": 10.0,
+    "width": 15.0,
+    "height": 2210.0,
+    "center": [
+     1470.0,
+     2672.5,
+     1185.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Lift Belt R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Motor R",
+    "length": 28.0,
+    "width": 40.0,
+    "height": 50.0,
+    "center": [
+     1476.0,
+     2405.0,
+     2320.0
+    ],
+    "operation": "new",
+    "body_name": "Shelf Lift Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Carriage R 1",
+    "length": 17.0,
+    "width": 300.0,
+    "height": 25.0,
+    "center": [
+     1453.5,
+     2500.0,
+     862.5
+    ],
+    "operation": "new",
+    "body_name": "Shelf Lift Carriage R 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Arm R 1 Front",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     2370.0,
+     862.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift V-Block R 1 Front",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     2370.0,
+     882.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift Arm R 1 Back",
+    "length": 70.0,
+    "width": 40.0,
+    "height": 25.0,
+    "center": [
+     1410.0,
+     2630.0,
+     862.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shelf Lift V-Block R 1 Back",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 14.0,
+    "center": [
+     1387.0,
+     2630.0,
+     882.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Shelf Lift Carriage R 1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track R seg1",
+    "length": 20.0,
+    "width": 45.0,
+    "height": 19.0,
+    "center": [
+     1410.0,
+     -2697.5,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track R seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track R seg2",
+    "length": 20.0,
+    "width": 170.0,
+    "height": 19.0,
+    "center": [
+     1410.0,
+     -2500.0,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track R seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track R seg3",
+    "length": 20.0,
+    "width": 1850.0,
+    "height": 19.0,
+    "center": [
+     1410.0,
+     -1400.0,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track R seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track R seg4",
+    "length": 20.0,
+    "width": 170.0,
+    "height": 19.0,
+    "center": [
+     1410.0,
+     -300.0,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track R seg4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track R seg5",
+    "length": 20.0,
+    "width": 1650.0,
+    "height": 19.0,
+    "center": [
+     1410.0,
+     700.0,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track R seg5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track R seg6",
+    "length": 20.0,
+    "width": 170.0,
+    "height": 19.0,
+    "center": [
+     1410.0,
+     1700.0,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track R seg6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Track R seg7",
+    "length": 20.0,
+    "width": 45.0,
+    "height": 19.0,
+    "center": [
+     1410.0,
+     1897.5,
+     2229.5
+    ],
+    "operation": "new",
+    "body_name": "Top Track R seg7"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger R2",
+    "length": 15.0,
+    "width": 30.0,
+    "height": 150.0,
+    "center": [
+     1452.5,
+     -2050.0,
+     2275.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger R2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger Foot R2",
+    "length": 45.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1422.5,
+     -2050.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger Foot R2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger R3",
+    "length": 15.0,
+    "width": 30.0,
+    "height": 150.0,
+    "center": [
+     1452.5,
+     -500.0,
+     2275.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger R3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger Foot R3",
+    "length": 45.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1422.5,
+     -500.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger Foot R3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger R4",
+    "length": 15.0,
+    "width": 30.0,
+    "height": 150.0,
+    "center": [
+     1452.5,
+     500.0,
+     2275.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger R4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger Foot R4",
+    "length": 45.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1422.5,
+     500.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger Foot R4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger R5",
+    "length": 15.0,
+    "width": 30.0,
+    "height": 150.0,
+    "center": [
+     1452.5,
+     1475.0,
+     2275.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger R5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Track Hanger Foot R5",
+    "length": 45.0,
+    "width": 30.0,
+    "height": 20.0,
+    "center": [
+     1422.5,
+     1475.0,
+     2210.0
+    ],
+    "operation": "new",
+    "body_name": "Track Hanger Foot R5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Shuttle Belt R",
+    "length": 15.0,
+    "width": 4640.0,
+    "height": 15.0,
+    "center": [
+     1437.5,
+     -400.0,
+     2297.5
+    ],
+    "operation": "new",
+    "body_name": "Top Shuttle Belt R (dogs push the track rollers)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg1",
+    "length": 20.0,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     -300.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg1 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg2",
+    "length": 20.0,
+    "width": 1200.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     475.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg2 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg3",
+    "length": 20.0,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     1250.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg3 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg4",
+    "length": 20.0,
+    "width": 100.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     1475.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg4 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg5",
+    "length": 20.0,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     1700.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg5 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg6",
+    "length": 20.0,
+    "width": 450.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     2100.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg6 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg7",
+    "length": 20.0,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     2500.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg7 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail R seg8",
+    "length": 20.0,
+    "width": 45.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     2697.5,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail R seg8 (C-channel, gaps let the lift arms through)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Rail Screw R y-100",
+    "diameter": 15,
+    "height": 2200,
+    "base": [
+     1467.5,
+     -100.0,
+     100
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Rail Screw R y-100"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Nut R y-100",
+    "length": 15.0,
+    "width": 50.0,
+    "height": 35.0,
+    "center": [
+     1452.5,
+     -100.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Nut R y-100"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Step Motor R y-100",
+    "length": 45.0,
+    "width": 50.0,
+    "height": 50,
+    "center": [
+     1467.5,
+     -100.0,
+     75.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Step Motor R y-100"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Rail Screw R y1000",
+    "diameter": 15,
+    "height": 2200,
+    "base": [
+     1467.5,
+     1000.0,
+     100
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Rail Screw R y1000"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Nut R y1000",
+    "length": 15.0,
+    "width": 50.0,
+    "height": 35.0,
+    "center": [
+     1452.5,
+     1000.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Nut R y1000"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Step Motor R y1000",
+    "length": 45.0,
+    "width": 50.0,
+    "height": 50,
+    "center": [
+     1467.5,
+     1000.0,
+     75.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Step Motor R y1000"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Rail Screw R y1950",
+    "diameter": 15,
+    "height": 2200,
+    "base": [
+     1467.5,
+     1950.0,
+     100
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Rail Screw R y1950"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Nut R y1950",
+    "length": 15.0,
+    "width": 50.0,
+    "height": 35.0,
+    "center": [
+     1452.5,
+     1950.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Nut R y1950"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Step Motor R y1950",
+    "length": 45.0,
+    "width": 50.0,
+    "height": 50,
+    "center": [
+     1467.5,
+     1950.0,
+     75.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Step Motor R y1950"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pass Rail Screw R y2720",
+    "diameter": 15,
+    "height": 2200,
+    "base": [
+     1467.5,
+     2720.0,
+     100
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "body_name": "Pass Rail Screw R y2720"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Nut R y2720",
+    "length": 15.0,
+    "width": 50.0,
+    "height": 35.0,
+    "center": [
+     1452.5,
+     2720.0,
+     806.6549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Nut R y2720"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Rail Step Motor R y2720",
+    "length": 45.0,
+    "width": 50.0,
+    "height": 50,
+    "center": [
+     1467.5,
+     2720.0,
+     75.0
+    ],
+    "operation": "new",
+    "body_name": "Pass Rail Step Motor R y2720"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bottom Transfer Rail R seg1",
+    "length": 20.0,
+    "width": 35.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     1057.5,
+     307.5
+    ],
+    "operation": "new",
+    "body_name": "Bottom Transfer Rail R seg1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bottom Transfer Rail R seg2",
+    "length": 20.0,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     1250.0,
+     307.5
+    ],
+    "operation": "new",
+    "body_name": "Bottom Transfer Rail R seg2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bottom Transfer Rail R seg3",
+    "length": 20.0,
+    "width": 100.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     1475.0,
+     307.5
+    ],
+    "operation": "new",
+    "body_name": "Bottom Transfer Rail R seg3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bottom Transfer Rail R seg4",
+    "length": 20.0,
+    "width": 170.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     1700.0,
+     307.5
+    ],
+    "operation": "new",
+    "body_name": "Bottom Transfer Rail R seg4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bottom Transfer Rail R seg5",
+    "length": 20.0,
+    "width": 35.0,
+    "height": 35.0,
+    "center": [
+     1435.0,
+     1892.5,
+     307.5
+    ],
+    "operation": "new",
+    "body_name": "Bottom Transfer Rail R seg5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Carriage R",
+    "length": 69.0,
+    "width": 180.0,
+    "height": 24.0,
+    "center": [
+     1410.5,
+     500.0,
+     837.1549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Carriage R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass V-Block R Front",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 19.0,
+    "center": [
+     1387.0,
+     440.0,
+     858.6549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Pass Carriage R"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass V-Block R Back",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 19.0,
+    "center": [
+     1387.0,
+     560.0,
+     858.6549430918953
+    ],
+    "operation": "join",
+    "targets": [
+     "Pass Carriage R"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Carriage Motor R",
+    "length": 30.0,
+    "width": 40.0,
+    "height": 30.0,
+    "center": [
+     1425.0,
+     500.0,
+     864.1549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Carriage Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Transfer Carriage R",
+    "length": 69.0,
+    "width": 180.0,
+    "height": 24.0,
+    "center": [
+     1410.5,
+     1700.0,
+     338.0
+    ],
+    "operation": "new",
+    "body_name": "Transfer Carriage R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Transfer V-Block R Front",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 19.0,
+    "center": [
+     1387.0,
+     1640.0,
+     359.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Transfer Carriage R"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Transfer V-Block R Back",
+    "length": 22.0,
+    "width": 30.0,
+    "height": 19.0,
+    "center": [
+     1387.0,
+     1760.0,
+     359.5
+    ],
+    "operation": "join",
+    "targets": [
+     "Transfer Carriage R"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Transfer Carriage Motor R",
+    "length": 30.0,
+    "width": 40.0,
+    "height": 30.0,
+    "center": [
+     1425.0,
+     1700.0,
+     365.0
+    ],
+    "operation": "new",
+    "body_name": "Transfer Carriage Motor R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Member 1",
+    "length": 1680.0,
+    "width": 50.0,
+    "height": 40.0,
+    "center": [
+     670.0,
+     -3000.0,
+     2370.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Member 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Member 2",
+    "length": 1680.0,
+    "width": 50.0,
+    "height": 40.0,
+    "center": [
+     670.0,
+     -2050.0,
+     2370.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Member 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Member 3",
+    "length": 1680.0,
+    "width": 50.0,
+    "height": 40.0,
+    "center": [
+     670.0,
+     -500.0,
+     2370.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Member 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Member 4",
+    "length": 1680.0,
+    "width": 50.0,
+    "height": 40.0,
+    "center": [
+     670.0,
+     500.0,
+     2370.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Member 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Member 5",
+    "length": 1680.0,
+    "width": 50.0,
+    "height": 40.0,
+    "center": [
+     670.0,
+     1475.0,
+     2370.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Member 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Member 6",
+    "length": 1680.0,
+    "width": 50.0,
+    "height": 40.0,
+    "center": [
+     670.0,
+     2050.0,
+     2370.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Member 6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Top Cross Member 7",
+    "length": 1680.0,
+    "width": 50.0,
+    "height": 40.0,
+    "center": [
+     670.0,
+     3050.0,
+     2370.0
+    ],
+    "operation": "new",
+    "body_name": "Top Cross Member 7"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base Cross Member y-3000",
+    "length": 1680.0,
+    "width": 50.0,
+    "height": 50,
+    "center": [
+     670.0,
+     -3000.0,
+     25.0
+    ],
+    "operation": "new",
+    "body_name": "Base Cross Member y-3000"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base Cross Member y3050",
+    "length": 1680.0,
+    "width": 50.0,
+    "height": 50,
+    "center": [
+     670.0,
+     3050.0,
+     25.0
+    ],
+    "operation": "new",
+    "body_name": "Base Cross Member y3050"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Walkway Catch Mesh",
+    "length": 1550.0,
+    "width": 1500.0,
+    "height": 10,
+    "center": [
+     670.0,
+     -1275.0,
+     1905.0
+    ],
+    "operation": "new",
+    "body_name": "Catch Mesh over the walkway (1.90 m clear below, drones pass at 1.94 m)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Layer Scan Camera",
+    "length": 160,
+    "width": 40.0,
+    "height": 30.0,
+    "center": [
+     500.0,
+     220.0,
+     984.1549430918953
+    ],
+    "operation": "new",
+    "body_name": "Layer Scan Camera (on the pass carriage cross bar)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pass Camera Bar",
+    "length": 1412.0,
+    "width": 20.0,
+    "height": 20.0,
+    "center": [
+     670.0,
+     210.0,
+     1009.1549430918953
+    ],
+    "operation": "new",
+    "body_name": "Pass Camera Bar"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bench Dock Top",
+    "length": 1540.0,
+    "width": 890,
+    "height": 40,
+    "center": [
+     670.0,
+     -2505.0,
+     740.0
+    ],
+    "operation": "new",
+    "body_name": "Bench Dock (760 mm work height)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dock Leg 1",
+    "length": 40,
+    "width": 40,
+    "height": 720,
+    "center": [
+     -80.0,
+     -2930.0,
+     360.0
+    ],
+    "operation": "new",
+    "body_name": "Dock Leg 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dock Leg 2",
+    "length": 40.0,
+    "width": 40,
+    "height": 720,
+    "center": [
+     1420.0,
+     -2930.0,
+     360.0
+    ],
+    "operation": "new",
+    "body_name": "Dock Leg 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dock Leg 3",
+    "length": 40,
+    "width": 40,
+    "height": 720,
+    "center": [
+     -80.0,
+     -2080.0,
+     360.0
+    ],
+    "operation": "new",
+    "body_name": "Dock Leg 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dock Leg 4",
+    "length": 40.0,
+    "width": 40,
+    "height": 720,
+    "center": [
+     1420.0,
+     -2080.0,
+     360.0
+    ],
+    "operation": "new",
+    "body_name": "Dock Leg 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Refill Feeder Build",
+    "length": 60,
+    "width": 120.0,
+    "height": 40,
+    "center": [
+     1080.0,
+     -2500.0,
+     780.0
+    ],
+    "operation": "new",
+    "body_name": "Refill Feeder Build (pushes a full spool up into the pod)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Refill Feeder Support",
+    "length": 60,
+    "width": 120.0,
+    "height": 40,
+    "center": [
+     1160.0,
+     -2500.0,
+     780.0
+    ],
+    "operation": "new",
+    "body_name": "Refill Feeder Support (pushes a full spool up into the pod)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Spool Magazine",
+    "length": 320,
+    "width": 400.0,
+    "height": 600,
+    "center": [
+     1140.0,
+     -2500.0,
+     400.0
+    ],
+    "operation": "new",
+    "body_name": "Spool Magazine (under the dock)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Tool Drawers",
+    "length": 600,
+    "width": 330,
+    "height": 630,
+    "center": [
+     400.0,
+     -2765.0,
+     375.0
+    ],
+    "operation": "new",
+    "body_name": "Tool Drawers (under bench)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Hips",
+    "length": 240,
+    "width": 120,
+    "height": 150,
+    "center": [
+     500.0,
+     -3160.0,
+     925.0
+    ],
+    "operation": "new",
+    "body_name": "Operator (standing at the dock)"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Torso",
+    "length": 280,
+    "width": 110,
+    "height": 450,
+    "center": [
+     500.0,
+     -3165.0,
+     1225.0
+    ],
+    "operation": "join",
+    "targets": [
+     "Operator (standing at the dock)"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Neck",
+    "diameter": 110,
+    "height": 60,
+    "base": [
+     500,
+     -3165,
+     1445
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Operator (standing at the dock)"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Head",
+    "diameter": 200,
+    "height": 220,
+    "base": [
+     500,
+     -3165,
+     1500
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Operator (standing at the dock)"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Leg x440",
+    "diameter": 120,
+    "height": 850,
+    "base": [
+     440,
+     -3160,
+     0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Operator (standing at the dock)"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Leg x560",
+    "diameter": 120,
+    "height": 850,
+    "base": [
+     560,
+     -3160,
+     0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Operator (standing at the dock)"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Upper Arm x330",
+    "diameter": 90,
+    "height": 300,
+    "base": [
+     330,
+     -3170,
+     1130
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Operator (standing at the dock)"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Forearm x330",
+    "diameter": 80,
+    "height": 300,
+    "base": [
+     330,
+     -3170,
+     1160
+    ],
+    "axis": [
+     0,
+     0.9439,
+     0.3304
+    ],
+    "operation": "join",
+    "targets": [
+     "Operator (standing at the dock)"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Upper Arm x670",
+    "diameter": 90,
+    "height": 300,
+    "base": [
+     670,
+     -3170,
+     1130
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "Operator (standing at the dock)"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Forearm x670",
+    "diameter": 80,
+    "height": 300,
+    "base": [
+     670,
+     -3170,
+     1160
+    ],
+    "axis": [
+     0,
+     0.9439,
+     0.3304
+    ],
+    "operation": "join",
+    "targets": [
+     "Operator (standing at the dock)"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stack Floor Pad L",
+    "length": 25,
+    "width": 840.0,
+    "height": 10,
+    "center": [
+     -47.5,
+     2500.0,
+     5.0
+    ],
+    "operation": "new",
+    "body_name": "Stack Floor Pad L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bay Floor Pad L",
+    "length": 25,
+    "width": 800,
+    "height": 10,
+    "center": [
+     -47.5,
+     500.0,
+     5.0
+    ],
+    "operation": "new",
+    "body_name": "Bay Floor Pad L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stack Spacer L Front 1",
+    "length": 25,
+    "width": 40.0,
+    "height": 95.0,
+    "center": [
+     -47.5,
+     2100.0,
+     272.5
+    ],
+    "operation": "new",
+    "body_name": "Stack Spacer L Front 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stack Spacer L Back 1",
+    "length": 25,
+    "width": 40.0,
+    "height": 95.0,
+    "center": [
+     -47.5,
+     2900.0,
+     272.5
+    ],
+    "operation": "new",
+    "body_name": "Stack Spacer L Back 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stack Spacer L Front 2",
+    "length": 25,
+    "width": 40.0,
+    "height": 95.0,
+    "center": [
+     -47.5,
+     2100.0,
+     582.5
+    ],
+    "operation": "new",
+    "body_name": "Stack Spacer L Front 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stack Spacer L Back 2",
+    "length": 25,
+    "width": 40.0,
+    "height": 95.0,
+    "center": [
+     -47.5,
+     2900.0,
+     582.5
+    ],
+    "operation": "new",
+    "body_name": "Stack Spacer L Back 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stack Floor Pad R",
+    "length": 25.0,
+    "width": 840.0,
+    "height": 10,
+    "center": [
+     1387.5,
+     2500.0,
+     5.0
+    ],
+    "operation": "new",
+    "body_name": "Stack Floor Pad R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bay Floor Pad R",
+    "length": 25.0,
+    "width": 800,
+    "height": 10,
+    "center": [
+     1387.5,
+     500.0,
+     5.0
+    ],
+    "operation": "new",
+    "body_name": "Bay Floor Pad R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stack Spacer R Front 1",
+    "length": 25.0,
+    "width": 40.0,
+    "height": 95.0,
+    "center": [
+     1387.5,
+     2100.0,
+     272.5
+    ],
+    "operation": "new",
+    "body_name": "Stack Spacer R Front 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stack Spacer R Back 1",
+    "length": 25.0,
+    "width": 40.0,
+    "height": 95.0,
+    "center": [
+     1387.5,
+     2900.0,
+     272.5
+    ],
+    "operation": "new",
+    "body_name": "Stack Spacer R Back 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stack Spacer R Front 2",
+    "length": 25.0,
+    "width": 40.0,
+    "height": 95.0,
+    "center": [
+     1387.5,
+     2100.0,
+     582.5
+    ],
+    "operation": "new",
+    "body_name": "Stack Spacer R Front 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Stack Spacer R Back 2",
+    "length": 25.0,
+    "width": 40.0,
+    "height": 95.0,
+    "center": [
+     1387.5,
+     2900.0,
+     582.5
+    ],
+    "operation": "new",
+    "body_name": "Stack Spacer R Back 2"
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v5.sc",
+    "translate": [
+     0,
+     500.0,
+     759.155
+    ],
+    "structure": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v5.sc",
+    "translate": [
+     0,
+     1250.0,
+     759.155
+    ],
+    "structure": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v5.sc",
+    "translate": [
+     0,
+     1700.0,
+     260.0
+    ],
+    "structure": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v5.sc",
+    "translate": [
+     0,
+     1700.0,
+     690.0
+    ],
+    "structure": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v5.sc",
+    "translate": [
+     0,
+     -1100.0,
+     2140.0
+    ],
+    "structure": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Passive Drone v5.sc",
+    "translate": [
+     0,
+     -2500.0,
+     980.0
+    ],
+    "structure": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Shelf v3.sc",
+    "translate": [
+     0,
+     500.0,
+     160.0
+    ],
+    "structure": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Shelf v3.sc",
+    "translate": [
+     0,
+     2500.0,
+     160.0
+    ],
+    "structure": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Shelf v3.sc",
+    "translate": [
+     0,
+     2500.0,
+     470.0
+    ],
+    "structure": true,
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/AppData/Local/Temp/solidcraft-mcp-35184-214d9d08/Shelf v3.sc",
+    "translate": [
+     0,
+     2500.0,
+     780.0
+    ],
+    "structure": true,
+    "reuse": true
+   }
+  }
+ ]
+}

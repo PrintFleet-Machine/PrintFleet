@@ -1,0 +1,86 @@
+[
+ {
+  "command": "joint.delete",
+  "params": {
+   "joint": 458
+  }
+ },
+ {
+  "command": "occurrence.move",
+  "params": {
+   "occurrence": "Utility Drone v4:1",
+   "space": "world",
+   "to_matrix": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     -2650
+    ],
+    [
+     0,
+     0,
+     1,
+     1300
+    ]
+   ]
+  }
+ },
+ {
+  "command": "joint.create",
+  "params": {
+   "type": "slider",
+   "name": "Render Hold 2",
+   "a": {
+    "occurrence": 0,
+    "point": [
+     0,
+     -2650,
+     1300
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "x": [
+     1,
+     0,
+     0
+    ]
+   },
+   "b": {
+    "occurrence": "Utility Drone v4:1",
+    "point": [
+     0,
+     -2650,
+     1300
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "x": [
+     1,
+     0,
+     0
+    ]
+   },
+   "flip": true
+  }
+ },
+ {
+  "command": "occurrence.properties",
+  "params": {
+   "occurrence": "Utility Drone v4:1",
+   "descendants": false
+  }
+ }
+]

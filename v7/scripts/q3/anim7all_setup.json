@@ -1,0 +1,2041 @@
+{
+ "commands": [
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:2",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:3",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:4",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:5",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:6",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:7",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:8",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:9",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:10",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:11",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:12",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:13",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:14",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:15",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:16",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:17",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:18",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:19",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Passive Drone v7:20",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Shelf A v7:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Shelf B v7:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Shelf Lift v7:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Storage Stack v7:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Stack Lift v7:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Print Track v7:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Refill Puller v7:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Service Carriage v7:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Operator v7:1",
+    "grounded": false
+   }
+  },
+  {
+   "command": "occurrence.ground",
+   "params": {
+    "occurrence": "Park Latch v7:1",
+    "grounded": true
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 1",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       450.0,
+       505.4929658551373
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:1",
+     "frame": {
+      "origin": [
+       500,
+       450.0,
+       505.4929658551373
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 2",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       450.0,
+       776.4929658551373
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:2",
+     "frame": {
+      "origin": [
+       500,
+       450.0,
+       776.4929658551373
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 3",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       450.0,
+       1047.4929658551373
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:3",
+     "frame": {
+      "origin": [
+       500,
+       450.0,
+       1047.4929658551373
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 4",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       450.0,
+       1318.4929658551373
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:4",
+     "frame": {
+      "origin": [
+       500,
+       450.0,
+       1318.4929658551373
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 5",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       450.0,
+       1589.4929658551373
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:5",
+     "frame": {
+      "origin": [
+       500,
+       450.0,
+       1589.4929658551373
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 6",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       710.0000459332623,
+       1830.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:6",
+     "frame": {
+      "origin": [
+       500,
+       710.0000459332623,
+       1830.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 7",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       1558.9999540667377
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:7",
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       1558.9999540667377
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 8",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       1287.9999540667377
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:8",
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       1287.9999540667377
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 9",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       1016.9999540667375
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:9",
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       1016.9999540667375
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 10",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       745.9998319964251
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:10",
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       745.9998319964251
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 11",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       474.9998319964251
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:11",
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       474.9998319964251
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 12",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       203.9998319964251
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:12",
+     "frame": {
+      "origin": [
+       500,
+       750.0,
+       203.9998319964251
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 13",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1010.0000918665246,
+       195.4929658551372
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:13",
+     "frame": {
+      "origin": [
+       500,
+       1010.0000918665246,
+       195.4929658551372
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 14",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       466.4930577216619
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:14",
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       466.4930577216619
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 15",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       737.4930577216619
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:15",
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       737.4930577216619
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 16",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       1008.4930577216619
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:16",
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       1008.4930577216619
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 17",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       1279.493057721662
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:17",
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       1279.493057721662
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 18",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       1550.493057721662
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:18",
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       1550.493057721662
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 19",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       1821.493057721662
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:19",
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       1821.493057721662
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Travel 20",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       2092.493057721662
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Passive Drone v7:20",
+     "frame": {
+      "origin": [
+       500,
+       1050.0,
+       2092.493057721662
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Shelf A Travel",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       0,
+       90.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Shelf A v7:1",
+     "frame": {
+      "origin": [
+       500,
+       0,
+       90.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Shelf B Travel",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1500.0,
+       80.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Shelf B v7:1",
+     "frame": {
+      "origin": [
+       500,
+       1500.0,
+       80.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Shelf Lift Travel",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       0,
+       90.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Shelf Lift v7:1",
+     "frame": {
+      "origin": [
+       500,
+       0,
+       90.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Stack Travel",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1500.0,
+       140.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Storage Stack v7:1",
+     "frame": {
+      "origin": [
+       500,
+       1500.0,
+       140.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Stack Lift Travel",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1500.0,
+       140.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Stack Lift v7:1",
+     "frame": {
+      "origin": [
+       500,
+       1500.0,
+       140.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Print Track Travel",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       0,
+       485.4929658551372
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Print Track v7:1",
+     "frame": {
+      "origin": [
+       500,
+       0,
+       485.4929658551372
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Puller Travel",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       1400.0,
+       2160.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Refill Puller v7:1",
+     "frame": {
+      "origin": [
+       500,
+       1400.0,
+       2160.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Carriage Travel",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       -800.0,
+       2160.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Service Carriage v7:1",
+     "frame": {
+      "origin": [
+       500,
+       -800.0,
+       2160.0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "command": "joint.create",
+   "params": {
+    "type": "planar",
+    "name": "Operator Travel",
+    "flip": true,
+    "limits": [
+     [
+      -6000,
+      6000
+     ],
+     [
+      -3000,
+      3000
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "quiet": true,
+    "a": {
+     "occurrence": 0,
+     "frame": {
+      "origin": [
+       500,
+       -1600.0,
+       0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    },
+    "b": {
+     "occurrence": "Operator v7:1",
+     "frame": {
+      "origin": [
+       500,
+       -1600.0,
+       0
+      ],
+      "z": [
+       1,
+       0,
+       0
+      ],
+      "x": [
+       0,
+       1,
+       0
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

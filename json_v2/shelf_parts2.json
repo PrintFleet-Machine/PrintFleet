@@ -1,0 +1,30 @@
+{
+ "commands": [
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/Documents/SolidCraft Projects/3D Print Fleet/Shelf v2.sc",
+    "translate": [
+     0,
+     500.0,
+     1059.0
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "C:/Users/USER/Documents/SolidCraft Projects/3D Print Fleet/Shelf Drone v2.sc",
+    "translate": [
+     0,
+     500.0,
+     1059.0
+    ],
+    "structure": true,
+    "flexible": true
+   }
+  }
+ ]
+}
