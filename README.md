@@ -6,6 +6,10 @@ More drones means more layers in progress at once. The current design (v18f) run
 
 ![The machine printing a 70-inch figure](v18/V18c%20Print%20Me.gif)
 
+## Follow the build
+
+The build will be filmed on **Toly Unqualified**: [YouTube](https://www.youtube.com/@TolyUnqualified) · [all links](https://toly.koshelevconsulting.com)
+
 ## Status
 
 **Design stage. Nothing has been built yet.** Everything here is CAD, animation, simulation and planning, produced between 30 Nov and 8 Dec 2026. The idea itself dates from a sketch made on 12 May 2023 (`20230512_143132.jpg`).
@@ -21,6 +25,7 @@ The one big unknown is **Gate 1**: does a layer printed onto a drum transfer cle
 | Design review and rejected alternatives | `3D Print Fleet - Design Decisions and Vetted Alternatives (2026-12-07).md` |
 | Prior art | `Prior Art Check (2026-12-08).md` |
 | Test rig, build steps, parts list | `Mini Test Loop/` |
+| Full-machine parts and cost (about $25k) | `v18/Rough Parts List and Cost (v18f).md` |
 | Feasibility report | `v14/Feasibility Report.md` |
 | Print-time estimates | `v16/Print Time v16 (2026-12-08).md` |
 | Material and heater simulations | `sim_materials.json`, `sim_heater.json`, `build_scripts/` |
