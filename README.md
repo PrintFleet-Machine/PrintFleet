@@ -8,7 +8,7 @@ More drones means more layers in progress at once. The current design (v18f) run
 
 ## Follow the build
 
-The build will be filmed on **Toly Unqualified**: [YouTube](https://www.youtube.com/@TolyUnqualified) · [all links](https://tolyunqualified-source.github.io)
+The build will be filmed on **Toly Unqualified**: [YouTube](https://www.youtube.com/@TolyUnqualified) · [all links](https://tolyunqualified.github.io)
 
 ## Status
 
